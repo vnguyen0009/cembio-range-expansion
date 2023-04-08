@@ -22,7 +22,10 @@ class range_expansion:
 
     def read_channel(self, chan_name, path, plot=False, bright_field=False):
         img = cv2.imread(rf"{path}", cv2.IMREAD_GRAYSCALE)
-        self.imgs[chan_name] = img
+
+        down = cv2.pyrDown(img)
+
+        self.imgs[chan_name] = down
 
         if bright_field==True:
             if  hasattr(self, 'BF_key'):
@@ -32,7 +35,7 @@ class range_expansion:
                 self.BF_key = chan_name
 
         if plot == True:
-            io.imshow(img)
+            io.imshow(down)
             plt.show()
             plt.close()
 
@@ -40,6 +43,12 @@ class range_expansion:
         io.imshow(self.imgs[chan_name])
         plt.show()
         plt.close()
+    
+    def adapt_thresh(self,  chan_name):
+        img = imgs[chan_name]
+        
+        thresh  = cv2.adaptiveThreshold(img, 255, cv2.ADAPTIVE_THRESH_GAUSSIAN_C, cv2.THRESH_BINARY, 199, 5)
+
 
     def colony_center(self, chan_keys, plot=False):
         chan_list = []
@@ -119,7 +128,6 @@ class range_expansion:
             plt.close()
     
     def segmentation(self, chan_keys, plot=False):
-
         # Check that keys are correct
         if all([k in self.imgs.keys() for k in chan_keys]) == False:
             print('Missing or misspelled key...')
@@ -146,7 +154,7 @@ class range_expansion:
         self.segment = res2
 
         if plot == True:
-            io.imshow(res2)
+            io.imshow(res2[:,:,0])
             plt.show()
             plt.close()
     

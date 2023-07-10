@@ -8,9 +8,10 @@ Created on Thu Apr  6 02:05:36 2023
 
 import numpy as np
 import cv2
-from skimage import exposure, io, util
+from skimage import exposure, io, util, filters
 import matplotlib.pyplot as plt
 from numpy import ma
+
 
 class range_expansion:
     def __init__(self, combo, rep, time):
@@ -18,14 +19,14 @@ class range_expansion:
         self.combo = combo
         self.time = time
         self.rep = rep
-        self.ksize = [9, 9]
+        self.bw = {}
 
     def read_channel(self, chan_name, path, plot=False, bright_field=False):
         img = cv2.imread(rf"{path}", cv2.IMREAD_GRAYSCALE)
 
-        down = cv2.pyrDown(img)
+        #down = cv2.pyrDown(img)
 
-        self.imgs[chan_name] = down
+        self.imgs[chan_name] = img
 
         if bright_field==True:
             if  hasattr(self, 'BF_key'):
@@ -35,20 +36,85 @@ class range_expansion:
                 self.BF_key = chan_name
 
         if plot == True:
-            io.imshow(down)
+            if bright_field == True:
+                out_img = util.invert(img)
+            else:
+                out_img = img
+
+            io.imshow(out_img)
+            plt.title(f'{self.combo} rep={self.rep} t={self.time} ({chan_name})')
             plt.show()
             plt.close()
 
     def display_channel(self, chan_name):
+        """
+        Function to display channel that has been read into the range expansion object
+        """
         io.imshow(self.imgs[chan_name])
+        plt.title(f'{self.combo} rep={self.rep} t={self.time} ({chan_name})')
         plt.show()
         plt.close()
-    
-    def adapt_thresh(self,  chan_name):
-        img = imgs[chan_name]
         
-        thresh  = cv2.adaptiveThreshold(img, 255, cv2.ADAPTIVE_THRESH_GAUSSIAN_C, cv2.THRESH_BINARY, 199, 5)
+    def binarize_chan(self, chan_name, plot = False, filter_size = (9,9)):
+        img = self.imgs[chan_name]
+        
+        # clahe = cv2.createCLAHE(clipLimit = 1)
+        # img_rescale_2 = clahe.apply(img)
+        # img_rescale_2 = exposure.rescale_intensity(img, in_range=(min_i, max_i))
+        blurred = cv2.blur(img, (9,9))
 
+        #clahe = cv2.createCLAHE(clipLimit = 2, tileGridSize=(8,8))
+
+        #img_rescale_2 = clahe.apply(blurred)
+
+        thresh_im = cv2.adaptiveThreshold(blurred,255,
+                                          cv2.ADAPTIVE_THRESH_MEAN_C, 
+                                          cv2.THRESH_BINARY,199,0)
+        
+        kernel = cv2.getStructuringElement(cv2.MORPH_RECT, filter_size)
+        tophat = thresh_im - cv2.morphologyEx(thresh_im, cv2.MORPH_TOPHAT, kernel)
+
+        if plot == True:
+            fig, axes = plt.subplots(1,2)
+            fig.set_size_inches(10,5)
+
+            axes[0].imshow(blurred, cmap='gray')
+            axes[0].axis('off')
+
+            axes[1].imshow(tophat, cmap='gray')
+            axes[1].axis('off')
+
+            plt.title(f'{self.combo} rep={self.rep} t={self.time} ({chan_name})')
+            plt.show()
+            plt.close()
+
+        return(tophat)
+
+    def get_sectors(self, chan_name ,plot=False):
+        img = self.imgs[chan_name]
+
+        thresh_im = self.binarize_chan(chan_name, plot=plot)
+
+        mask_chan = ma.masked_where(self.colony_mask == 0, thresh_im)
+        masked_chan =  ma.filled(mask_chan, fill_value=0)
+        self.bw[chan_name] = masked_chan
+
+        if plot == True:
+            fig, axes = plt.subplots(1,3)
+            fig.set_size_inches(15,5)
+
+            axes[0].imshow(img, cmap='gray')
+            axes[0].axis('off')
+
+            axes[1].imshow(thresh_im, cmap='gray')
+            axes[1].axis('off')
+
+            axes[2].imshow(masked_chan, cmap='gray')
+            axes[2].axis('off')
+
+            plt.title(f'{self.combo} rep={self.rep} t={self.time} ({chan_name})')
+            plt.show()
+            plt.close()
 
     def colony_center(self, chan_keys, plot=False):
         chan_list = []
@@ -57,6 +123,7 @@ class range_expansion:
             
             if chan == self.BF_key:
                 chan_img = util.invert(self.imgs[chan])
+                #chan_img = self.imgs[chan]
             else:
                 chan_img = self.imgs[chan]
 
@@ -65,7 +132,11 @@ class range_expansion:
 
             p2, p98 = np.percentile(ma.compressed(mask_chan), [2, 98])
 
+            #p2, p98 = np.percentile(ma.compressed(chan_img), [2, 98])
+
             img_rescale_2 = exposure.rescale_intensity(masked_chan, in_range=(p2, p98))
+
+            #img_rescale_2 = exposure.rescale_intensity(chan_img, in_range=(p2, p98))
 
             chan_list.append(img_rescale_2)
         
@@ -87,24 +158,30 @@ class range_expansion:
             
             axes.imshow(combine)
             axes.plot(cX, cY, marker="o", markersize=10, markeredgecolor="red", markerfacecolor="red")
+
+            plt.title(f'{self.combo} rep={self.rep} t={self.time}')
             plt.show()
             plt.close()
 
-    
-    def colony_detect(self, chan_name, plot=False):
+    def colony_edges(self, chan_name, plot=False, kernel = np.ones((5,5),np.uint8)):
         img = self.imgs[chan_name]
+        # detect edge of colony
+        thresh, thresh_im = cv2.threshold(img, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
 
-        # Create a mask for gaps in tiling
-        mask = np.zeros(img.shape[:2], dtype="uint8")
-        mask[img != 0] = 1
-
-        closing = process_BF(img, mask, self.ksize, plot=False)
-
-        max_contour = get_contours(closing)
+        edges = perform_canny_edge_detection(thresh_im)
+        
+        # define a structuring element
+        kernel = cv2.getStructuringElement(cv2.MORPH_RECT, (5,5))
+        
+        #closing = cv2.morphologyEx(edges, cv2.MORPH_CLOSE, kernel)
+        # apply the dilation operation to the edged image
+        dilate = cv2.dilate(edges, kernel, iterations=3)
+ 
+        max_contour = get_contours(dilate)
         hull = cv2.convexHull(max_contour)
 
         # Make mask for colony
-        c_mask = np.zeros(closing.shape)
+        c_mask = np.zeros(img.shape)
         cv2.drawContours(c_mask, [hull], 0, 1, -1)
 
         self.colony_mask = c_mask
@@ -114,16 +191,18 @@ class range_expansion:
 
         if plot == True:
             fig, axes = plt.subplots(1,3)
+            fig.set_size_inches(30,10)
 
             axes[0].imshow(img, cmap='gray')
             axes[0].axis('off')
 
-            axes[1].imshow(closing, cmap='gray')
+            axes[1].imshow(dilate, cmap='jet')
             axes[1].axis('off')
 
             axes[2].imshow(c_mask)
             axes[2].axis('off')
 
+            plt.title(f'{self.combo} rep={self.rep} t={self.time} ({chan_name})')
             plt.show()
             plt.close()
     
@@ -133,20 +212,14 @@ class range_expansion:
             print('Missing or misspelled key...')
             return
 
-        chan_list = []
+        chan_list = [self.imgs[chan] for chan in chan_keys]
         # Go through each channel, process using area inside foreground mask
-        for chan in chan_keys:
-            chan_img = self.imgs[chan]
-            mask_chan = ma.masked_where(self.colony_mask == 0, chan_img)
-            masked_chan =  ma.filled(mask_chan, fill_value=0)
-
-            p2, p98 = np.percentile(ma.compressed(mask_chan), [2, 98])
-
-            img_rescale_2 = exposure.rescale_intensity(masked_chan, in_range=(p2, p98))
-
-            blurred = cv2.GaussianBlur(img_rescale_2, self.ksize, 0)
-
-            chan_list.append(blurred)
+        #for chan in chan_keys:
+        #    chan_img = self.imgs[chan]
+        #    mask_chan = ma.masked_where(self.colony_mask == 0, chan_img)
+        #    masked_chan =  ma.filled(mask_chan, fill_value=0)
+        #
+        #    chan_list.append(masked_chan)
 
         merged_img = cv2.merge(chan_list)
         res2 = segmentation(merged_img)
@@ -154,7 +227,8 @@ class range_expansion:
         self.segment = res2
 
         if plot == True:
-            io.imshow(res2[:,:,0])
+            plt.imshow(res2[:,:,0])
+            plt.title(f'{self.combo} rep={self.rep} t={self.time}')
             plt.show()
             plt.close()
     
@@ -171,22 +245,26 @@ class range_expansion:
         out['colony_area'] = self.colony_area
 
         return(out)
-        
+
+## Function to automatically select upper and lower thresholds for canny edge detection
+def perform_canny_edge_detection(image):
+    # Estimate the upper and lower thresholds using auto thresholding
+    mean = np.mean(image)
+    mad = np.mean(np.abs(image - mean))
+    lower_threshold = int(max(0, mean - (2.5 * mad)))
+    upper_threshold = int(min(255, mean + (2.5 * mad)))
+    # Perform Canny edge detection
+    edges = cv2.Canny(image, lower_threshold, upper_threshold)
+
+    return edges
 
 
-def process_BF(img, mask, ksize,plot=False):
+## Function to process on the BF channel of range expansion images
+def process_BF(img, plot=False):
     # invert intensity for thresholding
     img = util.invert(img)
     
-    # reassign values where gaps in stitching
-    mask_chan = ma.masked_where(mask == 0, img)
-    p2, p98 = np.percentile(ma.compressed(mask_chan), [2, 98])
-    
-    img[mask==0] = p2
-
-    # Blur to remove noise
-    blurred = cv2.blur(img, ksize)
-    #blurred = cv2.medianBlur(img,5)
+    blurred = cv2.blur(img,5)
 
     # increase contrast by rescaling or CLAHA
     low_contrast = exposure.is_low_contrast(blurred)
@@ -194,33 +272,20 @@ def process_BF(img, mask, ksize,plot=False):
     if low_contrast == True:
         clahe = cv2.createCLAHE(clipLimit = 1)
         img_rescale_2 = clahe.apply(blurred)
-        #print('low contrast')
+        print('low contrast')
     else:
+        p2, p98 = np.percentile(ma.compressed(blurred), [2, 98])
         img_rescale_2 = exposure.rescale_intensity(blurred, in_range=(p2, p98))
 
-    # Global thresholding
-    thresh, ret = cv2.threshold(img_rescale_2, 0 ,255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
-
-    # Getting the kernel to be used in Top-Hat
-    filterSize =(5, 5)
-    kernel = cv2.getStructuringElement(cv2.MORPH_RECT, filterSize)
-
-    # perform opening to remove noise
-    #opening = cv2.morphologyEx(ret, cv2.MORPH_OPEN, kernel)
-
-    # closing to fill some holes
-    closing = cv2.morphologyEx(ret, cv2.MORPH_CLOSE, kernel)
-
     if plot == True:
-        fig, axes = plt.subplots(1,3)
+        fig, axes = plt.subplots(1,2)
 
         axes[0].imshow(img, cmap='gray')
         axes[1].imshow(img_rescale_2, cmap='gray')
-        axes[2].imshow(closing, cmap='gray')
 
         plt.show()
         plt.close()
-    return(closing)
+    return(img_rescale_2)
     
 def get_contours(opening):
     # find the contours in the binary image
@@ -252,5 +317,18 @@ def segmentation(merged_img):
 
     return(res2)
 
+def img_hist(img):
+    #self.im_slice_norm = self.norm_im(self.im_slice)
+    hist, bins = exposure.histogram(img)
+    img_cdf, bins_cdf = exposure.cumulative_distribution(img)
+    
+    ax1 = plt.subplot()
+    l1, = ax1.plot(bins_cdf, img_cdf, 'r-.', alpha=0.6)
+    
+    ax2 = ax1.twinx()
+    l2, = ax2.plot(bins, hist, 'k')
 
+    plt.legend([l1, l2], ["CDF", "Histogram"])
 
+    plt.show()
+    plt.close()

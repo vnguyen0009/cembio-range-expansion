@@ -23,6 +23,4 @@ def make_dir(out_dir):
         os.makedirs(out_dir)
 
         print(f'Created directory: {out_dir}')
-    else:
-        print('Directory already exists')
 

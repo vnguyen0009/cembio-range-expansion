@@ -18,9 +18,9 @@ def load_pickle(in_path):
         data = pickle.load(f)
     return(data)
 
-def make_dir(out_dir):
+def make_dir(out_dir, verbose=False):
     if not os.path.exists(out_dir):
         os.makedirs(out_dir)
-
-        print(f'Created directory: {out_dir}')
+        if verbose ==True:
+            print(f'Created directory: {out_dir}')
 

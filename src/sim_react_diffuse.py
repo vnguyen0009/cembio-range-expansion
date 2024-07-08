@@ -9,7 +9,7 @@ import numpy as np
 import pde
 from skimage.draw import disk
 import random
-import numba as nb
+from pde.tools.numba import jit
 
 def init_density(ymax, xmax, radius, p1 = 0.5):
     mask1 = np.zeros(shape=(ymax,xmax))
@@ -87,7 +87,7 @@ class ReactDiffusePDE(pde.PDEBase):
         divergence_u = state.grid.make_operator("divergence", bc=self.bc)
         gradient_u = state.grid.make_operator("gradient", bc=self.bc)
 
-        @nb.njit
+        @jit
         def pde_rhs(state_data, t=0):
             """ compiled helper function evaluating right hand side """
             c1, c2 = state_data
@@ -149,7 +149,7 @@ class SingleStrainPDE(pde.PDEBase):
         divergence_u = state.grid.make_operator("divergence", bc=self.bc)
         gradient_u = state.grid.make_operator("gradient", bc=self.bc)
 
-        @nb.njit
+        @jit
         def pde_rhs(state_data, t=0):
             """ compiled helper function evaluating right hand side """
             c1 = state_data

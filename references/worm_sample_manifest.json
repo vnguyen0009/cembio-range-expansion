@@ -1,0 +1,108 @@
+{
+    "2024-09-27_image 2 species gut colonization in QZ0": {
+        "base_dir": "/Volumes/VN_T7/2024-09-27_image 2 species gut colonization in QZ0/",
+        "sample_map": {
+            "3_BC x BN.czi": "BigB0393-mClover x BigB0393-mNeptune",
+            "4_MC x 19N.czi": "Myb11-mClover x Jub19-mNeptune",
+            "5_BC x 19N.czi": "BigB0393-mClover x Jub19-mNeptune",
+            "6_19C x 19N.czi": "Jub19-mClover x Jub19-mNeptune",
+            "7_MC x 66N.czi": "Myb11-mClover x Jub66-mNeptune",
+            "8_BC x 66N.czi": "BigB0393-mClover x Jub66-mNeptune",
+            "9_19C x 66N.czi": "Jub19-mClover x Jub66-mNeptune",
+            "10_66C x 66N.czi": "Jub66-mClover x Jub66-mNeptune",
+            "0_Blank.czi": "Blank"
+        },
+        "darkfield_path": [
+            "/Volumes/VN_T7/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_1-OME TIFF-Export-01.ome.tiff",
+            "/Volumes/VN_T7/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_2-OME TIFF-Export-02.ome.tiff",
+            "/Volumes/VN_T7/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_3-OME TIFF-Export-03.ome.tiff"
+        ],
+        "gfp_path": [
+            "/Volumes/VN_T7/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_YFP flatfield_10ms_1-OME TIFF-Export-07.ome.tiff",
+            "/Volumes/VN_T7/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_YFP flatfield_10ms_2-OME TIFF-Export-08.ome.tiff",
+            "/Volumes/VN_T7/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_YFP flatfield_10ms_3-OME TIFF-Export-09.ome.tiff"
+        ],
+        "rfp_path": [
+            "/Volumes/VN_T7/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_RFP flatfield_2ms_1-OME TIFF-Export-04.ome.tiff",
+            "/Volumes/VN_T7/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_RFP flatfield_2ms_2-OME TIFF-Export-05.ome.tiff",
+            "/Volumes/VN_T7/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_RFP flatfield_2ms_3-OME TIFF-Export-06.ome.tiff"
+        ],
+        "ref_sample": "Myb11-mClover x Jub66-mNeptune_Z=1",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "max_proj":true
+    },
+    "2024-09-28_image 2 species gut colonization in QZ0": {
+        "base_dir": "/Volumes/VN_T7/2024-09-28_image 2 species gut colonization in QZ0/",
+        "sample_map": {
+            "1_MC x MN.czi": "Myb11-mClover x Myb11-mNeptune",
+            "2_MC x BN.czi": "Myb11-mClover x BigB0393-mNeptune",
+            "3_BC x BN.czi": "BigB0393-mClover x BigB0393-mNeptune",
+            "4_MC x 19N.czi": "Myb11-mClover x Jub19-mNeptune",
+            "5_BC x 19N.czi": "BigB0393-mClover x Jub19-mNeptune",
+            "6_19C x 19N.czi": "Jub19-mClover x Jub19-mNeptune",
+            "7_MC x 66N.czi": "Myb11-mClover x Jub66-mNeptune",
+            "8_BC x 66N.czi": "BigB0393-mClover x Jub66-mNeptune",
+            "9_19C x 66N.czi": "Jub19-mClover x Jub66-mNeptune",
+            "10_66C x 66N.czi": "Jub66-mClover x Jub66-mNeptune",
+            "0_Blank.czi": "Blank"
+        },
+        "darkfield_path": [
+            "/Volumes/VN_T7/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_1-OME TIFF-Export-01.ome.tiff",
+            "/Volumes/VN_T7/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_2-OME TIFF-Export-02.ome.tiff",
+            "/Volumes/VN_T7/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_3-OME TIFF-Export-03.ome.tiff"
+        ],
+        "gfp_path": [
+            "/Volumes/VN_T7/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_YFP flatfield_10ms_1-OME TIFF-Export-07.ome.tiff",
+            "/Volumes/VN_T7/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_YFP flatfield_10ms_2-OME TIFF-Export-08.ome.tiff",
+            "/Volumes/VN_T7/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_YFP flatfield_10ms_3-OME TIFF-Export-09.ome.tiff"
+        ],
+        "rfp_path": [
+            "/Volumes/VN_T7/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_RFP flatfield_2ms_1-OME TIFF-Export-04.ome.tiff",
+            "/Volumes/VN_T7/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_RFP flatfield_2ms_2-OME TIFF-Export-05.ome.tiff",
+            "/Volumes/VN_T7/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_RFP flatfield_2ms_3-OME TIFF-Export-06.ome.tiff"
+        ],
+        "ref_sample": "Myb11-mClover x Jub66-mNeptune_Z=2",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "max_proj":true
+    },
+    "2024-09-29_image 2 species gut colonization in QZ0": {
+        "base_dir": "/Volumes/VN_T7/2024-09-29_image 2 species gut colonization in QZ0/",
+        "sample_map": {
+            "1_MC x MN.czi": "Myb11-mClover x Myb11-mNeptune",
+            "2_MC x BN.czi": "Myb11-mClover x BigB0393-mNeptune",
+            "3_BC x BN.czi": "BigB0393-mClover x BigB0393-mNeptune",
+            "4_MC x 19N.czi": "Myb11-mClover x Jub19-mNeptune",
+            "5_BC x 19N.czi": "BigB0393-mClover x Jub19-mNeptune",
+            "6_19C x 19N.czi": "Jub19-mClover x Jub19-mNeptune",
+            "7_MC x 66N.czi": "Myb11-mClover x Jub66-mNeptune",
+            "8_BC x 66N.czi": "BigB0393-mClover x Jub66-mNeptune",
+            "9_19C x 66N.czi": "Jub19-mClover x Jub66-mNeptune",
+            "10_66C x 66N.czi": "Jub66-mClover x Jub66-mNeptune",
+            "0_Blank.czi": "Blank"
+        },
+        "darkfield_path": [
+            "/Volumes/VN_T7/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_1-OME TIFF-Export-01.ome.tiff",
+            "/Volumes/VN_T7/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_2-OME TIFF-Export-02.ome.tiff",
+            "/Volumes/VN_T7/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_3-OME TIFF-Export-03.ome.tiff"
+        ],
+        "gfp_path": [
+            "/Volumes/VN_T7/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_YFP flatfield_10ms_1-OME TIFF-Export-07.ome.tiff",
+            "/Volumes/VN_T7/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_YFP flatfield_10ms_2-OME TIFF-Export-08.ome.tiff",
+            "/Volumes/VN_T7/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_YFP flatfield_10ms_3-OME TIFF-Export-09.ome.tiff"
+        ],
+        "rfp_path": [
+            "/Volumes/VN_T7/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_RFP flatfield_2ms_1-OME TIFF-Export-04.ome.tiff",
+            "/Volumes/VN_T7/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_RFP flatfield_2ms_2-OME TIFF-Export-05.ome.tiff",
+            "/Volumes/VN_T7/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_RFP flatfield_2ms_3-OME TIFF-Export-06.ome.tiff"
+        ],
+        "ref_sample": "Myb11-mClover x Jub66-mNeptune_Z=2",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "max_proj":true
+    }
+}

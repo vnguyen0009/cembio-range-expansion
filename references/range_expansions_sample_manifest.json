@@ -1,0 +1,317 @@
+{
+    "2023-10-03_range expansion": {
+        "base_dir": "/Volumes/VN_T7/2023-10-03_range expansion/",
+        "sample_map": {
+            "TR2": "Myb11-mClover x Myb11-mScarlet",
+            "TR3": "Myb11-mClover x BigB0393-mScarlet",
+            "TR4": "BigB0393-mClover x BigB0393-mScarlet",
+            "TR5": "Myb11-mClover x Jub19-mScarlet",
+            "TR6": "BigB0393-mClover x Jub19-mScarlet",
+            "TR7": "Jub19-mClover x Jub19-mScarlet",
+            "TR8": "Myb11-mClover x Jub66-mScarlet",
+            "TR9": "BigB0393-mClover x Jub66-mScarlet",
+            "TR10": "Jub19-mClover x Jub66-mScarlet",
+            "TR11": "Jub66-mClover x Jub66-mScarlet",
+            "TR12": "blank"
+        },
+        "darkfield_path": [
+            "/Volumes/VN_T7/2023-10-03_range expansion/exported/20231003_range expansion_1-OME TIFF-Export-01.ome.tiff"
+        ],
+        "gfp_path": [
+            "/Volumes/VN_T7/2023-10-03_range expansion/exported/GFP flatfield_12.5ms-OME TIFF-Export-02.ome.tiff"
+        ],
+        "rfp_path": [
+            "/Volumes/VN_T7/2023-10-03_range expansion/exported/RFP flatfield_8ms-OME TIFF-Export-03.ome.tiff"
+        ],
+        "ref_sample": "Jub66-mClover x Jub66-mScarlet_T=22",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false
+    },
+    "2023-10-05_range expansion": {
+        "base_dir": "/Volumes/VN_T7/2023-10-05_range expansion/",
+        "sample_map": {
+            "TR2": "Myb11-mClover x Myb11-mScarlet",
+            "TR3": "Myb11-mClover x BigB0393-mScarlet",
+            "TR4": "BigB0393-mClover x BigB0393-mScarlet",
+            "TR5": "Myb11-mClover x Jub19-mScarlet",
+            "TR6": "BigB0393-mClover x Jub19-mScarlet",
+            "TR7": "Jub19-mClover x Jub19-mScarlet",
+            "TR8": "Myb11-mClover x Jub66-mScarlet",
+            "TR9": "BigB0393-mClover x Jub66-mScarlet",
+            "TR10": "Jub66-mClover x Jub66-mScarlet",
+            "TR11": "Jub19-mClover x Jub66-mScarlet",
+            "TR12": "blank"
+        },
+        "darkfield_path": [
+            "/Volumes/VN_T7/2023-10-05_range expansion/exported/20231005_range expansion_1-OME TIFF-Export-03.ome.tiff"
+        ],
+        "gfp_path": [
+            "/Volumes/VN_T7/2023-10-05_range expansion/exported/GFP flatfield_12.5ms-OME TIFF-Export-02.ome.tiff"
+        ],
+        "rfp_path": [
+            "/Volumes/VN_T7/2023-10-05_range expansion/exported/C3-RFP flatfield_8ms-OME TIFF-Export-01.ome.tif"
+        ],
+        "ref_sample": "Jub66-mClover x Jub66-mScarlet_T=48",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false
+    },
+    "2023-10-11_range expansion": {
+        "base_dir": "/Volumes/VN_T7/2023-10-11_range expansion/",
+        "sample_map": {
+            "TR2": "Myb11-mClover x Myb11-mScarlet",
+            "TR3": "Myb11-mClover x BigB0393-mScarlet",
+            "TR4": "BigB0393-mClover x BigB0393-mScarlet",
+            "TR5": "Myb11-mClover x Jub19-mScarlet",
+            "TR6": "BigB0393-mClover x Jub19-mScarlet",
+            "TR7": "Jub19-mClover x Jub19-mScarlet",
+            "TR8": "Myb11-mClover x Jub66-mScarlet",
+            "TR9": "BigB0393-mClover x Jub66-mScarlet",
+            "TR10": "Jub19-mClover x Jub66-mScarlet",
+            "TR11": "Jub66-mClover x Jub66-mScarlet",
+            "TR12": "blank"
+        },
+        "darkfield_path": [
+            "/Volumes/VN_T7/2023-10-11_range expansion/exported/20231011_range expansion_1-OME TIFF-Export-07.ome.tiff"
+        ],
+        "gfp_path": [
+            "/Volumes/VN_T7/2023-10-11_range expansion/exported/GFP_flatfield_12.5ms-OME TIFF-Export-01.ome.tiff"
+        ],
+        "rfp_path": [
+            "/Volumes/VN_T7/2023-10-11_range expansion/exported/RFP_flatfield_8ms-OME TIFF-Export-02.ome.tiff"
+        ],
+        "ref_sample": "Jub66-mClover x Jub66-mScarlet_T=48",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false
+    },
+    "2023-10-17_range expansion": {
+        "base_dir": "/Volumes/VN_T7/2023-10-17_range expansion/",
+        "sample_map": {
+            "TR2": "Myb11-mClover x Myb11-mScarlet",
+            "TR3": "Myb11-mClover x BigB0393-mScarlet",
+            "TR4": "BigB0393-mClover x BigB0393-mScarlet",
+            "TR5": "Myb11-mClover x Jub19-mScarlet",
+            "TR6": "BigB0393-mClover x Jub19-mScarlet",
+            "TR7": "Jub19-mClover x Jub19-mScarlet",
+            "TR8": "Myb11-mClover x Jub66-mScarlet",
+            "TR9": "BigB0393-mClover x Jub66-mScarlet",
+            "TR10": "Jub19-mClover x Jub66-mScarlet",
+            "TR11": "Jub66-mClover x Jub66-mScarlet",
+            "TR12": "blank"
+        },
+        "darkfield_path": [
+            "/Volumes/VN_T7/2023-10-17_range expansion/exported/20231011_range expansion_1-OME TIFF-Export-06.ome.tiff"
+        ],
+        "gfp_path": [
+            "/Volumes/VN_T7/2023-10-17_range expansion/exported/GFP_flatfield_12.5ms-OME TIFF-Export-01.ome.tiff"
+        ],
+        "rfp_path": [
+            "/Volumes/VN_T7/2023-10-17_range expansion/exported/RFP_flatfield_8ms-OME TIFF-Export-02.ome.tiff"
+        ],
+        "ref_sample": "Jub66-mClover x Jub66-mScarlet_T=48",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false
+    },
+    "2023-10-25_range expansion": {
+        "base_dir": "/Volumes/VN_T7/2023-10-25_range expansion/",
+        "sample_map": {
+            "TR2": "Myb11-mClover x Myb11-mScarlet (high density)",
+            "TR5": "Myb11-mClover x Jub19-mScarlet (high density)",
+            "TR6": "BigB0393-mClover x Jub19-mScarlet (high density)",
+            "TR7": "Jub19-mClover x Jub19-mScarlet (high density)",
+            "TR9": "BigB0393-mClover x Jub66-mScarlet (high density)",
+            "TR10": "Jub19-mClover x Jub66-mScarlet (high density)",
+            "TR11": "Jub66-mClover x Jub66-mScarlet (high density)",
+            "TR12": "blank"
+        },
+        "darkfield_path": [
+            "/Volumes/VN_T7/2023-10-25_range expansion/exported/20231024_range expansion_1-OME TIFF-Export-05.ome.tiff"
+        ],
+        "gfp_path": [
+            "/Volumes/VN_T7/2023-10-25_range expansion/exported/GFP_flatfield_12.5ms-OME TIFF-Export-03.ome.tiff"
+        ],
+        "rfp_path": [
+            "/Volumes/VN_T7/2023-10-25_range expansion/exported/RFP_flatfield_8ms-OME TIFF-Export-04.ome.tiff"
+        ],
+        "ref_sample": "Jub66-mClover x Jub66-mScarlet_T=48",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false
+    },
+    "2023-10-31_range expansion": {
+        "base_dir": "/Volumes/VN_T7/2023-10-31_range expansion/",
+        "sample_map": {
+            "TR2": "Myb11-mClover x Myb11-mScarlet (high density)",
+            "TR4": "BigB0393-mClover x BigB0393-mScarlet (high density)",
+            "TR5": "Myb11-mClover x Jub19-mScarlet (high density)",
+            "TR6": "BigB0393-mClover x Jub19-mScarlet (high density)",
+            "TR7": "Jub19-mClover x Jub19-mScarlet (high density)",
+            "TR10": "Jub19-mClover x Jub66-mScarlet (high density)",
+            "TR11": "Jub66-mClover x Jub66-mScarlet (high density)",
+            "TR12": "blank"
+        },
+        "darkfield_path": [
+            "/Volumes/VN_T7/2023-10-31_range expansion/exported/20231024_range expansion_1-OME TIFF-Export-10.ome.tiff"
+        ],
+        "gfp_path": [
+            "/Volumes/VN_T7/2023-10-31_range expansion/exported/GFP_flatfield_12.5ms-OME TIFF-Export-08.ome.tiff"
+        ],
+        "rfp_path": [
+            "/Volumes/VN_T7/2023-10-31_range expansion/exported/RFP_flatfield_8ms-OME TIFF-Export-09.ome.tiff"
+        ],
+        "ref_sample": "Jub66-mClover x Jub66-mScarlet_T=48",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false
+    },
+    "2023-11-30_range expansion": {
+        "base_dir": "/Volumes/VN_T7/2023-11-30_range expansion/",
+        "sample_map": {
+            "TR2": "Myb11-mClover x Myb11-mScarlet (high density)",
+            "TR3": "Myb11-mClover x BigB0393-mScarlet (high density)",
+            "TR4": "BigB0393-mClover x BigB0393-mScarlet (high density)",
+            "TR5": "Myb11-mClover x Jub66-mScarlet (high density)",
+            "TR6": "BigB0393-mClover x Jub66-mScarlet (high density)",
+            "TR7": "Myb11-mClover",
+            "TR8": "Myb11-mScarlet",
+            "TR9": "BigB0393-mClover",
+            "TR10": "BigB0393-mScarlet",
+            "TR11": "Jub66-mScarlet",
+            "TR12": "blank"
+        },
+        "darkfield_path": [
+            "/Volumes/VN_T7/2023-11-30_range expansion/exported/20231024_range expansion_1-OME TIFF-Export-13.ome.tiff"
+        ],
+        "gfp_path": [
+            "/Volumes/VN_T7/2023-11-30_range expansion/exported/GFP_flatfield_12.5ms-OME TIFF-Export-11.ome.tiff"
+        ],
+        "rfp_path": [
+            "/Volumes/VN_T7/2023-11-30_range expansion/exported/RFP_flatfield_8ms-OME TIFF-Export-12.ome.tiff"
+        ],
+        "ref_sample": "Jub66-mScarlet_T=48",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false
+    },
+    "2023-12-13_range expansion": {
+        "base_dir": "/Volumes/VN_T7/2023-12-13_range expansion/",
+        "sample_map": {
+            "TR1": "Myb11-mClover x BigB0393-mScarlet (high density)",
+            "TR3": "Myb11-mClover x Jub19-mScarlet (high density)",
+            "TR4": "Myb11-mClover x Jub66-mScarlet (high density)",
+            "TR5": "Jub19-mScarlet",
+            "TR6": "low Myb11-mClover",
+            "TR7": "low Myb11-mScarlet",
+            "TR8": "low BigB0393-mScarlet",
+            "TR9": "low Jub19-mScarlet",
+            "TR10": "low Jub66-mScarlet",
+            "TR12": "blank"
+        },
+        "darkfield_path": [
+            "/Volumes/VN_T7/2023-12-13_range expansion/exported/20231024_range expansion_1-OME TIFF-Export-16.ome.tiff"
+        ],
+        "gfp_path": [
+            "/Volumes/VN_T7/2023-12-13_range expansion/exported/GFP_flatfield_12.5ms-OME TIFF-Export-14.ome.tiff"
+        ],
+        "rfp_path": [
+            "/Volumes/VN_T7/2023-12-13_range expansion/exported/RFP_flatfield_8ms-OME TIFF-Export-15.ome.tiff"
+        ],
+        "ref_sample": "low Myb11-mClover_T=48",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false
+    },
+    "2024-01-15_range expansion": {
+        "base_dir": "/Volumes/VN_T7/2024-01-15_range expansion/",
+        "sample_map": {
+            "TR1": "Myb11-mClover x BigB0393-mScarlet (high density)",
+            "TR2": "BigB0393-mClover x BigB0393-mScarlet (high density)",
+            "TR3": "BigB0393-mClover x Jub19-mScarlet (high density)",
+            "TR4": "Jub19-mClover x Jub19-mScarlet (high density)",
+            "TR5": "BigB0393-mClover x Jub66-mScarlet (high density)",
+            "TR6": "Jub19-mClover x Jub66-mScarlet (high density)",
+            "TR7": "Jub66-mClover x Jub66-mScarlet (high density)",
+            "TR8": "Jub19-mClover",
+            "TR9": "Jub19-mScarlet",
+            "TR10": "Jub66-mClover",
+            "TR12": "blank"
+        },
+        "darkfield_path": [
+            "/Volumes/VN_T7/2024-01-15_range expansion/exported/20231024_range expansion_1-OME TIFF-Export-01.ome.tiff"
+        ],
+        "gfp_path": [
+            "/Volumes/VN_T7/2024-01-15_range expansion/exported/GFP_flatfield_12.5ms-OME TIFF-Export-02.ome.tiff"
+        ],
+        "rfp_path": [
+            "/Volumes/VN_T7/2024-01-15_range expansion/exported/RFP_flatfield_8ms-OME TIFF-Export-03.ome.tiff"
+        ],
+        "ref_sample": "Jub66-mClover x Jub66-mScarlet_T=48",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false
+    },
+    "2024-04-01_range expansion": {
+        "base_dir": "/Volumes/VN_T7/2024-04-01_range expansion/",
+        "sample_map": {
+            "TR1": "Jub19-mClover x Jub19-mScarlet",
+            "TR2": "Myb11-mClover x Jub66-mScarlet (high density)",
+            "TR3": "blank"
+        },
+        "darkfield_path": [
+            "/Volumes/VN_T7/2024-04-01_range expansion/exported/20231024_range expansion_1-OME TIFF-Export-01.ome.tiff"
+        ],
+        "gfp_path": [
+            "/Volumes/VN_T7/2024-04-01_range expansion/exported/GFP_flatfield_12.5ms-OME TIFF-Export-02.ome.tiff"
+        ],
+        "rfp_path": [
+            "/Volumes/VN_T7/2024-04-01_range expansion/exported/RFP_flatfield_8ms-OME TIFF-Export-03.ome.tiff"
+        ],
+        "ref_sample": "Myb11-mClover x Jub66-mScarlet (high density)_T=48",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false
+    },
+    "2024-09-04_3 species range expansion": {
+        "base_dir": "/Volumes/VN_T7/2024-09-04_3 species range expansion/",
+        "sample_map": {
+            "TR1": "BigB0393-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1",
+            "TR2": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1",
+            "TR3": "Myb11-mClover x BigB0393-mScarlet x Jub66-mTagBFP_rep1",
+            "TR4": "BigB0393-mClover x Jub19-mScarlet x Myb11-mTagBFP_rep1",
+            "TR5": "BigB0393-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep2",
+            "TR6": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep2",
+            "TR7": "Myb11-mClover x BigB0393-mScarlet x Jub66-mTagBFP_rep2",
+            "TR8": "BigB0393-mClover x Jub19-mScarlet x Myb11-mTagBFP_rep2",
+            "TR9": "BigB0393-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep3",
+            "TR10": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep3",
+            "TR11": "Myb11-mClover x BigB0393-mScarlet x Jub66-mTagBFP_rep3",
+            "TR12": "BigB0393-mClover x Jub19-mScarlet x Myb11-mTagBFP_rep3",
+            "TR13": "Blank"
+        },
+        "darkfield_path": [
+            "/Volumes/VN_T7/2024-09-04_3 species range expansion/exported/darkfield_1-OME TIFF-Export-10.ome.tiff"
+        ],
+        "gfp_path": [
+            "/Volumes/VN_T7/2024-09-04_3 species range expansion/exported/GFP_flatfield_12.5ms_1-OME TIFF-Export-04.ome.tiff",
+            "/Volumes/VN_T7/2024-09-04_3 species range expansion/exported/GFP_flatfield_12.5ms_2-OME TIFF-Export-05.ome.tiff",
+            "/Volumes/VN_T7/2024-09-04_3 species range expansion/exported/GFP_flatfield_12.5ms_3-OME TIFF-Export-06.ome.tiff"
+        ],
+        "rfp_path": [
+            "/Volumes/VN_T7/2024-09-04_3 species range expansion/exported/RFP_flatfield_8ms_1-OME TIFF-Export-07.ome.tiff",
+            "/Volumes/VN_T7/2024-09-04_3 species range expansion/exported/RFP_flatfield_8ms_2-OME TIFF-Export-08.ome.tiff",
+            "/Volumes/VN_T7/2024-09-04_3 species range expansion/exported/RFP_flatfield_8ms_3-OME TIFF-Export-09.ome.tiff"
+        ],
+        "bfp_path": [
+            "/Volumes/VN_T7/2024-09-04_3 species range expansion/exported/BFP_flatfield_60ms_1-OME TIFF-Export-01.ome.tiff",
+            "/Volumes/VN_T7/2024-09-04_3 species range expansion/exported/BFP_flatfield_60ms_2-OME TIFF-Export-02.ome.tiff",
+            "/Volumes/VN_T7/2024-09-04_3 species range expansion/exported/BFP_flatfield_60ms_3-OME TIFF-Export-03.ome.tiff"
+        ],
+        "ref_sample": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1_T=21",
+        "export_tiles": false,
+        "correct_tiles": true,
+        "stitch_tiles": true
+    }
+}

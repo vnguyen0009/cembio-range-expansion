@@ -31,7 +31,7 @@
         "export_tiles": false,
         "correct_tiles": false,
         "stitch_tiles": false,
-        "max_proj":true
+        "max_proj": false
     },
     "2024-09-28_image 2 species gut colonization in QZ0": {
         "base_dir": "/Volumes/VN_T7/2024-09-28_image 2 species gut colonization in QZ0/",
@@ -67,7 +67,7 @@
         "export_tiles": false,
         "correct_tiles": false,
         "stitch_tiles": false,
-        "max_proj":true
+        "max_proj": false
     },
     "2024-09-29_image 2 species gut colonization in QZ0": {
         "base_dir": "/Volumes/VN_T7/2024-09-29_image 2 species gut colonization in QZ0/",
@@ -103,6 +103,34 @@
         "export_tiles": false,
         "correct_tiles": false,
         "stitch_tiles": false,
-        "max_proj":true
+        "max_proj": false
+    },
+    "2024-10-24_image 2 species gut colonization": {
+        "base_dir": "/Volumes/VN_T7/2024-10-24_image 2 species gut colonization/",
+        "sample_map": {
+            "1_MC x MN.czi": "Myb11-mClover x Myb11-mNeptune",
+            "2_MC x BN.czi": "Myb11-mClover x BigB0393-mNeptune",
+            "0_Blank.czi": "Blank"
+        },
+        "darkfield_path": [
+            "/Volumes/VN_T7/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_1-OME TIFF-Export-01.ome.tiff",
+            "/Volumes/VN_T7/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_2-OME TIFF-Export-02.ome.tiff",
+            "/Volumes/VN_T7/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_3-OME TIFF-Export-03.ome.tiff"
+        ],
+        "gfp_path": [
+            "/Volumes/VN_T7/2024-10-24_image 2 species gut colonization/exported/2024-10-28_YFP flatfield_10ms_1-OME TIFF-Export-04.ome.tiff",
+            "/Volumes/VN_T7/2024-10-24_image 2 species gut colonization/exported/2024-10-28_YFP flatfield_10ms_2-OME TIFF-Export-06.ome.tiff",
+            "/Volumes/VN_T7/2024-10-24_image 2 species gut colonization/exported/2024-10-28_YFP flatfield_10ms_3-OME TIFF-Export-08.ome.tiff"
+        ],
+        "rfp_path": [
+            "/Volumes/VN_T7/2024-10-24_image 2 species gut colonization/exported/2024-10-28_RFP flatfield_2ms_1-OME TIFF-Export-01.ome.tiff",
+            "/Volumes/VN_T7/2024-10-24_image 2 species gut colonization/exported/2024-10-28_RFP flatfield_2ms_2-OME TIFF-Export-02.ome.tiff",
+            "/Volumes/VN_T7/2024-10-24_image 2 species gut colonization/exported/2024-10-28_RFP flatfield_2ms_3-OME TIFF-Export-03.ome.tiff"
+        ],
+        "ref_sample": "",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "max_proj": false
     }
 }

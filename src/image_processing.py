@@ -7,11 +7,30 @@
 @Desc    :   None
 '''
 
-from aicspylibczi import CziFile
+#from aicspylibczi import CziFile
 import numpy as np
 import tifffile
-import os
+#import os
 import struct
+from skimage import exposure
+import matplotlib.pyplot as plt
+
+# get histogram for pixel intensity values
+def img_hist(img):
+    #self.im_slice_norm = self.norm_im(self.im_slice)
+    hist, bins = exposure.histogram(img)
+    img_cdf, bins_cdf = exposure.cumulative_distribution(img)
+    
+    ax1 = plt.subplot()
+    l1, = ax1.plot(bins_cdf, img_cdf, 'r-.', alpha=0.6)
+    
+    ax2 = ax1.twinx()
+    l2, = ax2.plot(bins, hist, 'k')
+
+    plt.legend([l1, l2], ["CDF", "Histogram"])
+
+    plt.show()
+    plt.close()
 
 def get_tile_pos(reader):    
     tile_info = reader.get_all_mosaic_tile_bounding_boxes(T=0, C=0)

@@ -26,7 +26,10 @@
         "ref_sample": "Jub66-mClover x Jub66-mScarlet_T=22",
         "export_tiles": false,
         "correct_tiles": false,
-        "stitch_tiles": false
+        "stitch_tiles": false,
+        "crop_stitched": false,
+        "segment_colony": false,
+        "segment_FP": false
     },
     "2023-10-05_range expansion": {
         "base_dir": "/Volumes/VN_T7/2023-10-05_range expansion/",
@@ -55,7 +58,10 @@
         "ref_sample": "Jub66-mClover x Jub66-mScarlet_T=48",
         "export_tiles": false,
         "correct_tiles": false,
-        "stitch_tiles": false
+        "stitch_tiles": false,
+        "crop_stitched": false,
+        "segment_colony": false,
+        "segment_FP": false
     },
     "2023-10-11_range expansion": {
         "base_dir": "/Volumes/VN_T7/2023-10-11_range expansion/",
@@ -84,7 +90,10 @@
         "ref_sample": "Jub66-mClover x Jub66-mScarlet_T=48",
         "export_tiles": false,
         "correct_tiles": false,
-        "stitch_tiles": false
+        "stitch_tiles": false,
+        "crop_stitched": false,
+        "segment_colony": false,
+        "segment_FP": false
     },
     "2023-10-17_range expansion": {
         "base_dir": "/Volumes/VN_T7/2023-10-17_range expansion/",
@@ -113,7 +122,10 @@
         "ref_sample": "Jub66-mClover x Jub66-mScarlet_T=48",
         "export_tiles": false,
         "correct_tiles": false,
-        "stitch_tiles": false
+        "stitch_tiles": false,
+        "crop_stitched": false,
+        "segment_colony": false,
+        "segment_FP": false
     },
     "2023-10-25_range expansion": {
         "base_dir": "/Volumes/VN_T7/2023-10-25_range expansion/",
@@ -139,7 +151,10 @@
         "ref_sample": "Jub66-mClover x Jub66-mScarlet_T=48",
         "export_tiles": false,
         "correct_tiles": false,
-        "stitch_tiles": false
+        "stitch_tiles": false,
+        "crop_stitched": false,
+        "segment_colony": false,
+        "segment_FP": false
     },
     "2023-10-31_range expansion": {
         "base_dir": "/Volumes/VN_T7/2023-10-31_range expansion/",
@@ -165,7 +180,10 @@
         "ref_sample": "Jub66-mClover x Jub66-mScarlet_T=48",
         "export_tiles": false,
         "correct_tiles": false,
-        "stitch_tiles": false
+        "stitch_tiles": false,
+        "crop_stitched": false,
+        "segment_colony": false,
+        "segment_FP": false
     },
     "2023-11-30_range expansion": {
         "base_dir": "/Volumes/VN_T7/2023-11-30_range expansion/",
@@ -194,7 +212,10 @@
         "ref_sample": "Jub66-mScarlet_T=48",
         "export_tiles": false,
         "correct_tiles": false,
-        "stitch_tiles": false
+        "stitch_tiles": false,
+        "crop_stitched": false,
+        "segment_colony": false,
+        "segment_FP": false
     },
     "2023-12-13_range expansion": {
         "base_dir": "/Volumes/VN_T7/2023-12-13_range expansion/",
@@ -222,7 +243,10 @@
         "ref_sample": "low Myb11-mClover_T=48",
         "export_tiles": false,
         "correct_tiles": false,
-        "stitch_tiles": false
+        "stitch_tiles": false,
+        "crop_stitched": false,
+        "segment_colony": false,
+        "segment_FP": false
     },
     "2024-01-15_range expansion": {
         "base_dir": "/Volumes/VN_T7/2024-01-15_range expansion/",
@@ -251,7 +275,10 @@
         "ref_sample": "Jub66-mClover x Jub66-mScarlet_T=48",
         "export_tiles": false,
         "correct_tiles": false,
-        "stitch_tiles": false
+        "stitch_tiles": false,
+        "crop_stitched": false,
+        "segment_colony": false,
+        "segment_FP": false
     },
     "2024-04-01_range expansion": {
         "base_dir": "/Volumes/VN_T7/2024-04-01_range expansion/",
@@ -272,10 +299,13 @@
         "ref_sample": "Myb11-mClover x Jub66-mScarlet (high density)_T=48",
         "export_tiles": false,
         "correct_tiles": false,
-        "stitch_tiles": false
+        "stitch_tiles": false,
+        "crop_stitched": false,
+        "segment_colony": false,
+        "segment_FP": false
     },
-    "2024-09-04_3 species range expansion": {
-        "base_dir": "/Volumes/VN_T7/2024-09-04_3 species range expansion/",
+    "2024-10-23_3 species range expansion": {
+        "base_dir": "/Volumes/VN_T7/2024-10-23_3 species range expansion/",
         "sample_map": {
             "TR1": "BigB0393-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1",
             "TR2": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1",
@@ -292,26 +322,121 @@
             "TR13": "Blank"
         },
         "darkfield_path": [
-            "/Volumes/VN_T7/2024-09-04_3 species range expansion/exported/darkfield_1-OME TIFF-Export-10.ome.tiff"
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_1-OME TIFF-Export-01.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_2-OME TIFF-Export-02.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_3-OME TIFF-Export-03.ome.tiff"
         ],
         "gfp_path": [
-            "/Volumes/VN_T7/2024-09-04_3 species range expansion/exported/GFP_flatfield_12.5ms_1-OME TIFF-Export-04.ome.tiff",
-            "/Volumes/VN_T7/2024-09-04_3 species range expansion/exported/GFP_flatfield_12.5ms_2-OME TIFF-Export-05.ome.tiff",
-            "/Volumes/VN_T7/2024-09-04_3 species range expansion/exported/GFP_flatfield_12.5ms_3-OME TIFF-Export-06.ome.tiff"
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_1-OME TIFF-Export-04.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_2-OME TIFF-Export-05.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_3-OME TIFF-Export-06.ome.tiff"
         ],
         "rfp_path": [
-            "/Volumes/VN_T7/2024-09-04_3 species range expansion/exported/RFP_flatfield_8ms_1-OME TIFF-Export-07.ome.tiff",
-            "/Volumes/VN_T7/2024-09-04_3 species range expansion/exported/RFP_flatfield_8ms_2-OME TIFF-Export-08.ome.tiff",
-            "/Volumes/VN_T7/2024-09-04_3 species range expansion/exported/RFP_flatfield_8ms_3-OME TIFF-Export-09.ome.tiff"
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_1-OME TIFF-Export-07.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_2-OME TIFF-Export-08.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_3-OME TIFF-Export-09.ome.tiff"
         ],
         "bfp_path": [
-            "/Volumes/VN_T7/2024-09-04_3 species range expansion/exported/BFP_flatfield_60ms_1-OME TIFF-Export-01.ome.tiff",
-            "/Volumes/VN_T7/2024-09-04_3 species range expansion/exported/BFP_flatfield_60ms_2-OME TIFF-Export-02.ome.tiff",
-            "/Volumes/VN_T7/2024-09-04_3 species range expansion/exported/BFP_flatfield_60ms_3-OME TIFF-Export-03.ome.tiff"
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_1-OME TIFF-Export-01.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_2-OME TIFF-Export-02.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_3-OME TIFF-Export-03.ome.tiff"
         ],
-        "ref_sample": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1_T=21",
+        "ref_sample": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep3_T=24",
         "export_tiles": false,
-        "correct_tiles": true,
-        "stitch_tiles": true
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "crop_stitched": false,
+        "segment_colony": false,
+        "segment_FP": true
+    },
+    "2024-10-25_3 species range expansion": {
+        "base_dir": "/Volumes/VN_T7/2024-10-25_3 species range expansion/",
+        "sample_map": {
+            "TR1": "BigB0393-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1",
+            "TR2": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1",
+            "TR3": "Myb11-mClover x BigB0393-mScarlet x Jub66-mTagBFP_rep1",
+            "TR4": "BigB0393-mClover x Jub19-mScarlet x Myb11-mTagBFP_rep1",
+            "TR5": "BigB0393-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep2",
+            "TR6": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep2",
+            "TR7": "Myb11-mClover x BigB0393-mScarlet x Jub66-mTagBFP_rep2",
+            "TR8": "BigB0393-mClover x Jub19-mScarlet x Myb11-mTagBFP_rep2",
+            "TR9": "BigB0393-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep3",
+            "TR10": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep3",
+            "TR11": "Myb11-mClover x BigB0393-mScarlet x Jub66-mTagBFP_rep3",
+            "TR12": "BigB0393-mClover x Jub19-mScarlet x Myb11-mTagBFP_rep3",
+            "TR13": "Blank"
+        },
+        "darkfield_path": [
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_1-OME TIFF-Export-01.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_2-OME TIFF-Export-02.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_3-OME TIFF-Export-03.ome.tiff"
+        ],
+        "gfp_path": [
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_1-OME TIFF-Export-04.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_2-OME TIFF-Export-05.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_3-OME TIFF-Export-06.ome.tiff"
+        ],
+        "rfp_path": [
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_1-OME TIFF-Export-07.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_2-OME TIFF-Export-08.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_3-OME TIFF-Export-09.ome.tiff"
+        ],
+        "bfp_path": [
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_1-OME TIFF-Export-01.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_2-OME TIFF-Export-02.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_3-OME TIFF-Export-03.ome.tiff"
+        ],
+        "ref_sample": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1_T=24",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "crop_stitched": false,
+        "segment_colony": false,
+        "segment_FP": false
+    },
+    "2024-10-30_3 species range expansion": {
+        "base_dir": "/Volumes/VN_T7/2024-10-30_3 species range expansion/",
+        "sample_map": {
+            "TR1": "BigB0393-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1",
+            "TR2": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1",
+            "TR3": "Myb11-mClover x BigB0393-mScarlet x Jub66-mTagBFP_rep1",
+            "TR4": "BigB0393-mClover x Jub19-mScarlet x Myb11-mTagBFP_rep1",
+            "TR5": "BigB0393-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep2",
+            "TR6": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep2",
+            "TR7": "Myb11-mClover x BigB0393-mScarlet x Jub66-mTagBFP_rep2",
+            "TR8": "BigB0393-mClover x Jub19-mScarlet x Myb11-mTagBFP_rep2",
+            "TR9": "BigB0393-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep3",
+            "TR10": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep3",
+            "TR11": "Myb11-mClover x BigB0393-mScarlet x Jub66-mTagBFP_rep3",
+            "TR12": "BigB0393-mClover x Jub19-mScarlet x Myb11-mTagBFP_rep3",
+            "TR13": "Blank"
+        },
+        "darkfield_path": [
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_1-OME TIFF-Export-01.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_2-OME TIFF-Export-02.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_3-OME TIFF-Export-03.ome.tiff"
+        ],
+        "gfp_path": [
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_1-OME TIFF-Export-04.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_2-OME TIFF-Export-05.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_3-OME TIFF-Export-06.ome.tiff"
+        ],
+        "rfp_path": [
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_1-OME TIFF-Export-07.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_2-OME TIFF-Export-08.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_3-OME TIFF-Export-09.ome.tiff"
+        ],
+        "bfp_path": [
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_1-OME TIFF-Export-01.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_2-OME TIFF-Export-02.ome.tiff",
+            "/Volumes/VN_T7/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_3-OME TIFF-Export-03.ome.tiff"
+        ],
+        "ref_sample": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep3_T=24",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "crop_stitched": false,
+        "segment_colony": false,
+        "segment_FP": false
     }
 }

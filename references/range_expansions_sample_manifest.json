@@ -347,7 +347,7 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": true
+        "segment_FP": false
     },
     "2024-10-25_3 species range expansion": {
         "base_dir": "/Volumes/VN_T7/2024-10-25_3 species range expansion/",

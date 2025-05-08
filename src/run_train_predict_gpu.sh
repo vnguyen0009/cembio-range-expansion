@@ -4,7 +4,7 @@
 #SBATCH --gres=gpu:v100-sxm2:1
 #SBATCH --time=2:00:00
 #SBATCH --job-name=gpu_run
-#SBATCH --mem=24GB
+#SBATCH --mem=16GB
 #SBATCH --ntasks=2
 
 

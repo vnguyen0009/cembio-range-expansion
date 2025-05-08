@@ -75,11 +75,11 @@ def model_predict(test_train_path, weights_fh):
     in_train = tifffile.imread(train_fh)
     in_test = tifffile.imread(test_fh)
 
-    train_imgs = in_train[:,:,:,chan_idx]
-    train_masks = in_train[:,:,:,mask_idx]
+    train_imgs = in_train[:,:,:,chan_idx2]
+    train_masks = in_train[:,:,:,mask_idx2]
 
-    test_imgs = in_test[:,:,:,chan_idx]
-    test_masks = in_test[:,:,:,mask_idx]
+    test_imgs = in_test[:,:,:,chan_idx2]
+    test_masks = in_test[:,:,:,mask_idx2]
 
     min_dist = np.min(train_imgs[:,:,:,0])
     max_dist = np.max(train_imgs[:,:,:,0])
@@ -87,11 +87,14 @@ def model_predict(test_train_path, weights_fh):
     norm_train_imgs = norm_input(train_imgs,max_dist, min_dist)
     norm_test_imgs = norm_input(test_imgs,max_dist, min_dist)
     
-    run_batch_model_predict(norm_train_imgs, train_masks)
-    run_batch_model_predict(norm_test_imgs, test_masks)
+    y_pred_train = run_batch_model_predict(norm_train_imgs, train_masks)
+    y_pred_test = run_batch_model_predict(norm_test_imgs, test_masks)
     
-
-
+    out_y_train = os.path.join(test_train_path, 'TRAIN_set_y_pred.tiff')
+    out_y_test = os.path.join(test_train_path, 'TEST_set_y_pred.tiff')
+    
+    tifffile.imwrite(out_y_train, y_pred_train)
+    tifffile.imwrite(out_y_test, y_pred_test)
     
 
 def train_model(patches_path, batch_size, model_name):
@@ -307,6 +310,8 @@ def norm_input(imgs,max_dist, min_dist):
         
 def run_batch_model_predict(in_imgs, in_masks, model):
     num_imgs = in_imgs.shape[0]
+    
+    out_img = np.zeros(in_imgs.shape)
 
     for ii in range(0,num_imgs):
         img = in_imgs[ii]
@@ -322,7 +327,9 @@ def run_batch_model_predict(in_imgs, in_masks, model):
         result_mask = np.zeros(result.shape, dtype=np.uint16)
         result_mask[result > 0.5] = 1
         
-        tifffile.imwrite()
+        out_img[ii] = result_mask
+        
+    return(out_img)
 
 def f1_score_thresholded(y_true, y_pred, threshold=0.5):
     y_pred = tf.cast(y_pred > threshold, tf.float32)  # Apply threshold
@@ -402,8 +409,15 @@ if __name__ == "__main__":
     train_dat_dir = os.path.join(base_dir, 'training_data')
     test_train_path = os.path.join(train_dat_dir, 'test_train')
     patches_path = os.path.join(train_dat_dir, 'patches')
+    checkpoint_dir = os.path.join("models/",model_name)
+    best_checkpoint_path = os.path.join(checkpoint_dir, f"{model_name}_best_weights.hdf5")
     
+    print(f"Processing test and training data...")
     create_test_train_patches(folder_path, patches_path, test_train_path)
+    
+    print(f"Training model {model_name}...")
     train_model(patches_path, batch_size, model_name)
-
+    
+    print(f"Running model predict...")
+    model_predict(test_train_path, best_checkpoint_path)
     

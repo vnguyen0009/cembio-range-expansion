@@ -97,7 +97,7 @@ def model_predict(test_train_path, weights_fh):
     tifffile.imwrite(out_y_test, y_pred_test)
     
 
-def train_model(patches_path, batch_size, model_name):
+def run_train_model(patches_path, batch_size, model_name):
     # Generator functions
     def train_generator():
         for i in range(len(X_train)):
@@ -416,7 +416,7 @@ if __name__ == "__main__":
     create_test_train_patches(folder_path, patches_path, test_train_path)
     
     print(f"Training model {model_name}...")
-    train_model(patches_path, batch_size, model_name)
+    run_train_model(patches_path, batch_size, model_name)
     
     print(f"Running model predict...")
     model_predict(test_train_path, best_checkpoint_path)

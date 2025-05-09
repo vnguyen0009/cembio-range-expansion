@@ -42,9 +42,9 @@ if gpus:
         print(e)
 
 # install custom packages
-from . import make_test_train
-from . import train_model
-from . import myResnetUnetBuilder as res
+import make_test_train
+import train_model
+import myResnetUnetBuilder as res
 
 # define global variables
 global seed

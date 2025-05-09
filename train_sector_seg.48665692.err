@@ -1,0 +1,12 @@
+
+ArgumentError: activate does not accept more than one argument:
+['/scratch/nguyen.vy4/cembio-range-expansion/data/interim/range_expansions/sector_segmentation_ML/training_1/mask_and_chan_imgs', 'chan_segmentation_2class_model_bce_jaccard_loss_resnet16', '64']
+
+
+2025-05-09 11:39:51.315861: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2025-05-09 11:39:55.739699: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Traceback (most recent call last):
+  File "/home/nguyen.vy4/cembio-range-expansion/src/run_train_predict_gpu.py", line 45, in <module>
+    from src import make_test_train
+ModuleNotFoundError: No module named 'src'

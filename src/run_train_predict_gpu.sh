@@ -26,5 +26,5 @@ echo "Input data: $1"
 echo "Model name: $2"
 echo "Batch size: $3"
 
-python3 run_train_predict_gpu.py --in_dir $1 --model_name $2 --batch_size $3
+python3 src/run_train_predict_gpu.py --in_dir $1 --model_name $2 --batch_size $3
 

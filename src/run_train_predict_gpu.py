@@ -87,8 +87,8 @@ def model_predict(test_train_path, weights_fh):
     norm_train_imgs = norm_input(train_imgs,max_dist, min_dist)
     norm_test_imgs = norm_input(test_imgs,max_dist, min_dist)
     
-    y_pred_train = run_batch_model_predict(norm_train_imgs, train_masks)
-    y_pred_test = run_batch_model_predict(norm_test_imgs, test_masks)
+    y_pred_train = run_batch_model_predict(norm_train_imgs, train_masks, model)
+    y_pred_test = run_batch_model_predict(norm_test_imgs, test_masks, model)
     
     out_y_train = os.path.join(test_train_path, 'TRAIN_set_y_pred.tiff')
     out_y_test = os.path.join(test_train_path, 'TEST_set_y_pred.tiff')

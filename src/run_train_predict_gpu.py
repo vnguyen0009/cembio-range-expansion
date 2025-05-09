@@ -219,8 +219,7 @@ def run_train_model(patches_path, batch_size, model_name):
                                             restore_best_weights=True)
 
 
-    #callbacks = [csv_logger, b_checkpoint_callback,l_checkpoint_callback]
-    callbacks = [csv_logger, b_checkpoint_callback,l_checkpoint_callback, earlystopping]
+    cb = [csv_logger, b_checkpoint_callback,l_checkpoint_callback, earlystopping]
 
     history = model.fit(
         train_ds,
@@ -228,7 +227,7 @@ def run_train_model(patches_path, batch_size, model_name):
         steps_per_epoch=len(X_train) // batch_size,
         validation_steps=len(X_test) // batch_size,
         epochs=25,
-        callbacks=callbacks
+        callbacks=cb
     )
     
     # clean-up

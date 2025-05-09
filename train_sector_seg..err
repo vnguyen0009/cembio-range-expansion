@@ -1,0 +1,10 @@
+src/run_train_predict_gpu.sh: line 17: /home/nguyen.vy4/miniconda3/bin/activate: No such file or directory
+src/run_train_predict_gpu.sh: line 18: module: command not found
+src/run_train_predict_gpu.sh: line 20: /home/nguyen.vy4/miniconda3/etc/profile.d/conda.sh: No such file or directory
+
+CondaError: Run 'conda init' before 'conda activate'
+
+Traceback (most recent call last):
+  File "/Users/vynguyen/Library/CloudStorage/OneDrive-NortheasternUniversity/levine_lab/projects/cembio-range-expansion/src/run_train_predict_gpu.py", line 15, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'

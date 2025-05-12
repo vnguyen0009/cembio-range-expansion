@@ -130,6 +130,8 @@ def run_train_model(patches_path, batch_size, model_name):
     # Normalize distance maps for input data
     min_dist = np.min(img_patches_sub_train[:,:,:,0])
     max_dist = np.max(img_patches_sub_train[:,:,:,0])
+    
+    print(f"Distance values used to normalize distance map: Min: {min_dist}, Max: {max_dist}")
 
     for ii in range(img_patches_sub_train.shape[0]):
         colony_norm = train_model.minmax_norm_im_float32(img_patches_sub_train[ii,:,:,0], max_dist, min_dist)

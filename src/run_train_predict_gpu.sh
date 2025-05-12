@@ -4,10 +4,8 @@
 #SBATCH --gres=gpu:v100-sxm2:1
 #SBATCH --time=2:00:00
 #SBATCH --job-name=gpu_run
-#SBATCH --mem=32GB
+#SBATCH --mem=64GB
 #SBATCH --ntasks=2
-
-echo 1 > /proc/sys/vm/overcommit_memory
 
 OUTFILE="train_sector_seg.${SLURM_JOB_ID}.out"
 ERRFILE="train_sector_seg.${SLURM_JOB_ID}.err"

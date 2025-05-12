@@ -7,6 +7,7 @@
 #SBATCH --mem=32GB
 #SBATCH --ntasks=2
 
+echo 1 > /proc/sys/vm/overcommit_memory
 
 OUTFILE="train_sector_seg.${SLURM_JOB_ID}.out"
 ERRFILE="train_sector_seg.${SLURM_JOB_ID}.err"

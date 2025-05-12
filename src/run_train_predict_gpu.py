@@ -52,7 +52,7 @@ global chan_idx
 global mask_idx
 
 seed = 5
-chan_idx = [2,4,5] # index of input channels in 'folder_path'
+chan_idx = [2,3,4,5] # index of input channels in 'folder_path'
 mask_idx = [0,1] # index of segmentation masks in 'folder_path'
 
 def model_predict(test_train_path, weights_fh):
@@ -310,7 +310,7 @@ def norm_input(imgs,max_dist, min_dist):
 def run_batch_model_predict(in_imgs, in_masks, model):
     num_imgs = in_imgs.shape[0]
     
-    out_img = np.zeros(in_imgs.shape)
+    out_img = np.zeros(in_masks.shape)
 
     for ii in range(0,num_imgs):
         img = in_imgs[ii]

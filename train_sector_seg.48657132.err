@@ -1,6 +1,0 @@
-
-ArgumentError: activate does not accept more than one argument:
-['/scratch/nguyen.vy4/cembio-range-expansion/data/interim/range_expansions/sector_segmentation_ML/training_1/mask_and_chan_imgs', 'chan_segmentation_2class_model_bce_jaccard_loss_resnet16', '64']
-
-
-python3: can't open file '/home/nguyen.vy4/cembio-range-expansion/run_train_predict_gpu.py': [Errno 2] No such file or directory

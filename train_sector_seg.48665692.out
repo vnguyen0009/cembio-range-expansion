@@ -1,6 +1,0 @@
-Training model...
-Input data: /scratch/nguyen.vy4/cembio-range-expansion/data/interim/range_expansions/sector_segmentation_ML/training_1/mask_and_chan_imgs
-Model name: chan_segmentation_2class_model_bce_jaccard_loss_resnet16
-Batch size: 64
-Segmentation Models: using `tf.keras` framework.
-found_gpu!: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]

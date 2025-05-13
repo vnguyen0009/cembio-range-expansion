@@ -7,6 +7,7 @@
 #SBATCH --mem=64GB
 #SBATCH --ntasks=2
 
+
 OUTFILE="train_sector_seg.${SLURM_JOB_ID}.out"
 ERRFILE="train_sector_seg.${SLURM_JOB_ID}.err"
 

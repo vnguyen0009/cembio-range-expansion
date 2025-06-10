@@ -8,6 +8,69 @@
 '''
 import numpy as np
 import tensorflow as tf 
+from tensorflow.keras import backend as K
+
+# Performance functions
+def f1_score_thresholded(y_true, y_pred, threshold=0.5):
+    y_pred = tf.cast(y_pred > threshold, tf.float32)  # Apply threshold
+
+    tp = K.sum(y_true * y_pred)
+    fp = K.sum(y_pred) - tp
+    fn = K.sum(y_true) - tp
+
+    f1 = (2 * tp) / (2 * tp + fp + fn + K.epsilon())  # Avoid division by zero
+    return f1
+
+def precision_thresholded(y_true, y_pred, threshold=0.5):
+    y_pred = tf.cast(y_pred > threshold, tf.float32)
+
+    tp = K.sum(y_true * y_pred)
+    fp = K.sum(y_pred) - tp
+
+    precision = tp / (tp + fp + K.epsilon())  # Avoid division by zero
+    return precision
+
+def recall_thresholded(y_true, y_pred, threshold=0.5):
+    y_pred = tf.cast(y_pred > threshold, tf.float32)
+
+    tp = K.sum(y_true * y_pred)
+    fn = K.sum(y_true) - tp
+
+    recall = tp / (tp + fn + K.epsilon())  # Avoid division by zero
+    return recall
+
+def iou_score_thresholded(y_true, y_pred, threshold=0.5):
+    y_pred = tf.cast(y_pred > threshold, tf.float32)
+
+    intersection = K.sum(y_true * y_pred)
+    union = K.sum(y_true) + K.sum(y_pred) - intersection
+
+    return (intersection + K.epsilon()) / (union + K.epsilon())
+
+def jaccard_loss(y_true, y_pred, smooth=1e-6, threshold=0.5):
+    """
+    Compute Jaccard loss (1 - IoU) with thresholded predictions.
+    """
+    y_pred = tf.cast(y_pred > threshold, tf.float32)  # Apply threshold
+
+    intersection = K.sum(y_true * y_pred, axis=[1,2,3])  # Sum over spatial dimensions
+    union = K.sum(y_true, axis=[1,2,3]) + K.sum(y_pred, axis=[1,2,3]) - intersection
+
+    jaccard = (intersection + smooth) / (union + smooth)
+    return 1 - K.mean(jaccard)  # Mean over batch
+
+def bce_jaccard_loss(y_true, y_pred, alpha=0.5, threshold=0.5):
+    """
+    Combined Binary Cross-Entropy (BCE) and Jaccard loss.
+    """
+    # Binary Cross-Entropy loss
+    bce = tf.keras.losses.binary_crossentropy(y_true, y_pred)
+
+    # Jaccard loss
+    jaccard = jaccard_loss(y_true, y_pred, threshold=threshold)
+
+    # Weighted combination of both losses
+    return alpha * bce + (1 - alpha) * jaccard
 
 # Normalize Data
 # https://chatgpt.com/share/67940723-5614-8000-9e14-c4843beda0db

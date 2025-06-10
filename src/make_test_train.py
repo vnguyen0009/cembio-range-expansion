@@ -13,6 +13,7 @@ import cv2
 from skimage import measure
 import tensorflow as tf
 from matplotlib import pyplot as plt
+from tqdm import tqdm
 
 def create_colony_interior_distance_map(binary_image):
     """
@@ -132,7 +133,90 @@ def check_mask_exclude_neg(mask, frac, prob):
         return 1
     else:
         return 0
+'''    
+def patches_in_batches(X_data, y_data, py, px, sy, sx, frac, prob, img_output_file, mask_output_file, batch_size=1):
+    num_batches = len(X_data) // batch_size
+    num_chans = X_data.shape[3]
+    num_masks = y_data.shape[3]
+    
+    # Initialize counters and first-time flag
+    total_patches = 0
+    first_write = True
+    
+    for i in range(num_batches):
+        batch_X = X_data[i * batch_size : (i+1) * batch_size]
+        batch_y = y_data[i * batch_size : (i+1) * batch_size]
+        
+        im_patches_X_batch = tf.image.extract_patches(images=batch_X,
+                               sizes=[1, py, px, 1],
+                               strides=[1, sy, sx, 1],
+                               rates=[1, 1, 1, 1],
+                               padding='VALID')
+        
+        mask_patches_y_batch = tf.image.extract_patches(images=batch_y,
+                               sizes=[1, py, px, 1],
+                               strides=[1, sy, sx, 1],
+                               rates=[1, 1, 1, 1],
+                               padding='VALID')
+        mask_patches_reshaped = np.array(tf.reshape(mask_patches_y_batch, [-1, py, px, num_masks]))
+        im_patches_reshaped = np.array(tf.reshape(im_patches_X_batch, [-1, py, px, num_chans]))
+        
+        accepted_masks = [check_mask_exclude_neg(m, frac, prob) for m in mask_patches_reshaped]
+        
+        mask_patches_sub = np.array([m for i, m in enumerate(mask_patches_reshaped) if accepted_masks[i] == 1])
+        img_patches_sub = np.array([m for i, m in enumerate(im_patches_reshaped) if accepted_masks[i] == 1])
+        num_patches = img_patches_sub.shape[0]
+        num_mask_patches = mask_patches_sub.shape[0]
 
+        # Save patches incrementally
+        if first_write:
+            append_boo = False
+            first_write = False
+            
+            # Save sample patches for visualization
+            if img_patches_sub.shape[0] > 0:
+                sample_img_patches = img_patches_sub[:min(5, img_patches_sub.shape[0])]
+                sample_mask_patches = mask_patches_sub[:min(5, mask_patches_sub.shape[0])]
+        else:
+            append_boo = True
+        
+        # Write out tifs
+        with tifffile.TiffWriter(img_output_file, append=append_boo, bigtiff=True, imagej=False) as tif:
+            for ii in range(0,num_patches):
+                #print(img_patches_sub[ii, ...].shape)
+                tif.write(img_patches_sub[ii, ...], 
+                        metadata={'axes':'YXC'},
+                        photometric='minisblack',
+                        contiguous=False)
+
+        with tifffile.TiffWriter(mask_output_file, append=append_boo, bigtiff=True, imagej=False) as tif:
+            for ii in range(0,num_mask_patches):
+                tif.write(mask_patches_sub[ii, ...], 
+                        metadata={'axes':'YXC'},
+                        photometric='minisblack',
+                        contiguous=False)
+                
+        # Update counter
+        total_patches += img_patches_sub.shape[0]
+        
+        # Memory cleanup
+        del batch_X, batch_y, im_patches_X_batch, mask_patches_y_batch
+        del mask_patches_reshaped, im_patches_reshaped, accepted_masks
+        del mask_patches_sub, img_patches_sub
+        
+        # Print progress
+        print(f"Batch {i+1}/{num_batches} processed, total patches: {total_patches}")
+    
+    print(f"Total patches saved: {total_patches}")
+    
+    # Visualization with sample patches
+    if 'sample_img_patches' in locals():
+        fig, axs = plt.subplots(1, min(5, sample_img_patches.shape[0]), figsize=(20, 5))
+        for i in range(min(5, sample_img_patches.shape[0])):
+            axs[i].imshow(sample_img_patches[i,:,:,0], cmap='gray')
+            axs[i].imshow(sample_mask_patches[i,:,:,0], cmap='Reds', alpha=0.3)
+        plt.show()
+'''
 def patches_in_batches(X_data, y_data, py, px, sy, sx, frac, prob, img_output_file, mask_output_file, batch_size=1):
     num_batches = len(X_data) // batch_size
     
@@ -142,7 +226,7 @@ def patches_in_batches(X_data, y_data, py, px, sy, sx, frac, prob, img_output_fi
     all_img_patches = []
     all_mask_patches = []
  
-    for i in range(num_batches):
+    for i in tqdm(range(num_batches)):
         batch_X = X_data[i * batch_size : (i+1) * batch_size]
         batch_y = y_data[i * batch_size : (i+1) * batch_size]
         
@@ -167,26 +251,28 @@ def patches_in_batches(X_data, y_data, py, px, sy, sx, frac, prob, img_output_fi
         mask_patches_sub = np.array([m for i, m in enumerate(mask_patches_reshaped) if accepted_masks[i] == 1])
         img_patches_sub = np.array([m for i, m in enumerate(im_patches_reshaped) if accepted_masks[i] == 1])
         
-        all_img_patches.append(img_patches_sub)
-        all_mask_patches.append(mask_patches_sub)
+        all_img_patches.extend(img_patches_sub) 
+        all_mask_patches.extend(mask_patches_sub)
         
         # Memory cleanup
         del batch_X, batch_y, im_patches_X_batch, mask_patches_y_batch, mask_patches_reshaped, im_patches_reshaped, accepted_masks, mask_patches_sub, img_patches_sub
          
     # Concatenate all the selected patches
-    final_img_patches = np.concatenate(all_img_patches, axis=0)
-    final_mask_patches = np.concatenate(all_mask_patches, axis=0)
+    #final_img_patches = np.concatenate(all_img_patches, axis=0)
+    #final_mask_patches = np.concatenate(all_mask_patches, axis=0)
+    all_img_patches = np.array(all_img_patches)
+    all_mask_patches = np.array(all_mask_patches)
 
-    print(f"Input image patches shape: {final_img_patches.shape}")
-    print(f"Output mask patches shape: {final_mask_patches.shape}")
+    print(f"Input image patches shape: {all_img_patches.shape}")
+    print(f"Output mask patches shape: {all_mask_patches.shape}")
     
     fig, axs = plt.subplots(1, 5, figsize=(20, 5))
     for i in range(5):
-        ri = np.random.randint(0, final_img_patches.shape[0])  # Updated to dynamically determine the maximum index
-        axs[i].imshow(final_img_patches[ri,:,:,0], cmap='gray')
-        axs[i].imshow(final_mask_patches[ri,:,:,0], cmap='Reds', alpha=0.3)
+        ri = np.random.randint(0, all_img_patches.shape[0])  # Updated to dynamically determine the maximum index
+        axs[i].imshow(all_img_patches[ri,:,:,0], cmap='gray')
+        axs[i].imshow(all_mask_patches[ri,:,:,0], cmap='Reds', alpha=0.3)
     plt.show()
     
     # saving
-    tifffile.imwrite(img_output_file, final_img_patches, bigtiff=True)
-    tifffile.imwrite(mask_output_file, final_mask_patches, bigtiff=True)
+    tifffile.imwrite(img_output_file, all_img_patches, bigtiff=True)
+    tifffile.imwrite(mask_output_file, all_mask_patches, bigtiff=True)

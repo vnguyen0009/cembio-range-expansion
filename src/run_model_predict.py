@@ -6,9 +6,11 @@
 @Author  :   Vy Nguyen 
 @Desc    :   None
 '''
-
+import os, tifffile
+import numpy as np
 
 def model_predict(test_train_path, weights_fh):
+    global chan_idx, mask_idx
     num_chan = len(chan_idx)
     num_classes = len(mask_idx)
     

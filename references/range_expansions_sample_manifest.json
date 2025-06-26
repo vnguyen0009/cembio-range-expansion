@@ -61,7 +61,7 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false
+        "segment_FP": true
     },
     "2023-10-11_range expansion": {
         "base_dir": "/Volumes/VN_T7/2023-10-11_range expansion/",
@@ -93,7 +93,7 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false
+        "segment_FP": true
     },
     "2023-10-17_range expansion": {
         "base_dir": "/Volumes/VN_T7/2023-10-17_range expansion/",
@@ -125,7 +125,7 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false
+        "segment_FP": true
     },
     "2023-10-25_range expansion": {
         "base_dir": "/Volumes/VN_T7/2023-10-25_range expansion/",
@@ -154,7 +154,7 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false
+        "segment_FP": true
     },
     "2023-10-31_range expansion": {
         "base_dir": "/Volumes/VN_T7/2023-10-31_range expansion/",
@@ -183,7 +183,7 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false
+        "segment_FP": true
     },
     "2023-11-30_range expansion": {
         "base_dir": "/Volumes/VN_T7/2023-11-30_range expansion/",
@@ -215,7 +215,7 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false
+        "segment_FP": true
     },
     "2023-12-13_range expansion": {
         "base_dir": "/Volumes/VN_T7/2023-12-13_range expansion/",
@@ -246,7 +246,7 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false
+        "segment_FP": true
     },
     "2024-01-15_range expansion": {
         "base_dir": "/Volumes/VN_T7/2024-01-15_range expansion/",
@@ -278,7 +278,7 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false
+        "segment_FP": true
     },
     "2024-04-01_range expansion": {
         "base_dir": "/Volumes/VN_T7/2024-04-01_range expansion/",
@@ -302,7 +302,7 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false
+        "segment_FP": true
     },
     "2024-10-23_3 species range expansion": {
         "base_dir": "/Volumes/VN_T7/2024-10-23_3 species range expansion/",

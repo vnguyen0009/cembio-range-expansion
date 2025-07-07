@@ -103,41 +103,37 @@ def profile2binary(intensities1, intensities2, sigma=10):
     return smoothed1 > smoothed2
 
 
-def colony_profiles(img, cx, cy, r1=10,r2=1000,dr=100,sigma=10, plot=True):
+def colony_profiles(img, cx, cy, r1=10,r2=1000,dr=100, plot=False): 
     center = (cx, cy)  # Convert to (x, y) format
 
-    
     pr = dict()
     
     if plot:
         fig, ax = plt.subplots(4, 2, figsize=(8, 12))
         # show image
-        ax[0,0].imshow(img[2], cmap='gray')
-        ax[0,1].imshow(img[1], cmap='gray')
+        ax[0,0].imshow(img[1], cmap='gray')
+        ax[0,1].imshow(img[2], cmap='gray')
         ax[0,0].axis('equal')
         ax[0,1].axis('equal')
         
         # Show image with circle overlay
-        ax[1,0].imshow(img[2], cmap='gray')
-        ax[1,1].imshow(img[1], cmap='gray')
-        ax[1,0].plot(center[0], center[1], 'r+', markersize=10)
-        ax[1,1].plot(center[0], center[1], 'g+', markersize=10)
+        ax[1,0].imshow(img[1], cmap='gray')
+        ax[1,1].imshow(img[2], cmap='gray')
+        ax[1,0].plot(center[0], center[1], 'g+', markersize=10)
+        ax[1,1].plot(center[0], center[1], 'r+', markersize=10)
         ax[1,0].axis('equal')
         ax[1,1].axis('equal')
     for i, r in enumerate(range(r1, r2, dr)):
-        angles1, intensities1 = profile(img[2], r, center)
-        angles2, intensities2 = profile(img[1], r, center)
+        angles1, intensities1 = profile(img[1], r, center)
+        angles2, intensities2 = profile(img[2], r, center)
         
         # Normalize intensities to [0, 1]
-        intensities1, intensities2 = intensities1 - np.percentile(intensities1,1), intensities2 - np.percentile(intensities2, 1)
-        intensities1, intensities2 = intensities1 / np.percentile(intensities1, 99), intensities2 / np.percentile(intensities2, 99)
-        
-        intensities1[intensities1 < 0] = 0
-        intensities2[intensities2 < 0] = 0
-        
+        # intensities1, intensities2 = intensities1 - np.percentile(intensities1,1), intensities2 - np.percentile(intensities2, 1)
+        # intensities1, intensities2 = intensities1 / np.percentile(intensities1, 99), intensities2 / np.percentile(intensities2, 99)
+    
         window_size = 1 + r/r1
         sigma = window_size/4
-        pr[r]=np.array([angles1, profile2binary(intensities1, intensities2, sigma=sigma)])
+        pr[r]=np.array([angles1, intensities1, intensities2])
         '''
         pr[r]={1: np.array([angles1, intensities1]),
                2: np.array([angles2, intensities2])
@@ -148,36 +144,39 @@ def colony_profiles(img, cx, cy, r1=10,r2=1000,dr=100,sigma=10, plot=True):
             # Draw the circle
             circle_x = center[0] + r * np.cos(angles1)
             circle_y = center[1] + r * np.sin(angles1)
-            ax[1,0].plot(circle_x, circle_y, 'r-', linewidth=2)
-            ax[1,1].plot(circle_x, circle_y, 'g-', linewidth=2)
+            ax[1,0].plot(circle_x, circle_y, 'g-', linewidth=2)
+            ax[1,1].plot(circle_x, circle_y, 'r-', linewidth=2)
             
             # Plot the profile
-            ax[2,0].plot(np.degrees(angles1), i+intensities1, 'r-')
+            ax[2,0].plot(np.degrees(angles1), i+intensities1, 'g-')
             ax[2,0].set_xlabel('Angle (degrees)')
             ax[2,0].grid(True, alpha=0.3)
             ax[2,0].set_xlim(0, 360)
-
-            ax[2,1].plot(np.degrees(angles2), i+intensities2, 'g-')
+            
+            ax[2,1].plot(np.degrees(angles2), i+intensities2, 'r-')
             ax[2,1].set_xlabel('Angle (degrees)')
             ax[2,1].grid(True, alpha=0.3)
             ax[2,1].set_xlim(0, 360)
-            
+
             # Plot the profile
-            ax[3,0].plot(np.degrees(angles1), i+intensities1, 'r-')
+            ax[3,0].plot(np.degrees(angles1), i+intensities1, 'g-')
             ax[3,0].set_xlabel('Angle (degrees)')
             ax[3,0].grid(True, alpha=0.3)
             ax[3,0].set_xlim(0, 360)
 
-            ax[3,0].plot(np.degrees(angles2), i+intensities2, 'g-')
+            ax[3,0].plot(np.degrees(angles2), i+intensities2, 'r-')
             ax[3,0].set_xlabel('Angle (degrees)')
             ax[3,0].grid(True, alpha=0.3)
             ax[3,0].set_xlim(0, 360)
             
+            intensities1, intensities2 = intensities1 - min1, intensities2 - min2
+            intensities1, intensities2 = intensities1 / (max1-min1), intensities2 / (max2-min2)
+        
             seg1 = smooth_circular_simple(intensities1, sigma=sigma)>smooth_circular_simple(intensities2, sigma=sigma)
             seg2 = smooth_circular_simple(intensities2, sigma=sigma)>smooth_circular_simple(intensities1, sigma=sigma)
 
-            ax[3,1].fill_between(np.degrees(angles1), seg1 * r, seg1*(r + dr), color='red',alpha=0.4)
-            ax[3,1].fill_between(np.degrees(angles1), seg2 * r, seg2*(r + dr),color='green',alpha=0.4)
+            ax[3,1].fill_between(np.degrees(angles1), seg1 * i, seg1*(i+1), color='green',alpha=0.4)
+            ax[3,1].fill_between(np.degrees(angles1), seg2 * i, seg2*(1+1),color='red',alpha=0.4)
             ax[3,1].set_xlabel('Angle (degrees)')
             ax[3,1].grid(True, alpha=0.3)
             ax[3,1].set_xlim(0, 360)
@@ -249,6 +248,8 @@ def process_sample(s, io_dict):
     sample_dir = os.path.split(os.path.split(s)[0])[0]
     out_dir = os.path.join(sample_dir, 'FP')
     out_fh = os.path.join(out_dir, f"{sample}.pkl")
+    
+    os.makedirs(out_dir, exist_ok=True)
 
     # Read in image
     base_dir = os.path.split(os.path.split(os.path.split(s)[0])[0])[0]
@@ -266,9 +267,9 @@ def process_sample(s, io_dict):
     cx, cy = find_center_of_mass(colony_mask)
     
     img = tiff.imread(os.path.join(cropped_dir, sample))
-    img[1] = bg_subtract(colony_mask, img[1])
-    img[2] = bg_subtract(colony_mask, img[2])
+    #img[1] = bg_subtract(colony_mask, img[1])
+    #img[2] = bg_subtract(colony_mask, img[2])
     
-    colony_prof = colony_profiles(img, cx=cx, cy=cy, r1=10, r2=int(radius),dr=100, plot=False)
+    colony_prof = colony_profiles(img, cx=cx, cy=cy, r1=int(radius)-100, r2=int(radius),dr=50, plot=False)
     with open(out_fh, 'wb') as f:
         pickle.dump(colony_prof, f)

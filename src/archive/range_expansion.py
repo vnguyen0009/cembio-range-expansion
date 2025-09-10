@@ -5,7 +5,7 @@ Created on Thu Sept  21 13:03:00 2023
 
 @author: vynguyen
 """
-from src import helpful_funs
+from src.archive import helpful_funs
 import numpy as np
 from aicsimageio.readers import CziReader
 import cv2

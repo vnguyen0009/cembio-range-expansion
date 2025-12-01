@@ -271,6 +271,10 @@ def get_colony(img):
     contours, _ = cv2.findContours(norm_img, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
     
     areas = [cv2.contourArea(c) for c in contours]
+    
+    if len(areas) == 0:
+        return(colony_mask, 0)
+    
     argmax_area = np.argmax(areas)
     max_contour = contours[argmax_area]
     
@@ -342,6 +346,10 @@ def process_sample(s, io_dict):
     else:
         mask = tiff.imread(s)
         colony_mask,radius=get_colony(mask[0])
+        
+    if radius == 0:
+        print(f"Warning: No colony detected in {s}. Skipping sample.")
+        return
             
     cx, cy = find_center_of_mass(colony_mask)
     

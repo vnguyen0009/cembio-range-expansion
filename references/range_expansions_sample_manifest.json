@@ -1,5 +1,6 @@
 {
     "2023-10-03_range expansion": {
+        "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2023-10-03_range expansion/",
         "sample_map": {
             "TR2": "Myb11-mClover x Myb11-mScarlet",
@@ -34,6 +35,7 @@
         "extract_fg_intensities" : false
     },
     "2023-10-05_range expansion": {
+        "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2023-10-05_range expansion/",
         "sample_map": {
             "TR2": "Myb11-mClover x Myb11-mScarlet",
@@ -63,11 +65,12 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": true,
+        "segment_FP": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : true
+        "extract_fg_intensities" : false
     },
     "2023-10-11_range expansion": {
+        "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2023-10-11_range expansion/",
         "sample_map": {
             "TR2": "Myb11-mClover x Myb11-mScarlet",
@@ -97,11 +100,12 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": true,
+        "segment_FP": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : true
+        "extract_fg_intensities" : false
     },
     "2023-10-17_range expansion": {
+        "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2023-10-17_range expansion/",
         "sample_map": {
             "TR2": "Myb11-mClover x Myb11-mScarlet",
@@ -131,11 +135,12 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": true,
+        "segment_FP": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : true
+        "extract_fg_intensities" : false
     },
     "2023-10-25_range expansion": {
+        "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2023-10-25_range expansion/",
         "sample_map": {
             "TR2": "Myb11-mClover x Myb11-mScarlet (high density)",
@@ -162,11 +167,12 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": true,
+        "segment_FP": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : true
+        "extract_fg_intensities" : false
     },
     "2023-10-31_range expansion": {
+        "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2023-10-31_range expansion/",
         "sample_map": {
             "TR2": "Myb11-mClover x Myb11-mScarlet (high density)",
@@ -193,11 +199,12 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": true,
+        "segment_FP": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : true
+        "extract_fg_intensities" : false
     },
     "2023-11-30_range expansion": {
+        "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2023-11-30_range expansion/",
         "sample_map": {
             "TR2": "Myb11-mClover x Myb11-mScarlet (high density)",
@@ -227,11 +234,12 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": true,
+        "segment_FP": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : true
+        "extract_fg_intensities" : false
     },
     "2023-12-13_range expansion": {
+        "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2023-12-13_range expansion/",
         "sample_map": {
             "TR1": "Myb11-mClover x BigB0393-mScarlet (high density)",
@@ -260,11 +268,12 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": true,
+        "segment_FP": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : true
+        "extract_fg_intensities" : false
     },
     "2024-01-15_range expansion": {
+        "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2024-01-15_range expansion/",
         "sample_map": {
             "TR1": "Myb11-mClover x BigB0393-mScarlet (high density)",
@@ -294,11 +303,12 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": true,
+        "segment_FP": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : true
+        "extract_fg_intensities" : false
     },
     "2024-04-01_range expansion": {
+        "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2024-04-01_range expansion/",
         "sample_map": {
             "TR1": "Jub19-mClover x Jub19-mScarlet",
@@ -320,11 +330,12 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": true,
+        "segment_FP": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : true
+        "extract_fg_intensities" : false
     },
     "2024-10-23_3 species range expansion": {
+        "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2024-10-23_3 species range expansion/",
         "sample_map": {
             "TR1": "BigB0393-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1",
@@ -367,11 +378,12 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": true,
+        "segment_FP": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : true
+        "extract_fg_intensities" : false
     },
     "2024-10-25_3 species range expansion": {
+        "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2024-10-25_3 species range expansion/",
         "sample_map": {
             "TR1": "BigB0393-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1",
@@ -414,11 +426,12 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": true,
+        "segment_FP": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : true
+        "extract_fg_intensities" : false
     },
     "2024-10-30_3 species range expansion": {
+        "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2024-10-30_3 species range expansion/",
         "sample_map": {
             "TR1": "BigB0393-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1",
@@ -461,11 +474,12 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": true,
+        "segment_FP": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : true
+        "extract_fg_intensities" : false
     },
     "2025-09-26_3_species_range_expansion_reference_colonies": {
+        "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T5_EVO/2025-09-26_3_species_range_expansion_reference_colonies/",
         "sample_map": {
             "TR1": "Myb11-mClover_rep1",
@@ -508,6 +522,85 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
+        "segment_FP": false,
+        "extract_bg_intensities" : false,
+        "extract_fg_intensities" : false
+    },
+    "2025-11-16_range_expansion": {
+        "image_acquisition_software" : "micromanager",
+        "base_dir": "/Users/vynguyen/OneDrive - Northeastern University/levine_lab/projects/cembio-range-expansion/data/raw/2025-11-16_range_expansion",
+        "sample_map": {
+            "plate1_2025-11-20_range_expansion_regions_0_1" : "Myb11-mClover x Myb11-mScarlet_rep1",
+            "plate1_2025-11-20_range_expansion_regions_1_1" : "Myb11-mClover x BigB0393-mScarlet_rep1",
+            "plate1_2025-11-20_range_expansion_regions_10_1" : "BigB0393-mClover x BigB0393-mScarlet_rep3",
+            "plate1_2025-11-20_range_expansion_regions_11_1" : "Myb11-mClover x Jub66-mScarlet_rep3",
+            "plate1_2025-11-20_range_expansion_regions_2_1" : "BigB0393-mClover x BigB0393-mScarlet_rep1",
+            "plate1_2025-11-20_range_expansion_regions_3_1" : "Myb11-mClover x Jub66-mScarlet_rep1",
+            "plate1_2025-11-20_range_expansion_regions_4_1" : "Myb11-mClover x Myb11-mScarlet_rep2",
+            "plate1_2025-11-20_range_expansion_regions_5_1" : "Myb11-mClover x BigB0393-mScarlet_rep2",
+            "plate1_2025-11-20_range_expansion_regions_6_1" : "BigB0393-mClover x BigB0393-mScarlet_rep2",
+            "plate1_2025-11-20_range_expansion_regions_7_1" : "Myb11-mClover x Jub66-mScarlet_rep2",
+            "plate1_2025-11-20_range_expansion_regions_8_1" : "Myb11-mClover x Myb11-mScarlet_rep3",
+            "plate1_2025-11-20_range_expansion_regions_9_1" : "Myb11-mClover x BigB0393-mScarlet_rep3",
+            "plate2_2025-11-20_range_expansion_regions_0_1" : "BigB0393-mClover x Jub66-mScarlet_rep1",
+            "plate2_2025-11-20_range_expansion_regions_1_1" : "Jub66-mClover x Jub66-mScarlet_rep1",
+            "plate2_2025-11-20_range_expansion_regions_10_1" : "Myb11-mClover x Jub19-mScarlet_rep3",
+            "plate2_2025-11-20_range_expansion_regions_11_1" : "BigB0393-mClover x Jub19-mScarlet_rep3",
+            "plate2_2025-11-20_range_expansion_regions_2_1" : "Myb11-mClover x Jub19-mScarlet_rep1",
+            "plate2_2025-11-20_range_expansion_regions_3_1" : "BigB0393-mClover x Jub19-mScarlet_rep1",
+            "plate2_2025-11-20_range_expansion_regions_4_1" : "BigB0393-mClover x Jub66-mScarlet_rep2",
+            "plate2_2025-11-20_range_expansion_regions_5_1" : "Jub66-mClover x Jub66-mScarlet_rep2",
+            "plate2_2025-11-20_range_expansion_regions_6_1" : "Myb11-mClover x Jub19-mScarlet_rep2",
+            "plate2_2025-11-20_range_expansion_regions_7_1" : "BigB0393-mClover x Jub19-mScarlet_rep2",
+            "plate2_2025-11-20_range_expansion_regions_8_1" : "BigB0393-mClover x Jub66-mScarlet_rep3",
+            "plate2_2025-11-20_range_expansion_regions_9_1" : "Jub66-mClover x Jub66-mScarlet_rep3",
+            "plate3_2025-11-20_range_expansion_regions_0_1" : "Jub66-mClover x Jub19-mScarlet_rep1",
+            "plate3_2025-11-20_range_expansion_regions_1_1" : "Jub19-mClover x Jub19-mScarlet_rep1",
+            "plate3_2025-11-20_range_expansion_regions_10_1" : "Jub66-mClover",
+            "plate3_2025-11-20_range_expansion_regions_11_1" : "Jub66-mScarlet",
+            "plate3_2025-11-20_range_expansion_regions_2_1" : "Myb11-mClover",
+            "plate3_2025-11-20_range_expansion_regions_3_1" : "Myb11-mScarlet",
+            "plate3_2025-11-20_range_expansion_regions_4_1" : "Jub66-mClover x Jub19-mScarlet_rep2",
+            "plate3_2025-11-20_range_expansion_regions_5_1" : "Jub19-mClover x Jub19-mScarlet_rep2",
+            "plate3_2025-11-20_range_expansion_regions_6_1" : "BigB0393-mClover",
+            "plate3_2025-11-20_range_expansion_regions_7_1" : "BigB0393-mScarlet",
+            "plate3_2025-11-20_range_expansion_regions_8_1" : "Jub66-mClover x Jub19-mScarlet_rep3",
+            "plate3_2025-11-20_range_expansion_regions_9_1" : "Jub19-mClover x Jub19-mScarlet_rep3",
+            "plate4_2025-11-20_range_expansion_1_1" : "EXCLUDED",
+            "plate4_2025-11-20_range_expansion_1" : "Myb11-mClover x BigB0393-mScarlet_rep1_ratio1-99",
+            "plate4_2025-11-20_range_expansion_10_1" : "EXCLUDED",
+            "plate4_2025-11-20_range_expansion_11_1" : "EXCLUDED",
+            "plate4_2025-11-20_range_expansion_2_1" : "EXCLUDED",
+            "plate4_2025-11-20_range_expansion_3_1" : "EXCLUDED",
+            "plate4_2025-11-20_range_expansion_4_1" : "Myb11-mClover x BigB0393-mScarlet_rep2_ratio1-99",
+            "plate4_2025-11-20_range_expansion_5_1" : "EXCLUDED",
+            "plate4_2025-11-20_range_expansion_6_1" : "EXCLUDED",
+            "plate4_2025-11-20_range_expansion_7_1" : "EXCLUDED",
+            "plate4_2025-11-20_range_expansion_8_1" : "Myb11-mClover x BigB0393-mScarlet_rep3_ratio1-99",
+            "plate4_2025-11-20_range_expansion_9_1" : "EXCLUDED",
+            "plate5_2025-11-20_range_expansion_0_1" : "EXCLUDED",
+            "plate5_2025-11-20_range_expansion_1_1" : "Jub19-mClover",
+            "plate5_2025-11-20_range_expansion_10_1" : "Blank",
+            "plate5_2025-11-20_range_expansion_11_1" : "Blank",
+            "plate5_2025-11-20_range_expansion_2_1" : "Blank",
+            "plate5_2025-11-20_range_expansion_3_1" : "Blank",
+            "plate5_2025-11-20_range_expansion_4_1" : "EXCLUDED",
+            "plate5_2025-11-20_range_expansion_5_1" : "Jub19-mScarlet",
+            "plate5_2025-11-20_range_expansion_6_1" : "Blank",
+            "plate5_2025-11-20_range_expansion_7_1" : "Blank",
+            "plate5_2025-11-20_range_expansion_8_1" : "EXCLUDED",
+            "plate5_2025-11-20_range_expansion_9_1" : "Blank"
+        },
+        "darkfield_path": [],
+        "gfp_path": [],
+        "rfp_path": [],
+        "bfp_path": [],
+        "ref_sample": "",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "crop_stitched": false,
+        "segment_colony": true,
         "segment_FP": false,
         "extract_bg_intensities" : false,
         "extract_fg_intensities" : false

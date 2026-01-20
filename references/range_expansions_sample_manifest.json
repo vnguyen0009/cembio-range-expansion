@@ -2,6 +2,7 @@
     "2023-10-03_range expansion": {
         "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2023-10-03_range expansion/",
+        "unmix_coefficients_path": "",
         "sample_map": {
             "TR2": "Myb11-mClover x Myb11-mScarlet",
             "TR3": "Myb11-mClover x BigB0393-mScarlet",
@@ -30,13 +31,16 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false,
+        "extract_radial_features": false,
+        "extract_total_fluorescence": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : false
+        "extract_fg_intensities" : false,
+        "convert_to_polar": false
     },
     "2023-10-05_range expansion": {
         "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2023-10-05_range expansion/",
+        "unmix_coefficients_path": "/Users/vynguyen/Library/CloudStorage/OneDrive-NortheasternUniversity/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/unmixing_coefficients.json",
         "sample_map": {
             "TR2": "Myb11-mClover x Myb11-mScarlet",
             "TR3": "Myb11-mClover x BigB0393-mScarlet",
@@ -65,13 +69,16 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false,
+        "extract_radial_features": false,
+        "extract_total_fluorescence": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : false
+        "extract_fg_intensities" : false,
+        "convert_to_polar": true
     },
     "2023-10-11_range expansion": {
         "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2023-10-11_range expansion/",
+        "unmix_coefficients_path": "/Users/vynguyen/Library/CloudStorage/OneDrive-NortheasternUniversity/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/unmixing_coefficients.json",
         "sample_map": {
             "TR2": "Myb11-mClover x Myb11-mScarlet",
             "TR3": "Myb11-mClover x BigB0393-mScarlet",
@@ -100,13 +107,16 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false,
+        "extract_radial_features": false,
+        "extract_total_fluorescence": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : false
+        "extract_fg_intensities" : false,
+        "convert_to_polar": true
     },
     "2023-10-17_range expansion": {
         "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2023-10-17_range expansion/",
+        "unmix_coefficients_path": "/Users/vynguyen/Library/CloudStorage/OneDrive-NortheasternUniversity/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/unmixing_coefficients.json",
         "sample_map": {
             "TR2": "Myb11-mClover x Myb11-mScarlet",
             "TR3": "Myb11-mClover x BigB0393-mScarlet",
@@ -135,13 +145,16 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false,
+        "extract_radial_features": false,
+        "extract_total_fluorescence": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : false
+        "extract_fg_intensities" : false,
+        "convert_to_polar": true
     },
     "2023-10-25_range expansion": {
         "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2023-10-25_range expansion/",
+        "unmix_coefficients_path": "/Users/vynguyen/Library/CloudStorage/OneDrive-NortheasternUniversity/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/unmixing_coefficients.json",
         "sample_map": {
             "TR2": "Myb11-mClover x Myb11-mScarlet (high density)",
             "TR5": "Myb11-mClover x Jub19-mScarlet (high density)",
@@ -167,13 +180,16 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false,
+        "extract_radial_features": false,
+        "extract_total_fluorescence": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : false
+        "extract_fg_intensities" : false,
+        "convert_to_polar": true
     },
     "2023-10-31_range expansion": {
         "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2023-10-31_range expansion/",
+        "unmix_coefficients_path": "/Users/vynguyen/Library/CloudStorage/OneDrive-NortheasternUniversity/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/unmixing_coefficients.json",
         "sample_map": {
             "TR2": "Myb11-mClover x Myb11-mScarlet (high density)",
             "TR4": "BigB0393-mClover x BigB0393-mScarlet (high density)",
@@ -199,13 +215,16 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false,
+        "extract_radial_features": false,
+        "extract_total_fluorescence": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : false
+        "extract_fg_intensities" : false,
+        "convert_to_polar": true
     },
     "2023-11-30_range expansion": {
         "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2023-11-30_range expansion/",
+        "unmix_coefficients_path": "/Users/vynguyen/Library/CloudStorage/OneDrive-NortheasternUniversity/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/unmixing_coefficients.json",
         "sample_map": {
             "TR2": "Myb11-mClover x Myb11-mScarlet (high density)",
             "TR3": "Myb11-mClover x BigB0393-mScarlet (high density)",
@@ -234,13 +253,16 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false,
+        "extract_radial_features": false,
+        "extract_total_fluorescence": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : false
+        "extract_fg_intensities" : false,
+        "convert_to_polar": true
     },
     "2023-12-13_range expansion": {
         "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2023-12-13_range expansion/",
+        "unmix_coefficients_path": "/Users/vynguyen/Library/CloudStorage/OneDrive-NortheasternUniversity/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/unmixing_coefficients.json",
         "sample_map": {
             "TR1": "Myb11-mClover x BigB0393-mScarlet (high density)",
             "TR3": "Myb11-mClover x Jub19-mScarlet (high density)",
@@ -268,13 +290,16 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false,
+        "extract_radial_features": false,
+        "extract_total_fluorescence": true,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : false
+        "extract_fg_intensities" : false,
+        "convert_to_polar": true
     },
     "2024-01-15_range expansion": {
         "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2024-01-15_range expansion/",
+        "unmix_coefficients_path": "/Users/vynguyen/Library/CloudStorage/OneDrive-NortheasternUniversity/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/unmixing_coefficients.json",
         "sample_map": {
             "TR1": "Myb11-mClover x BigB0393-mScarlet (high density)",
             "TR2": "BigB0393-mClover x BigB0393-mScarlet (high density)",
@@ -303,13 +328,16 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false,
-        "extract_bg_intensities" : false,
-        "extract_fg_intensities" : false
+        "extract_radial_features": false,
+        "extract_total_fluorescence": true,
+        "extract_bg_intensities" : true,
+        "extract_fg_intensities" : false,
+        "convert_to_polar": true
     },
     "2024-04-01_range expansion": {
         "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2024-04-01_range expansion/",
+        "unmix_coefficients_path": "/Users/vynguyen/Library/CloudStorage/OneDrive-NortheasternUniversity/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/unmixing_coefficients.json",
         "sample_map": {
             "TR1": "Jub19-mClover x Jub19-mScarlet",
             "TR2": "Myb11-mClover x Jub66-mScarlet (high density)",
@@ -330,13 +358,16 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false,
-        "extract_bg_intensities" : false,
-        "extract_fg_intensities" : false
+        "extract_radial_features": false,
+        "extract_total_fluorescence": true,
+        "extract_bg_intensities" : true,
+        "extract_fg_intensities" : false,
+        "convert_to_polar": true
     },
     "2024-10-23_3 species range expansion": {
         "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2024-10-23_3 species range expansion/",
+        "unmix_coefficients_path": "/Users/vynguyen/Library/CloudStorage/OneDrive-NortheasternUniversity/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/unmixing_coefficients.json",
         "sample_map": {
             "TR1": "BigB0393-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1",
             "TR2": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1",
@@ -378,13 +409,16 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false,
-        "extract_bg_intensities" : false,
-        "extract_fg_intensities" : false
+        "extract_radial_features": false,
+        "extract_total_fluorescence": true,
+        "extract_bg_intensities" : true,
+        "extract_fg_intensities" : false,
+        "convert_to_polar": true
     },
     "2024-10-25_3 species range expansion": {
         "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2024-10-25_3 species range expansion/",
+        "unmix_coefficients_path": "/Users/vynguyen/Library/CloudStorage/OneDrive-NortheasternUniversity/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/unmixing_coefficients.json",
         "sample_map": {
             "TR1": "BigB0393-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1",
             "TR2": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1",
@@ -426,13 +460,16 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false,
-        "extract_bg_intensities" : false,
-        "extract_fg_intensities" : false
+        "extract_radial_features": false,
+        "extract_total_fluorescence": true,
+        "extract_bg_intensities" : true,
+        "extract_fg_intensities" : false,
+        "convert_to_polar": true
     },
     "2024-10-30_3 species range expansion": {
         "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T7/2024-10-30_3 species range expansion/",
+        "unmix_coefficients_path": "/Users/vynguyen/Library/CloudStorage/OneDrive-NortheasternUniversity/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/unmixing_coefficients.json",
         "sample_map": {
             "TR1": "BigB0393-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1",
             "TR2": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1",
@@ -474,13 +511,16 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false,
-        "extract_bg_intensities" : false,
-        "extract_fg_intensities" : false
+        "extract_radial_features": false,
+        "extract_total_fluorescence": true,
+        "extract_bg_intensities" : true,
+        "extract_fg_intensities" : false,
+        "convert_to_polar": true
     },
     "2025-09-26_3_species_range_expansion_reference_colonies": {
         "image_acquisition_software" : "zen",
         "base_dir": "/Volumes/VN_T5_EVO/2025-09-26_3_species_range_expansion_reference_colonies/",
+        "unmix_coefficients_path": "/Users/vynguyen/Library/CloudStorage/OneDrive-NortheasternUniversity/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/unmixing_coefficients.json",
         "sample_map": {
             "TR1": "Myb11-mClover_rep1",
             "TR2": "Myb11-mTagBFP_rep1",
@@ -522,13 +562,17 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false,
+        "extract_radial_features": false,
+        "extract_total_fluorescence": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : false
+        "extract_fg_intensities" : false,
+        "convert_to_polar": false
     },
     "2025-11-16_range_expansion": {
         "image_acquisition_software" : "micromanager",
-        "base_dir": "C:\\Users\\LevineLab\\My Documents\\VN\\data\\2025-11-16_range_expansion",
+        "tiling_method" : "AMR",
+        "base_dir": "/Users/vynguyen/Library/CloudStorage/OneDrive-NortheasternUniversity/levine_lab/projects/cembio-range-expansion/data/raw/2025-11-16_range_expansion",
+        "unmix_coefficients_path": "/Users/vynguyen/Library/CloudStorage/OneDrive-NortheasternUniversity/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/2025-12-09_unmixing_coefficients.json",
         "sample_map": {
             "plate1_2025-11-20_range_expansion_regions_0_1" : "Myb11-mClover x Myb11-mScarlet_rep1",
             "plate1_2025-11-20_range_expansion_regions_1_1" : "Myb11-mClover x BigB0393-mScarlet_rep1",
@@ -601,8 +645,10 @@
         "stitch_tiles": false,
         "crop_stitched": false,
         "segment_colony": false,
-        "segment_FP": false,
+        "extract_radial_features": false,
+        "extract_total_fluorescence": false,
         "extract_bg_intensities" : false,
-        "extract_fg_intensities" : false
+        "extract_fg_intensities" : false,
+        "convert_to_polar": true
     }
 }

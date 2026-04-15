@@ -12,7 +12,7 @@ if(APPLE)
 endif()
 
 # add_executable(range_exapnsion src/range_exapnsion.cpp) 
-add_executable(range_expansion_2sp src/range_expansion_2sp.cpp)
+add_executable(range_expansion_2sp src/range_expansion_2sp_adaptive.cpp)
 add_executable(range_exapnsion_3sp src/range_exapnsion_3sp.cpp) 
 add_executable(reaction_diffusion src/reaction_diffusion.cpp) 
 add_executable(collision src/collision.cpp)

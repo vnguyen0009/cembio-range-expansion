@@ -94,6 +94,44 @@ void print_help(const char* program_name) {
               << std::endl;
 }
 
+// Checks values that parse_cmd_line can't validate as it reads each
+// flag in isolation (e.g. dt_max must be compared against dt_min).
+// Collects and reports every problem found, rather than stopping at
+// the first one, so a person fixing their command line sees everything
+// at once.
+bool validate_parameters(const Parameters& p) {
+    bool ok = true;
+    auto fail = [&](const std::string& msg) {
+        std::cerr << "Error: " << msg << "\n";
+        ok = false;
+    };
+
+    if (p.Nx_cells <= 0) fail("--Nx must be a positive integer (got " + std::to_string(p.Nx_cells) + ")");
+    if (p.Ny_cells <= 0) fail("--Ny must be a positive integer (got " + std::to_string(p.Ny_cells) + ")");
+    if (p.L <= 0.0)      fail("--L must be positive (got " + std::to_string(p.L) + ")");
+    if (p.T <= 0.0)      fail("--T must be positive (got " + std::to_string(p.T) + ")");
+    if (p.dt <= 0.0)     fail("--dt must be positive (got " + std::to_string(p.dt) + ")");
+
+    if (p.output_freq <= 0)
+        fail("--output_freq must be a positive integer (got " + std::to_string(p.output_freq) + ")");
+
+    if (p.D1 < 0.0) fail("--D1 must be non-negative (got " + std::to_string(p.D1) + ")");
+    if (p.D2 < 0.0) fail("--D2 must be non-negative (got " + std::to_string(p.D2) + ")");
+    if (p.gamma < 0.0) fail("--gamma must be non-negative (got " + std::to_string(p.gamma) + ")");
+    if (p.initial_R < 0.0) fail("--initial_R must be non-negative (got " + std::to_string(p.initial_R) + ")");
+
+    if (p.adaptive_dt) {
+        if (p.dt_min <= 0.0) fail("--dt_min must be positive (got " + std::to_string(p.dt_min) + ")");
+        if (p.dt_max < p.dt_min)
+            fail("--dt_max (" + std::to_string(p.dt_max) + ") must be >= --dt_min (" + std::to_string(p.dt_min) + ")");
+        if (p.dt_tol <= 0.0) fail("--dt_tol must be positive (got " + std::to_string(p.dt_tol) + ")");
+        if (p.dt_safety <= 0.0 || p.dt_safety > 1.0)
+            fail("--dt_safety must be in (0, 1] (got " + std::to_string(p.dt_safety) + ")");
+    }
+
+    return ok;
+}
+
 bool parse_cmd_line(int argc, char* argv[], Parameters& p) {
     for (int i = 1; i < argc; ++i) {
         std::string arg = argv[i];
@@ -147,6 +185,11 @@ bool parse_cmd_line(int argc, char* argv[], Parameters& p) {
         }
     }
     p.calculate_derived_params();
+
+    if (!validate_parameters(p)) {
+        print_help(argv[0]);
+        return false;
+    }
     return true;
 }
 

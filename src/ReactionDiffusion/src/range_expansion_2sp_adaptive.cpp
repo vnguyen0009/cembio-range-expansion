@@ -243,13 +243,19 @@ private:
 
         // Output at fixed physical time intervals matching original output_freq*dt
         double output_interval = p.output_freq * p.dt;
-        double next_output_time = 0.0;
 
         std::cout << "Adaptive timestepping enabled.\n"
                   << "  dt_init=" << p.dt
                   << ", dt_min="  << p.dt_min
                   << ", dt_max="  << p.dt_max
                   << ", dt_tol="  << p.dt_tol  << std::endl;
+
+        // Save the initial state explicitly, rather than letting the
+        // dt_try clamp below (next_output_time - current_time) force
+        // an accidental near-zero first step just to trigger a save.
+        std::cout << "Step: 0, Time: 0, dt: " << dt_current << std::endl;
+        save_state_time(0.0);
+        double next_output_time = output_interval;
 
         while (current_time < p.T) {
 
@@ -383,6 +389,7 @@ private:
                 c2_new[i][j] = std::max(0.0, c2[i][j] + p.dt * R2);
             }
         }
+        clamp_density_sum(c1_new, c2_new);
     }
 
     // ── ADI diffusion ─────────────────────────────────────────────────────────
@@ -393,15 +400,16 @@ private:
             solve_sweep_x(j, c1_new, c1_inter, p.D1, 1, sub, main_d, sup, rhs, sol);
             solve_sweep_x(j, c2_new, c2_inter, p.D2, 2, sub, main_d, sup, rhs, sol);
         }
-        apply_neumann_bc(c1_inter);
-        apply_neumann_bc(c2_inter);
+        apply_neumann_bc_rows(c1_inter);
+        apply_neumann_bc_rows(c2_inter);
 
         for (int i = 1; i < p.Nx-1; ++i) {
             solve_sweep_y(i, c1_inter, c1_new, p.D1, 1, sub, main_d, sup, rhs, sol);
             solve_sweep_y(i, c2_inter, c2_new, p.D2, 2, sub, main_d, sup, rhs, sol);
         }
-        apply_neumann_bc(c1_new);
-        apply_neumann_bc(c2_new);
+        apply_neumann_bc_cols(c1_new);
+        apply_neumann_bc_cols(c2_new);
+        clamp_density_sum(c1_new, c2_new);
     }
 
     void solve_sweep_x(int j, const Grid& c_in, Grid& c_out, double D, int species,
@@ -506,20 +514,49 @@ private:
         return (f <= 0.0) ? 0.0 : D_base * std::pow(f, gam);
     }
 
-    void apply_neumann_bc(Grid& g) const {
-        if (p.Nx <= 1 || p.Ny <= 1) return;
+    // Floors each species at 0, then rescales c1,c2 proportionally
+    // if their sum exceeds 1 -- keeps the c1:c2 ratio intact while
+    // enforcing the "total occupied fraction <= 1" model assumption.
+    void clamp_density_sum(Grid& g1, Grid& g2) const {
+        for (int i = 0; i < p.Nx; ++i) {
+            for (int j = 0; j < p.Ny; ++j) {
+                double a = std::max(0.0, g1[i][j]);
+                double b = std::max(0.0, g2[i][j]);
+                double s = a + b;
+                if (s > 1.0) {
+                    double scale = 1.0 / s;
+                    a *= scale;
+                    b *= scale;
+                }
+                g1[i][j] = a;
+                g2[i][j] = b;
+            }
+        }
+    }
+
+    // Fills boundary rows (j=0, j=Ny-1) from their neighbor row.
+    // Use after the x-sweep, which only computes interior j -- rows
+    // 0 and Ny-1 were never touched. Does NOT touch column boundaries,
+    // since the x-sweep already set those correctly (via the implicit
+    // ghost-reflection Neumann treatment) for every j it computed.
+    void apply_neumann_bc_rows(Grid& g) const {
+        if (p.Ny <= 1) return;
         for (int i = 0; i < p.Nx; ++i) {
             g[i][0]      = g[i][1];
             g[i][p.Ny-1] = g[i][p.Ny-2];
         }
+    }
+
+    // Fills boundary columns (i=0, i=Nx-1) from their neighbor column.
+    // Use after the y-sweep, which only computes interior i -- columns
+    // 0 and Nx-1 were never touched. Does NOT touch row boundaries,
+    // since the y-sweep already set those correctly for every i it computed.
+    void apply_neumann_bc_cols(Grid& g) const {
+        if (p.Nx <= 1) return;
         for (int j = 0; j < p.Ny; ++j) {
             g[0][j]      = g[1][j];
             g[p.Nx-1][j] = g[p.Nx-2][j];
         }
-        g[0][0]           = g[1][1];
-        g[p.Nx-1][0]      = g[p.Nx-2][1];
-        g[0][p.Ny-1]      = g[1][p.Ny-2];
-        g[p.Nx-1][p.Ny-1] = g[p.Nx-2][p.Ny-2];
     }
 
     void create_output_directory() const {

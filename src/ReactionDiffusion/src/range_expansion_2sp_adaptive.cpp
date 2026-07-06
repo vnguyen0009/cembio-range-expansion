@@ -390,21 +390,21 @@ private:
         std::vector<double> sub, main_d, sup, rhs, sol;
 
         for (int j = 1; j < p.Ny-1; ++j) {
-            solve_sweep_x(j, c1_new, c1_inter, p.D1, sub, main_d, sup, rhs, sol);
-            solve_sweep_x(j, c2_new, c2_inter, p.D2, sub, main_d, sup, rhs, sol);
+            solve_sweep_x(j, c1_new, c1_inter, p.D1, 1, sub, main_d, sup, rhs, sol);
+            solve_sweep_x(j, c2_new, c2_inter, p.D2, 2, sub, main_d, sup, rhs, sol);
         }
         apply_neumann_bc(c1_inter);
         apply_neumann_bc(c2_inter);
 
         for (int i = 1; i < p.Nx-1; ++i) {
-            solve_sweep_y(i, c1_inter, c1_new, p.D1, sub, main_d, sup, rhs, sol);
-            solve_sweep_y(i, c2_inter, c2_new, p.D2, sub, main_d, sup, rhs, sol);
+            solve_sweep_y(i, c1_inter, c1_new, p.D1, 1, sub, main_d, sup, rhs, sol);
+            solve_sweep_y(i, c2_inter, c2_new, p.D2, 2, sub, main_d, sup, rhs, sol);
         }
         apply_neumann_bc(c1_new);
         apply_neumann_bc(c2_new);
     }
 
-    void solve_sweep_x(int j, const Grid& c_in, Grid& c_out, double D,
+    void solve_sweep_x(int j, const Grid& c_in, Grid& c_out, double D, int species,
                        std::vector<double>& sub, std::vector<double>& main_d,
                        std::vector<double>& sup, std::vector<double>& rhs,
                        std::vector<double>& sol) {
@@ -414,13 +414,13 @@ private:
         }
         for (int i = 0; i < p.Nx; ++i) {
             double d_eff    = calculate_Deff(D, c_in[i][j],
-                              (D==p.D1 ? c2_new[i][j]   : c1_new[i][j]),   p.gamma);
+                              (species==1 ? c2_new[i][j]   : c1_new[i][j]),   p.gamma);
             double d_eff_ip = (i < p.Nx-1)
                             ? calculate_Deff(D, c_in[i+1][j],
-                              (D==p.D1 ? c2_new[i+1][j] : c1_new[i+1][j]), p.gamma) : d_eff;
+                              (species==1 ? c2_new[i+1][j] : c1_new[i+1][j]), p.gamma) : d_eff;
             double d_eff_im = (i > 0)
                             ? calculate_Deff(D, c_in[i-1][j],
-                              (D==p.D1 ? c2_new[i-1][j] : c1_new[i-1][j]), p.gamma) : d_eff;
+                              (species==1 ? c2_new[i-1][j] : c1_new[i-1][j]), p.gamma) : d_eff;
 
             double lap_y = c_in[i][j+1] - 2.0*c_in[i][j] + c_in[i][j-1];
             rhs[i] = c_in[i][j] + d_eff * ay * lap_y;
@@ -433,9 +433,9 @@ private:
         }
         // Neumann BC
         double d0 = calculate_Deff(D, c_in[0][j],
-                    (D==p.D1 ? c2_new[0][j] : c1_new[0][j]), p.gamma);
+                    (species==1 ? c2_new[0][j] : c1_new[0][j]), p.gamma);
         double dN = calculate_Deff(D, c_in[p.Nx-1][j],
-                    (D==p.D1 ? c2_new[p.Nx-1][j] : c1_new[p.Nx-1][j]), p.gamma);
+                    (species==1 ? c2_new[p.Nx-1][j] : c1_new[p.Nx-1][j]), p.gamma);
         main_d[0]      = 1.0 + 2.0*ax*d0;  sup[0]      = -2.0*ax*d0;
         sub[p.Nx-2]    = -2.0*ax*dN;        main_d[p.Nx-1] = 1.0 + 2.0*ax*dN;
 
@@ -443,7 +443,7 @@ private:
         for (int i = 0; i < p.Nx; ++i) c_out[i][j] = sol[i];
     }
 
-    void solve_sweep_y(int i, const Grid& c_in, Grid& c_out, double D,
+    void solve_sweep_y(int i, const Grid& c_in, Grid& c_out, double D, int species,
                        std::vector<double>& sub, std::vector<double>& main_d,
                        std::vector<double>& sup, std::vector<double>& rhs,
                        std::vector<double>& sol) {
@@ -453,13 +453,13 @@ private:
         }
         for (int j = 0; j < p.Ny; ++j) {
             double d_eff    = calculate_Deff(D, c_in[i][j],
-                              (D==p.D1 ? c2_inter[i][j]   : c1_inter[i][j]),   p.gamma);
+                              (species==1 ? c2_inter[i][j]   : c1_inter[i][j]),   p.gamma);
             double d_eff_jp = (j < p.Ny-1)
                             ? calculate_Deff(D, c_in[i][j+1],
-                              (D==p.D1 ? c2_inter[i][j+1] : c1_inter[i][j+1]), p.gamma) : d_eff;
+                              (species==1 ? c2_inter[i][j+1] : c1_inter[i][j+1]), p.gamma) : d_eff;
             double d_eff_jm = (j > 0)
                             ? calculate_Deff(D, c_in[i][j-1],
-                              (D==p.D1 ? c2_inter[i][j-1] : c1_inter[i][j-1]), p.gamma) : d_eff;
+                              (species==1 ? c2_inter[i][j-1] : c1_inter[i][j-1]), p.gamma) : d_eff;
 
             double lap_x = c_in[i+1][j] - 2.0*c_in[i][j] + c_in[i-1][j];
             rhs[j] = c_in[i][j] + d_eff * ax * lap_x;
@@ -472,9 +472,9 @@ private:
         }
         // Neumann BC
         double d0 = calculate_Deff(D, c_in[i][0],
-                    (D==p.D1 ? c2_inter[i][0] : c1_inter[i][0]), p.gamma);
+                    (species==1 ? c2_inter[i][0] : c1_inter[i][0]), p.gamma);
         double dN = calculate_Deff(D, c_in[i][p.Ny-1],
-                    (D==p.D1 ? c2_inter[i][p.Ny-1] : c1_inter[i][p.Ny-1]), p.gamma);
+                    (species==1 ? c2_inter[i][p.Ny-1] : c1_inter[i][p.Ny-1]), p.gamma);
         main_d[0]      = 1.0 + 2.0*ay*d0;  sup[0]      = -2.0*ay*d0;
         sub[p.Ny-2]    = -2.0*ay*dN;        main_d[p.Ny-1] = 1.0 + 2.0*ay*dN;
 

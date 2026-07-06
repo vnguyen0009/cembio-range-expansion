@@ -607,7 +607,7 @@ private:
         #ifdef _WIN32
             cmd = "if not exist \"" + p.output_dir + "\" mkdir \"" + p.output_dir + "\"";
         #else
-            cmd = "mkdir -p " + p.output_dir;
+            cmd = "mkdir -p \"" + p.output_dir + "\"";
         #endif
         if (system(cmd.c_str()) != 0)
             std::cerr << "Warning: Could not create output directory '"

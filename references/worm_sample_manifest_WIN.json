@@ -1,0 +1,681 @@
+{
+    "2024-09-27_image 2 species gut colonization in QZ0": {
+        "exclude": true,
+        "image_acquisition_software": "zen",
+        "base_dir": "E:/2024-09-27_image 2 species gut colonization in QZ0/",
+        "pixelsize_um" : false,
+        "sample_map": {
+            "3_BC x BN.czi": "BigB0393-mClover x BigB0393-mNeptune",
+            "4_MC x 19N.czi": "Myb11-mClover x Jub19-mNeptune",
+            "5_BC x 19N.czi": "BigB0393-mClover x Jub19-mNeptune",
+            "6_19C x 19N.czi": "Jub19-mClover x Jub19-mNeptune",
+            "7_MC x 66N.czi": "Myb11-mClover x Jub66-mNeptune",
+            "8_BC x 66N.czi": "BigB0393-mClover x Jub66-mNeptune",
+            "9_19C x 66N.czi": "Jub19-mClover x Jub66-mNeptune",
+            "10_66C x 66N.czi": "Jub66-mClover x Jub66-mNeptune",
+            "0_Blank.czi": "Blank"
+        },
+        "darkfield_path": [
+            "E:/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_1-OME TIFF-Export-01.ome.tiff",
+            "E:/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_2-OME TIFF-Export-02.ome.tiff",
+            "E:/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_3-OME TIFF-Export-03.ome.tiff"
+        ],
+        "gfp_path": [
+            "E:/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_YFP flatfield_10ms_1-OME TIFF-Export-07.ome.tiff",
+            "E:/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_YFP flatfield_10ms_2-OME TIFF-Export-08.ome.tiff",
+            "E:/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_YFP flatfield_10ms_3-OME TIFF-Export-09.ome.tiff"
+        ],
+        "rfp_path": [
+            "E:/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_RFP flatfield_2ms_1-OME TIFF-Export-04.ome.tiff",
+            "E:/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_RFP flatfield_2ms_2-OME TIFF-Export-05.ome.tiff",
+            "E:/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_RFP flatfield_2ms_3-OME TIFF-Export-06.ome.tiff"
+        ],
+        "ref_sample": "Myb11-mClover x Jub66-mNeptune_Z=1",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "max_proj": false
+    },
+    "2024-09-28_image 2 species gut colonization in QZ0": {
+        "exclude": true,
+        "image_acquisition_software": "zen",
+        "base_dir": "E:/2024-09-28_image 2 species gut colonization in QZ0/",
+        "pixelsize_um" : false,
+        "sample_map": {
+            "1_MC x MN.czi": "Myb11-mClover x Myb11-mNeptune",
+            "2_MC x BN.czi": "Myb11-mClover x BigB0393-mNeptune",
+            "3_BC x BN.czi": "BigB0393-mClover x BigB0393-mNeptune",
+            "4_MC x 19N.czi": "Myb11-mClover x Jub19-mNeptune",
+            "5_BC x 19N.czi": "BigB0393-mClover x Jub19-mNeptune",
+            "6_19C x 19N.czi": "Jub19-mClover x Jub19-mNeptune",
+            "7_MC x 66N.czi": "Myb11-mClover x Jub66-mNeptune",
+            "8_BC x 66N.czi": "BigB0393-mClover x Jub66-mNeptune",
+            "9_19C x 66N.czi": "Jub19-mClover x Jub66-mNeptune",
+            "10_66C x 66N.czi": "Jub66-mClover x Jub66-mNeptune",
+            "0_Blank.czi": "Blank"
+        },
+        "darkfield_path": [
+            "E:/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_1-OME TIFF-Export-01.ome.tiff",
+            "E:/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_2-OME TIFF-Export-02.ome.tiff",
+            "E:/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_3-OME TIFF-Export-03.ome.tiff"
+        ],
+        "gfp_path": [
+            "E:/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_YFP flatfield_10ms_1-OME TIFF-Export-07.ome.tiff",
+            "E:/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_YFP flatfield_10ms_2-OME TIFF-Export-08.ome.tiff",
+            "E:/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_YFP flatfield_10ms_3-OME TIFF-Export-09.ome.tiff"
+        ],
+        "rfp_path": [
+            "E:/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_RFP flatfield_2ms_1-OME TIFF-Export-04.ome.tiff",
+            "E:/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_RFP flatfield_2ms_2-OME TIFF-Export-05.ome.tiff",
+            "E:/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_RFP flatfield_2ms_3-OME TIFF-Export-06.ome.tiff"
+        ],
+        "ref_sample": "Myb11-mClover x Jub66-mNeptune_Z=2",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "max_proj": false
+    },
+    "2024-09-29_image 2 species gut colonization in QZ0": {
+        "exclude": true,
+        "image_acquisition_software": "zen",
+        "base_dir": "E:/2024-09-29_image 2 species gut colonization in QZ0/",
+        "pixelsize_um" : false,
+        "sample_map": {
+            "1_MC x MN.czi": "Myb11-mClover x Myb11-mNeptune",
+            "2_MC x BN.czi": "Myb11-mClover x BigB0393-mNeptune",
+            "3_BC x BN.czi": "BigB0393-mClover x BigB0393-mNeptune",
+            "4_MC x 19N.czi": "Myb11-mClover x Jub19-mNeptune",
+            "5_BC x 19N.czi": "BigB0393-mClover x Jub19-mNeptune",
+            "6_19C x 19N.czi": "Jub19-mClover x Jub19-mNeptune",
+            "7_MC x 66N.czi": "Myb11-mClover x Jub66-mNeptune",
+            "8_BC x 66N.czi": "BigB0393-mClover x Jub66-mNeptune",
+            "9_19C x 66N.czi": "Jub19-mClover x Jub66-mNeptune",
+            "10_66C x 66N.czi": "Jub66-mClover x Jub66-mNeptune",
+            "0_Blank.czi": "Blank"
+        },
+        "darkfield_path": [
+            "E:/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_1-OME TIFF-Export-01.ome.tiff",
+            "E:/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_2-OME TIFF-Export-02.ome.tiff",
+            "E:/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_3-OME TIFF-Export-03.ome.tiff"
+        ],
+        "gfp_path": [
+            "E:/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_YFP flatfield_10ms_1-OME TIFF-Export-07.ome.tiff",
+            "E:/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_YFP flatfield_10ms_2-OME TIFF-Export-08.ome.tiff",
+            "E:/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_YFP flatfield_10ms_3-OME TIFF-Export-09.ome.tiff"
+        ],
+        "rfp_path": [
+            "E:/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_RFP flatfield_2ms_1-OME TIFF-Export-04.ome.tiff",
+            "E:/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_RFP flatfield_2ms_2-OME TIFF-Export-05.ome.tiff",
+            "E:/2024-09-29_image 2 species gut colonization in QZ0/exported/2024-10-01_RFP flatfield_2ms_3-OME TIFF-Export-06.ome.tiff"
+        ],
+        "ref_sample": "Myb11-mClover x Jub66-mNeptune_Z=2",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "max_proj": false
+    },
+    "2024-10-24_image 2 species gut colonization": {
+        "exclude": true,
+        "image_acquisition_software": "zen",
+        "base_dir": "E:/2024-10-24_image 2 species gut colonization/",
+        "pixelsize_um" : false,
+        "sample_map": {
+            "1_MC x MN.czi": "Myb11-mClover x Myb11-mNeptune",
+            "2_MC x BN.czi": "Myb11-mClover x BigB0393-mNeptune",
+            "0_Blank.czi": "Blank"
+        },
+        "darkfield_path": [
+            "E:/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_1-OME TIFF-Export-01.ome.tiff",
+            "E:/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_2-OME TIFF-Export-02.ome.tiff",
+            "E:/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_3-OME TIFF-Export-03.ome.tiff"
+        ],
+        "gfp_path": [
+            "E:/2024-10-24_image 2 species gut colonization/exported/2024-10-28_YFP flatfield_10ms_1-OME TIFF-Export-04.ome.tiff",
+            "E:/2024-10-24_image 2 species gut colonization/exported/2024-10-28_YFP flatfield_10ms_2-OME TIFF-Export-06.ome.tiff",
+            "E:/2024-10-24_image 2 species gut colonization/exported/2024-10-28_YFP flatfield_10ms_3-OME TIFF-Export-08.ome.tiff"
+        ],
+        "rfp_path": [
+            "E:/2024-10-24_image 2 species gut colonization/exported/2024-10-28_RFP flatfield_2ms_1-OME TIFF-Export-01.ome.tiff",
+            "E:/2024-10-24_image 2 species gut colonization/exported/2024-10-28_RFP flatfield_2ms_2-OME TIFF-Export-02.ome.tiff",
+            "E:/2024-10-24_image 2 species gut colonization/exported/2024-10-28_RFP flatfield_2ms_3-OME TIFF-Export-03.ome.tiff"
+        ],
+        "ref_sample": "",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "max_proj": false
+    },
+    "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2": {
+        "exclude": false,
+        "image_acquisition_software": "micromanager",
+        "tiling_method": "AMR",
+        "base_dir": "D:/VN/2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2/",
+        "pixelsize_um" : 0.46,
+        "sample_map": {
+            "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2_1_1" : "Myb11-mClover x Myb11-mNeptune_qz0",
+            "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2_2_1" : "Myb11-mClover x BigB0393-mNeptune_qz0",
+            "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2_3_1" : "BigB0393-mClover x BigB0393-mNeptune_qz0",
+            "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2_4_1" : "Myb11-mClover x Jub19-mNeptune_qz0",
+            "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2_5_1" : "BigB0393-mClover x Jub19-mNeptune_qz0",
+            "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2_6_1" : "Jub19-mClover x Jub19-mNeptune_qz0",
+            "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2_7_1" : "Myb11-mClover x Jub66-mNeptune_qz0",
+            "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2_8_1" : "BigB0393-mClover x Jub66-mNeptune_qz0",
+            "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2_9_1" : "Jub19-mClover x Jub66-mNeptune_qz0",
+            "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2_10_1" : "Jub66-mClover x Jub66-mNeptune_qz0",
+            "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2_11_1" : "Myb11-mClover x Myb11-mNeptune_pmk1",
+            "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2_12_1" : "Myb11-mClover x BigB0393-mNeptune_pmk1",
+            "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2_13_1" : "BigB0393-mClover x BigB0393-mNeptune_pmk1",
+            "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2_14_1" : "Myb11-mClover x Jub19-mNeptune_pmk1",
+            "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2_15_1" : "BigB0393-mClover x Jub19-mNeptune_pmk1",
+            "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2_16_1" : "Jub19-mClover x Jub19-mNeptune_pmk1",
+            "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2_17_1" : "Myb11-mClover x Jub66-mNeptune_pmk1",
+            "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2_18_1" : "BigB0393-mClover x Jub66-mNeptune_pmk1",
+            "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2_19_1" : "Jub19-mClover x Jub66-mNeptune_pmk1",
+            "2026-04-03_cembio_gut_colonization-qz0_pmk1_daf2_20_1" : "Jub66-mClover x Jub66-mNeptune_pmk1",
+            "2026-04-12_cembio_gut_colonization-qz0_11_2" : "Blank"
+        },
+        "darkfield_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_1/2026-04-14_darkfield_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_2/2026-04-14_darkfield_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_3/2026-04-14_darkfield_3_MMStack_Pos0.ome.tif"
+        ],
+        "gfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_1/2026-04-14_gfp_flatfield_60ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_2/2026-04-14_gfp_flatfield_60ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_3/2026-04-14_gfp_flatfield_60ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "rfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_1/2026-04-14_rfp_flatfield_10ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_2/2026-04-14_rfp_flatfield_10ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_3/2026-04-14_rfp_flatfield_10ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "ref_sample": "Myb11-mClover x Myb11-mNeptune_qz0",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "crop_stitched": true,
+        "segment_worms": true
+    },
+    "2026-04-04_cembio_gut_colonization-daf2": {
+        "exclude": false,
+        "image_acquisition_software": "micromanager",
+        "tiling_method": "AMR",
+        "base_dir": "D:/VN/2026-04-04_cembio_gut_colonization-daf2/",
+        "pixelsize_um" : 0.46,
+        "sample_map": {
+            "2026-04-04_cembio_gut_colonization-daf2_1_1" : "Myb11-mClover x Myb11-mNeptune_daf2",
+            "2026-04-04_cembio_gut_colonization-daf2_2_1" : "Myb11-mClover x BigB0393-mNeptune_daf2",
+            "2026-04-04_cembio_gut_colonization-daf2_3_1" : "BigB0393-mClover x BigB0393-mNeptune_daf2",
+            "2026-04-04_cembio_gut_colonization-daf2_4_1" : "Myb11-mClover x Jub19-mNeptune_daf2",
+            "2026-04-04_cembio_gut_colonization-daf2_5_1" : "BigB0393-mClover x Jub19-mNeptune_daf2",
+            "2026-04-04_cembio_gut_colonization-daf2_6_1" : "Jub19-mClover x Jub19-mNeptune_daf2",
+            "2026-04-04_cembio_gut_colonization-daf2_7_1" : "Myb11-mClover x Jub66-mNeptune_daf2",
+            "2026-04-04_cembio_gut_colonization-daf2_8_1" : "BigB0393-mClover x Jub66-mNeptune_daf2",
+            "2026-04-04_cembio_gut_colonization-daf2_9_1" : "Jub19-mClover x Jub66-mNeptune_daf2",
+            "2026-04-04_cembio_gut_colonization-daf2_10_1" : "Jub66-mClover x Jub66-mNeptune_daf2",
+            "2026-04-12_cembio_gut_colonization-qz0_11_2" : "Blank"
+        },
+        "darkfield_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_1/2026-04-14_darkfield_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_2/2026-04-14_darkfield_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_3/2026-04-14_darkfield_3_MMStack_Pos0.ome.tif"
+        ],
+        "gfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_1/2026-04-14_gfp_flatfield_60ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_2/2026-04-14_gfp_flatfield_60ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_3/2026-04-14_gfp_flatfield_60ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "rfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_1/2026-04-14_rfp_flatfield_10ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_2/2026-04-14_rfp_flatfield_10ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_3/2026-04-14_rfp_flatfield_10ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "ref_sample": "Myb11-mClover x Myb11-mNeptune_daf2",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "crop_stitched": true,
+        "segment_worms": true
+    },
+    "2026-04-05_cembio_gut_colonization-daf2": {
+        "exclude": false,
+        "image_acquisition_software": "micromanager",
+        "tiling_method": "AMR",
+        "base_dir": "D:/VN/2026-04-05_cembio_gut_colonization-daf2/",
+        "pixelsize_um" : 0.46,
+        "sample_map": {
+            "2026-04-05_cembio_gut_colonization-daf2_1_1" : "Myb11-mClover x Myb11-mNeptune_daf2",
+            "2026-04-05_cembio_gut_colonization-daf2_2_1" : "Myb11-mClover x BigB0393-mNeptune_daf2",
+            "2026-04-05_cembio_gut_colonization-daf2_3_1" : "BigB0393-mClover x BigB0393-mNeptune_daf2",
+            "2026-04-05_cembio_gut_colonization-daf2_4_1" : "Myb11-mClover x Jub19-mNeptune_daf2",
+            "2026-04-05_cembio_gut_colonization-daf2_5_1" : "BigB0393-mClover x Jub19-mNeptune_daf2",
+            "2026-04-05_cembio_gut_colonization-daf2_6_1" : "Jub19-mClover x Jub19-mNeptune_daf2",
+            "2026-04-05_cembio_gut_colonization-daf2_7_1" : "Myb11-mClover x Jub66-mNeptune_daf2",
+            "2026-04-05_cembio_gut_colonization-daf2_8_1" : "BigB0393-mClover x Jub66-mNeptune_daf2",
+            "2026-04-05_cembio_gut_colonization-daf2_9_1" : "Jub19-mClover x Jub66-mNeptune_daf2",
+            "2026-04-05_cembio_gut_colonization-daf2_10_1" : "Jub66-mClover x Jub66-mNeptune_daf2",
+            "2026-04-12_cembio_gut_colonization-qz0_11_2" : "Blank"
+        },
+        "darkfield_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_1/2026-04-14_darkfield_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_2/2026-04-14_darkfield_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_3/2026-04-14_darkfield_3_MMStack_Pos0.ome.tif"
+        ],
+        "gfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_1/2026-04-14_gfp_flatfield_60ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_2/2026-04-14_gfp_flatfield_60ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_3/2026-04-14_gfp_flatfield_60ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "rfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_1/2026-04-14_rfp_flatfield_10ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_2/2026-04-14_rfp_flatfield_10ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_3/2026-04-14_rfp_flatfield_10ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "ref_sample": "Myb11-mClover x Myb11-mNeptune_daf2",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "crop_stitched": true,
+        "segment_worms": true
+    },
+    "2026-04-12_cembio_gut_colonization-qz0": {
+        "exclude": false,
+        "image_acquisition_software": "micromanager",
+        "tiling_method": "AMR",
+        "base_dir": "D:/VN/2026-04-12_cembio_gut_colonization-qz0/",
+        "pixelsize_um" : 0.46,
+        "sample_map": {
+            "2026-04-12_cembio_gut_colonization-qz0_1_2" : "Myb11-mClover x Myb11-mNeptune_qz0",
+            "2026-04-12_cembio_gut_colonization-qz0_2_2" : "Myb11-mClover x BigB0393-mNeptune_qz0",
+            "2026-04-12_cembio_gut_colonization-qz0_3_2" : "BigB0393-mClover x BigB0393-mNeptune_qz0",
+            "2026-04-12_cembio_gut_colonization-qz0_4_2" : "Myb11-mClover x Jub19-mNeptune_qz0",
+            "2026-04-12_cembio_gut_colonization-qz0_5_2" : "BigB0393-mClover x Jub19-mNeptune_qz0",
+            "2026-04-12_cembio_gut_colonization-qz0_6_2" : "Jub19-mClover x Jub19-mNeptune_qz0",
+            "2026-04-12_cembio_gut_colonization-qz0_7_2" : "Myb11-mClover x Jub66-mNeptune_qz0",
+            "2026-04-12_cembio_gut_colonization-qz0_8_2" : "BigB0393-mClover x Jub66-mNeptune_qz0",
+            "2026-04-12_cembio_gut_colonization-qz0_9_2" : "Jub19-mClover x Jub66-mNeptune_qz0",
+            "2026-04-12_cembio_gut_colonization-qz0_10_2" : "Jub66-mClover x Jub66-mNeptune_qz0",
+            "2026-04-12_cembio_gut_colonization-qz0_11_2" : "Blank"
+        },
+        "darkfield_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_1/2026-04-14_darkfield_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_2/2026-04-14_darkfield_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_3/2026-04-14_darkfield_3_MMStack_Pos0.ome.tif"
+        ],
+        "gfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_1/2026-04-14_gfp_flatfield_60ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_2/2026-04-14_gfp_flatfield_60ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_3/2026-04-14_gfp_flatfield_60ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "rfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_1/2026-04-14_rfp_flatfield_10ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_2/2026-04-14_rfp_flatfield_10ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_3/2026-04-14_rfp_flatfield_10ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "ref_sample": "Myb11-mClover x Myb11-mNeptune_qz0",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "crop_stitched": true,
+        "segment_worms": true
+    },
+    "2026-04-13_cembio_gut_colonization-daf2": {
+        "exclude": false,
+        "image_acquisition_software": "micromanager",
+        "tiling_method": "AMR",
+        "base_dir": "D:/VN/2026-04-13_cembio_gut_colonization-daf2/",
+        "pixelsize_um" : 0.46,
+        "sample_map": {
+            "2026-04-13_cembio_gut_colonization-daf2_1_1" : "Myb11-mClover x Myb11-mNeptune_daf2",
+            "2026-04-13_cembio_gut_colonization-daf2_2_1" : "Myb11-mClover x BigB0393-mNeptune_daf2",
+            "2026-04-13_cembio_gut_colonization-daf2_3_1" : "BigB0393-mClover x BigB0393-mNeptune_daf2",
+            "2026-04-13_cembio_gut_colonization-daf2_4_1" : "Myb11-mClover x Jub19-mNeptune_daf2",
+            "2026-04-13_cembio_gut_colonization-daf2_5_1" : "BigB0393-mClover x Jub19-mNeptune_daf2",
+            "2026-04-13_cembio_gut_colonization-daf2_6_1" : "Jub19-mClover x Jub19-mNeptune_daf2",
+            "2026-04-13_cembio_gut_colonization-daf2_7_1" : "Myb11-mClover x Jub66-mNeptune_daf2",
+            "2026-04-13_cembio_gut_colonization-daf2_8_1" : "BigB0393-mClover x Jub66-mNeptune_daf2",
+            "2026-04-13_cembio_gut_colonization-daf2_9_1" : "Jub19-mClover x Jub66-mNeptune_daf2",
+            "2026-04-13_cembio_gut_colonization-daf2_10_1" : "Jub66-mClover x Jub66-mNeptune_daf2",
+            "2026-04-13_cembio_gut_colonization-daf2_11_1" : "Blank"
+        },
+        "darkfield_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_1/2026-04-14_darkfield_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_2/2026-04-14_darkfield_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_3/2026-04-14_darkfield_3_MMStack_Pos0.ome.tif"
+        ],
+        "gfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_1/2026-04-14_gfp_flatfield_60ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_2/2026-04-14_gfp_flatfield_60ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_3/2026-04-14_gfp_flatfield_60ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "rfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_1/2026-04-14_rfp_flatfield_10ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_2/2026-04-14_rfp_flatfield_10ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_3/2026-04-14_rfp_flatfield_10ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "ref_sample": "Myb11-mClover x Myb11-mNeptune_daf2",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "crop_stitched": true,
+        "segment_worms": true
+    },
+    "2026-04-19_cembio_gut_colonization-pmk1": {
+        "exclude": false,
+        "image_acquisition_software": "micromanager",
+        "tiling_method": "AMR",
+        "base_dir": "D:/VN/2026-04-19_cembio_gut_colonization-pmk1/",
+        "pixelsize_um" : 0.46,
+        "sample_map": {
+            "2026-04-19_cembio_gut_colonization-pmk1_1_1" : "Myb11-mClover x Myb11-mNeptune_pmk1",
+            "2026-04-19_cembio_gut_colonization-pmk1_2_1" : "Myb11-mClover x BigB0393-mNeptune_pmk1",
+            "2026-04-19_cembio_gut_colonization-pmk1_3_1" : "BigB0393-mClover x BigB0393-mNeptune_pmk1",
+            "2026-04-19_cembio_gut_colonization-pmk1_4_1" : "Myb11-mClover x Jub19-mNeptune_pmk1",
+            "2026-04-19_cembio_gut_colonization-pmk1_5_1" : "BigB0393-mClover x Jub19-mNeptune_pmk1",
+            "2026-04-19_cembio_gut_colonization-pmk1_6_1" : "Jub19-mClover x Jub19-mNeptune_pmk1",
+            "2026-04-19_cembio_gut_colonization-pmk1_7_1" : "Myb11-mClover x Jub66-mNeptune_pmk1",
+            "2026-04-19_cembio_gut_colonization-pmk1_8_1" : "BigB0393-mClover x Jub66-mNeptune_pmk1",
+            "2026-04-19_cembio_gut_colonization-pmk1_9_1" : "Jub19-mClover x Jub66-mNeptune_pmk1",
+            "2026-04-19_cembio_gut_colonization-pmk1_10_1" : "Jub66-mClover x Jub66-mNeptune_pmk1",
+            "2026-04-19_cembio_gut_colonization-pmk1_11_1" : "Blank"
+        },
+        "darkfield_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_1/2026-04-14_darkfield_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_2/2026-04-14_darkfield_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_3/2026-04-14_darkfield_3_MMStack_Pos0.ome.tif"
+        ],
+        "gfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_1/2026-04-14_gfp_flatfield_60ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_2/2026-04-14_gfp_flatfield_60ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_3/2026-04-14_gfp_flatfield_60ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "rfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_1/2026-04-14_rfp_flatfield_10ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_2/2026-04-14_rfp_flatfield_10ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_3/2026-04-14_rfp_flatfield_10ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "ref_sample": "Myb11-mClover x Myb11-mNeptune_pmk1",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "crop_stitched": true,
+        "segment_worms": true
+    },
+    "2026-04-24_cembio_gut_colonization-qz0": {
+        "exclude": false,
+        "image_acquisition_software": "micromanager",
+        "tiling_method": "AMR",
+        "base_dir": "D:/VN/2026-04-24_cembio_gut_colonization-qz0/",
+        "pixelsize_um" : 0.46,
+        "sample_map": {
+            "2026-04-24_cembio_gut_colonization-qz0_1_1" : "Myb11-mClover x Myb11-mNeptune_qz0",
+            "2026-04-24_cembio_gut_colonization-qz0_2_1" : "Myb11-mClover x BigB0393-mNeptune_qz0",
+            "2026-04-24_cembio_gut_colonization-qz0_3_1" : "BigB0393-mClover x BigB0393-mNeptune_qz0",
+            "2026-04-24_cembio_gut_colonization-qz0_4_1" : "Myb11-mClover x Jub66-mNeptune_qz0",
+            "2026-04-24_cembio_gut_colonization-qz0_5_1" : "BigB0393-mClover x Jub66-mNeptune_qz0",
+            "2026-04-24_cembio_gut_colonization-qz0_6_1" : "Jub19-mClover x Jub66-mNeptune_qz0",
+            "2026-04-24_cembio_gut_colonization-qz0_7_1" : "Jub66-mClover x Jub66-mNeptune_qz0",
+            "2026-04-24_cembio_gut_colonization-qz0_8_1" : "Blank"
+
+        },
+        "darkfield_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_1/2026-04-14_darkfield_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_2/2026-04-14_darkfield_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_3/2026-04-14_darkfield_3_MMStack_Pos0.ome.tif"
+        ],
+        "gfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_1/2026-04-14_gfp_flatfield_60ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_2/2026-04-14_gfp_flatfield_60ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_3/2026-04-14_gfp_flatfield_60ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "rfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_1/2026-04-14_rfp_flatfield_10ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_2/2026-04-14_rfp_flatfield_10ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_3/2026-04-14_rfp_flatfield_10ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "ref_sample": "Myb11-mClover x Myb11-mNeptune_qz0",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "crop_stitched": true,
+        "segment_worms": true
+    },
+    "2026-04-25_cembio_gut_colonization-qz0_pmk1": {
+        "exclude": false,
+        "image_acquisition_software": "micromanager",
+        "tiling_method": "AMR",
+        "base_dir": "D:/VN/2026-04-25_cembio_gut_colonization-qz0_pmk1/",
+        "pixelsize_um" : 0.46,
+        "sample_map": {
+            "2026-04-25_cembio_gut_colonization-qz0_pmk1_1_1" : "Myb11-mClover x Myb11-mNeptune_qz0",
+            "2026-04-25_cembio_gut_colonization-qz0_pmk1_2_1" : "Myb11-mClover x BigB0393-mNeptune_qz0",
+            "2026-04-24_cembio_gut_colonization-qz0_8_1" : "Blank"
+        },
+        "darkfield_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_1/2026-04-14_darkfield_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_2/2026-04-14_darkfield_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_3/2026-04-14_darkfield_3_MMStack_Pos0.ome.tif"
+        ],
+        "gfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_1/2026-04-14_gfp_flatfield_60ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_2/2026-04-14_gfp_flatfield_60ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_3/2026-04-14_gfp_flatfield_60ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "rfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_1/2026-04-14_rfp_flatfield_10ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_2/2026-04-14_rfp_flatfield_10ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_3/2026-04-14_rfp_flatfield_10ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "ref_sample": "Myb11-mClover x Myb11-mNeptune_qz0",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "crop_stitched": true,
+        "segment_worms": true
+    },
+    "2026-04-26_cembio_gut_colonization-qz0_daf2": {
+        "exclude": false,
+        "image_acquisition_software": "micromanager",
+        "tiling_method": "AMR",
+        "base_dir": "D:/VN/2026-04-26_cembio_gut_colonization-qz0_daf2/",
+        "pixelsize_um" : 0.46,
+        "sample_map": {
+            "2026-04-26_cembio_gut_colonization-qz0_daf2_1_1" : "Myb11-mClover x BigB0393-mNeptune_qz0",
+            "2026-04-26_cembio_gut_colonization-qz0_daf2_2_1" : "BigB0393-mClover x BigB0393-mNeptune_qz0",
+            "2026-04-26_cembio_gut_colonization-qz0_daf2_3_1" : "Myb11-mClover x Jub66-mNeptune_qz0",
+            "2026-04-26_cembio_gut_colonization-qz0_daf2_4_1" : "BigB0393-mClover x Jub66-mNeptune_qz0",
+            "2026-04-26_cembio_gut_colonization-qz0_daf2_5_1" : "Jub19-mClover x Jub66-mNeptune_qz0",
+            "2026-04-26_cembio_gut_colonization-qz0_daf2_6_1" : "Jub66-mClover x Jub66-mNeptune_qz0",
+            "2026-04-26_cembio_gut_colonization-qz0_daf2_7_1" : "Myb11-mClover x BigB0393-mNeptune_daf2",
+            "2026-04-26_cembio_gut_colonization-qz0_daf2_9_1" : "BigB0393-mClover x BigB0393-mNeptune_daf2",
+            "2026-04-26_cembio_gut_colonization-qz0_daf2_10_1" : "Myb11-mClover x Jub66-mNeptune_daf2",
+            "2026-04-26_cembio_gut_colonization-qz0_daf2_11_1" : "Jub19-mClover x Jub66-mNeptune_daf2",
+            "2026-04-26_cembio_gut_colonization-qz0_daf2_12_1" : "Jub66-mClover x Jub66-mNeptune_daf2",
+            "2026-04-26_cembio_gut_colonization-qz0_daf2_13_1" : "BigB0393-mClover x Jub66-mNeptune_daf2",
+            "2026-04-26_cembio_gut_colonization-qz0_daf2_14_1" : "Blank"
+
+        },
+        "darkfield_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_1/2026-04-14_darkfield_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_2/2026-04-14_darkfield_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_3/2026-04-14_darkfield_3_MMStack_Pos0.ome.tif"
+        ],
+        "gfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_1/2026-04-14_gfp_flatfield_60ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_2/2026-04-14_gfp_flatfield_60ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_3/2026-04-14_gfp_flatfield_60ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "rfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_1/2026-04-14_rfp_flatfield_10ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_2/2026-04-14_rfp_flatfield_10ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_3/2026-04-14_rfp_flatfield_10ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "ref_sample": "Myb11-mClover x BigB0393-mNeptune_qz0",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "crop_stitched": true,
+        "segment_worms": true
+    },
+    "2026-04-27_cembio_gut_colonization-daf2": {
+        "exclude": false,
+        "image_acquisition_software": "micromanager",
+        "tiling_method": "AMR",
+        "base_dir": "D:/VN/2026-04-27_cembio_gut_colonization-daf2/",
+        "pixelsize_um" : 0.46,
+        "sample_map": {
+            "2026-04-27_cembio_gut_colonization-daf2_1_1" : "Myb11-mClover x Myb11-mNeptune_daf2",
+            "2026-04-27_cembio_gut_colonization-daf2_2_1" : "Myb11-mClover x BigB0393-mNeptune_daf2",
+            "2026-04-27_cembio_gut_colonization-daf2_3_1" : "BigB0393-mClover x BigB0393-mNeptune_daf2",
+            "2026-04-27_cembio_gut_colonization-daf2_4_1" : "Myb11-mClover x Jub66-mNeptune_daf2",
+            "2026-04-27_cembio_gut_colonization-daf2_5_1" : "BigB0393-mClover x Jub66-mNeptune_daf2",
+            "2026-04-27_cembio_gut_colonization-daf2_6_1" : "Jub19-mClover x Jub66-mNeptune_daf2",
+            "2026-04-27_cembio_gut_colonization-daf2_7_1" : "Jub66-mClover x Jub66-mNeptune_daf2",
+            "2026-04-26_cembio_gut_colonization-qz0_daf2_14_1" : "Blank"
+        },
+        "darkfield_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_1/2026-04-14_darkfield_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_2/2026-04-14_darkfield_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_3/2026-04-14_darkfield_3_MMStack_Pos0.ome.tif"
+        ],
+        "gfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_1/2026-04-14_gfp_flatfield_60ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_2/2026-04-14_gfp_flatfield_60ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_3/2026-04-14_gfp_flatfield_60ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "rfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_1/2026-04-14_rfp_flatfield_10ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_2/2026-04-14_rfp_flatfield_10ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_3/2026-04-14_rfp_flatfield_10ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "ref_sample": "Myb11-mClover x Myb11-mNeptune_daf2",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "crop_stitched": true,
+        "segment_worms": true
+    },
+    "2026-04-30_cembio_gut_colonization-qz0_pmk1": {
+        "exclude": false,
+        "image_acquisition_software": "micromanager",
+        "tiling_method": "AMR",
+        "base_dir": "D:/VN/2026-04-30_cembio_gut_colonization-qz0_pmk1/",
+        "pixelsize_um" : 0.46,
+        "sample_map": {
+            "2026-04-30_cembio_gut_colonization-qz0_pmk1_1_1" : "Myb11-mClover x Myb11-mNeptune_qz0",
+            "2026-04-30_cembio_gut_colonization-qz0_pmk1_2_1" : "BigB0393-mClover x BigB0393-mNeptune_qz0",
+            "2026-04-30_cembio_gut_colonization-qz0_pmk1_3_1" : "Myb11-mClover x Jub66-mNeptune_qz0",
+            "2026-04-30_cembio_gut_colonization-qz0_pmk1_4_1" : "BigB0393-mClover x Jub66-mNeptune_qz0",
+            "2026-04-30_cembio_gut_colonization-qz0_pmk1_5_1" : "Jub19-mClover x Jub66-mNeptune_qz0",
+            "2026-04-30_cembio_gut_colonization-qz0_pmk1_6_1" : "Jub66-mClover x Jub66-mNeptune_qz0",
+            "2026-04-30_cembio_gut_colonization-qz0_pmk1_7_1" : "Myb11-mClover x Myb11-mNeptune_pmk1",
+            "2026-04-30_cembio_gut_colonization-qz0_pmk1_8_1" : "Myb11-mClover x BigB0393-mNeptune_pmk1",
+            "2026-04-30_cembio_gut_colonization-qz0_pmk1_9_1" : "BigB0393-mClover x BigB0393-mNeptune_pmk1",
+            "2026-04-30_cembio_gut_colonization-qz0_pmk1_10_1" : "Myb11-mClover x Jub66-mNeptune_pmk1",
+            "2026-04-30_cembio_gut_colonization-qz0_pmk1_11_1" : "BigB0393-mClover x Jub66-mNeptune_pmk1",
+            "2026-04-30_cembio_gut_colonization-qz0_pmk1_12_1" : "Jub19-mClover x Jub66-mNeptune_pmk1",
+            "2026-04-30_cembio_gut_colonization-qz0_pmk1_13_1" : "Jub66-mClover x Jub66-mNeptune_pmk1",
+            "2026-04-30_cembio_gut_colonization-qz0_pmk1_14_1" : "Blank"
+
+        },
+        "darkfield_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_1/2026-04-14_darkfield_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_2/2026-04-14_darkfield_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_3/2026-04-14_darkfield_3_MMStack_Pos0.ome.tif"
+        ],
+        "gfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_1/2026-04-14_gfp_flatfield_60ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_2/2026-04-14_gfp_flatfield_60ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_3/2026-04-14_gfp_flatfield_60ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "rfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_1/2026-04-14_rfp_flatfield_10ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_2/2026-04-14_rfp_flatfield_10ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_3/2026-04-14_rfp_flatfield_10ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "ref_sample": "Myb11-mClover x Myb11-mNeptune_qz0",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "crop_stitched": true,
+        "segment_worms": true
+    },
+    "2026-05-01_cembio_gut_colonization-daf2": {
+        "exclude": false,
+        "image_acquisition_software": "micromanager",
+        "tiling_method": "AMR",
+        "base_dir": "D:/VN/2026-05-01_cembio_gut_colonization-daf2/",
+        "pixelsize_um" : 0.46,
+        "sample_map": {
+            "2026-05-01_cembio_gut_colonization-daf2_1_1" : "Myb11-mClover x Myb11-mNeptune_daf2",
+            "2026-05-01_cembio_gut_colonization-daf2_2_1" : "Myb11-mClover x BigB0393-mNeptune_daf2",
+            "2026-05-01_cembio_gut_colonization-daf2_3_1" : "BigB0393-mClover x BigB0393-mNeptune_daf2",
+            "2026-04-30_cembio_gut_colonization-qz0_pmk1_14_1" : "Blank"
+
+        },
+        "darkfield_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_1/2026-04-14_darkfield_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_2/2026-04-14_darkfield_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_3/2026-04-14_darkfield_3_MMStack_Pos0.ome.tif"
+        ],
+        "gfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_1/2026-04-14_gfp_flatfield_60ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_2/2026-04-14_gfp_flatfield_60ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_3/2026-04-14_gfp_flatfield_60ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "rfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_1/2026-04-14_rfp_flatfield_10ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_2/2026-04-14_rfp_flatfield_10ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_3/2026-04-14_rfp_flatfield_10ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "ref_sample": "Myb11-mClover x Myb11-mNeptune_daf2",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "crop_stitched": true,
+        "segment_worms": true
+    },
+    "2026-05-05_cembio_gut_colonization-qz0_pmk1_daf2": {
+        "exclude": false,
+        "image_acquisition_software": "micromanager",
+        "tiling_method": "AMR",
+        "base_dir": "D:/VN/2026-05-05_cembio_gut_colonization-qz0_pmk1_daf2/",
+        "pixelsize_um" : 0.46,
+        "sample_map": {
+            "2026-05-05_cembio_gut_colonization-qz0_pmk1_daf2_1_1" : "BigB0393-mClover x BigB0393-mNeptune_qz0",
+            "2026-05-05_cembio_gut_colonization-qz0_pmk1_daf2_2_1" : "Myb11-mClover x Jub19-mNeptune_qz0",
+            "2026-05-05_cembio_gut_colonization-qz0_pmk1_daf2_3_1" : "BigB0393-mClover x Jub19-mNeptune_qz0",
+            "2026-05-05_cembio_gut_colonization-qz0_pmk1_daf2_4_1" : "Jub19-mClover x Jub19-mNeptune_qz0",
+            "2026-05-05_cembio_gut_colonization-qz0_pmk1_daf2_5_1" : "Myb11-mClover x Jub19-mNeptune_pmk1",
+            "2026-05-05_cembio_gut_colonization-qz0_pmk1_daf2_6_1" : "BigB0393-mClover x Jub19-mNeptune_pmk1",
+            "2026-05-05_cembio_gut_colonization-qz0_pmk1_daf2_7_1" : "Jub19-mClover x Jub19-mNeptune_pmk1",
+            "2026-05-05_cembio_gut_colonization-qz0_pmk1_daf2_8_1" : "Myb11-mClover x Jub19-mNeptune_daf2",
+            "2026-05-05_cembio_gut_colonization-qz0_pmk1_daf2_9_1" : "BigB0393-mClover x Jub19-mNeptune_daf2",
+            "2026-05-05_cembio_gut_colonization-qz0_pmk1_daf2_10_1" : "Jub19-mClover x Jub19-mNeptune_daf2",
+            "2026-05-05_cembio_gut_colonization-qz0_pmk1_daf2_11_1" : "Blank"
+
+        },
+        "darkfield_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_1/2026-04-14_darkfield_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_2/2026-04-14_darkfield_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_darkfield_3/2026-04-14_darkfield_3_MMStack_Pos0.ome.tif"
+        ],
+        "gfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_1/2026-04-14_gfp_flatfield_60ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_2/2026-04-14_gfp_flatfield_60ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_gfp_flatfield_60ms_3/2026-04-14_gfp_flatfield_60ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "rfp_path": [
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_1/2026-04-14_rfp_flatfield_10ms_1_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_2/2026-04-14_rfp_flatfield_10ms_2_MMStack_Pos0.ome.tif",
+            "D:/VN/2026-04-13_cembio_gut_colonization-daf2/exported/2026-04-14_rfp_flatfield_10ms_3/2026-04-14_rfp_flatfield_10ms_3_MMStack_Pos0.ome.tif"
+        ],
+        "ref_sample": "BigB0393-mClover x BigB0393-mNeptune_qz0",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "crop_stitched": false,
+        "segment_worms": true
+    }
+
+}

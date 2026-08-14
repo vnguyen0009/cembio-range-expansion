@@ -1,6 +1,6 @@
 {
     "2023-10-03_range expansion": {
-        "exclude": false,
+        "exclude": true,
         "image_acquisition_software": "zen",
         "base_dir": "E:/2023-10-03_range expansion/",
         "pixelsize_um" : 2.6,
@@ -36,8 +36,10 @@
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
         "extract_bg_intensities": false,
-        "extract_fg_intensities": false,
-        "convert_to_polar": false
+        "extract_px_stats": false,
+        "convert_to_polar": false,
+        "segment_fluo_chans": false,
+        "extract_species_spatial_features": false
     },
     "2023-10-05_range expansion": {
         "exclude": false,
@@ -76,8 +78,10 @@
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
         "extract_bg_intensities": false,
-        "extract_fg_intensities": false,
-        "convert_to_polar": false
+        "extract_px_stats": false,
+        "convert_to_polar": false,
+        "segment_fluo_chans": true,
+        "extract_species_spatial_features": false
     },
     "2023-10-11_range expansion": {
         "exclude": false,
@@ -116,8 +120,10 @@
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
         "extract_bg_intensities": false,
-        "extract_fg_intensities": false,
-        "convert_to_polar": false
+        "extract_px_stats": false,
+        "convert_to_polar": false,
+        "segment_fluo_chans": true,
+        "extract_species_spatial_features": false
     },
     "2023-10-17_range expansion": {
         "exclude": false,
@@ -156,8 +162,10 @@
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
         "extract_bg_intensities": false,
-        "extract_fg_intensities": false,
-        "convert_to_polar": false
+        "extract_px_stats": false,
+        "convert_to_polar": false,
+        "segment_fluo_chans": true,
+        "extract_species_spatial_features": false
     },
     "2023-10-25_range expansion": {
         "exclude": false,
@@ -193,8 +201,10 @@
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
         "extract_bg_intensities": false,
-        "extract_fg_intensities": false,
-        "convert_to_polar": false
+        "extract_px_stats": false,
+        "convert_to_polar": false,
+        "segment_fluo_chans": true,
+        "extract_species_spatial_features": false
     },
     "2023-10-31_range expansion": {
         "exclude": false,
@@ -230,8 +240,10 @@
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
         "extract_bg_intensities": false,
-        "extract_fg_intensities": false,
-        "convert_to_polar": false
+        "extract_px_stats": false,
+        "convert_to_polar": false,
+        "segment_fluo_chans": true,
+        "extract_species_spatial_features": false
     },
     "2023-11-30_range expansion": {
         "exclude": false,
@@ -270,8 +282,10 @@
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
         "extract_bg_intensities": false,
-        "extract_fg_intensities": false,
-        "convert_to_polar": false
+        "extract_px_stats": false,
+        "convert_to_polar": false,
+        "segment_fluo_chans": true,
+        "extract_species_spatial_features": false
     },
     "2023-12-13_range expansion": {
         "exclude": false,
@@ -309,8 +323,10 @@
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
         "extract_bg_intensities": false,
-        "extract_fg_intensities": false,
-        "convert_to_polar": false
+        "extract_px_stats": false,
+        "convert_to_polar": false,
+        "segment_fluo_chans": true,
+        "extract_species_spatial_features": false
     },
     "2024-01-15_range expansion": {
         "exclude": false,
@@ -349,8 +365,10 @@
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
         "extract_bg_intensities": false,
-        "extract_fg_intensities": false,
-        "convert_to_polar": false
+        "extract_px_stats": false,
+        "convert_to_polar": false,
+        "segment_fluo_chans": true,
+        "extract_species_spatial_features": false
     },
     "2024-04-01_range expansion": {
         "exclude": false,
@@ -381,13 +399,15 @@
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
         "extract_bg_intensities": false,
-        "extract_fg_intensities": false,
-        "convert_to_polar": false
+        "extract_px_stats": false,
+        "convert_to_polar": false,
+        "segment_fluo_chans": true,
+        "extract_species_spatial_features": false
     },
     "2024-10-23_3 species range expansion": {
         "exclude": false,
         "image_acquisition_software": "zen",
-        "base_dir": "E:/2024-10-23_3 species range expansion/",
+        "base_dir": "F:/2024-10-23_3 species range expansion/",
         "pixelsize_um" : 2.6,
         "unmix_coefficients_path": "C:/Users/LevineLab/OneDrive - Northeastern University/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/2025-10-06_unmixing_coefficients.json",
         "sample_map": {
@@ -406,24 +426,24 @@
             "TR13": "Blank"
         },
         "darkfield_path": [
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_1-OME TIFF-Export-01.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_2-OME TIFF-Export-02.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_3-OME TIFF-Export-03.ome.tiff"
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_1-OME TIFF-Export-01.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_2-OME TIFF-Export-02.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_3-OME TIFF-Export-03.ome.tiff"
         ],
         "gfp_path": [
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_1-OME TIFF-Export-04.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_2-OME TIFF-Export-05.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_3-OME TIFF-Export-06.ome.tiff"
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_1-OME TIFF-Export-04.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_2-OME TIFF-Export-05.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_3-OME TIFF-Export-06.ome.tiff"
         ],
         "rfp_path": [
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_1-OME TIFF-Export-07.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_2-OME TIFF-Export-08.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_3-OME TIFF-Export-09.ome.tiff"
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_1-OME TIFF-Export-07.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_2-OME TIFF-Export-08.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_3-OME TIFF-Export-09.ome.tiff"
         ],
         "bfp_path": [
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_1-OME TIFF-Export-01.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_2-OME TIFF-Export-02.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_3-OME TIFF-Export-03.ome.tiff"
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_1-OME TIFF-Export-01.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_2-OME TIFF-Export-02.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_3-OME TIFF-Export-03.ome.tiff"
         ],
         "ref_sample": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep3_T=24",
         "export_tiles": false,
@@ -434,13 +454,15 @@
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
         "extract_bg_intensities": false,
-        "extract_fg_intensities": false,
-        "convert_to_polar": false
+        "extract_px_stats": false,
+        "convert_to_polar": false,
+        "segment_fluo_chans": true,
+        "extract_species_spatial_features": false
     },
     "2024-10-25_3 species range expansion": {
         "exclude": false,
         "image_acquisition_software": "zen",
-        "base_dir": "E:/2024-10-25_3 species range expansion/",
+        "base_dir": "F:/2024-10-25_3 species range expansion/",
         "pixelsize_um" : 2.6,
         "unmix_coefficients_path": "C:/Users/LevineLab/OneDrive - Northeastern University/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/2025-10-06_unmixing_coefficients.json",
         "sample_map": {
@@ -459,24 +481,24 @@
             "TR13": "Blank"
         },
         "darkfield_path": [
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_1-OME TIFF-Export-01.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_2-OME TIFF-Export-02.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_3-OME TIFF-Export-03.ome.tiff"
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_1-OME TIFF-Export-01.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_2-OME TIFF-Export-02.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_3-OME TIFF-Export-03.ome.tiff"
         ],
         "gfp_path": [
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_1-OME TIFF-Export-04.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_2-OME TIFF-Export-05.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_3-OME TIFF-Export-06.ome.tiff"
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_1-OME TIFF-Export-04.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_2-OME TIFF-Export-05.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_3-OME TIFF-Export-06.ome.tiff"
         ],
         "rfp_path": [
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_1-OME TIFF-Export-07.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_2-OME TIFF-Export-08.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_3-OME TIFF-Export-09.ome.tiff"
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_1-OME TIFF-Export-07.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_2-OME TIFF-Export-08.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_3-OME TIFF-Export-09.ome.tiff"
         ],
         "bfp_path": [
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_1-OME TIFF-Export-01.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_2-OME TIFF-Export-02.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_3-OME TIFF-Export-03.ome.tiff"
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_1-OME TIFF-Export-01.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_2-OME TIFF-Export-02.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_3-OME TIFF-Export-03.ome.tiff"
         ],
         "ref_sample": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep1_T=24",
         "export_tiles": false,
@@ -487,13 +509,15 @@
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
         "extract_bg_intensities": false,
-        "extract_fg_intensities": false,
-        "convert_to_polar": false
+        "extract_px_stats": false,
+        "convert_to_polar": false,
+        "segment_fluo_chans": true,
+        "extract_species_spatial_features": false
     },
     "2024-10-30_3 species range expansion": {
         "exclude": false,
         "image_acquisition_software": "zen",
-        "base_dir": "E:/2024-10-30_3 species range expansion/",
+        "base_dir": "F:/2024-10-30_3 species range expansion/",
         "pixelsize_um" : 2.6,
         "unmix_coefficients_path": "C:/Users/LevineLab/OneDrive - Northeastern University/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/2025-10-06_unmixing_coefficients.json",
         "sample_map": {
@@ -512,24 +536,24 @@
             "TR13": "Blank"
         },
         "darkfield_path": [
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_1-OME TIFF-Export-01.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_2-OME TIFF-Export-02.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_3-OME TIFF-Export-03.ome.tiff"
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_1-OME TIFF-Export-01.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_2-OME TIFF-Export-02.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/darkfield_3-OME TIFF-Export-03.ome.tiff"
         ],
         "gfp_path": [
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_1-OME TIFF-Export-04.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_2-OME TIFF-Export-05.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_3-OME TIFF-Export-06.ome.tiff"
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_1-OME TIFF-Export-04.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_2-OME TIFF-Export-05.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/GFP_flatfield_30ms_3-OME TIFF-Export-06.ome.tiff"
         ],
         "rfp_path": [
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_1-OME TIFF-Export-07.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_2-OME TIFF-Export-08.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_3-OME TIFF-Export-09.ome.tiff"
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_1-OME TIFF-Export-07.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_2-OME TIFF-Export-08.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/RFP_flatfield_25ms_3-OME TIFF-Export-09.ome.tiff"
         ],
         "bfp_path": [
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_1-OME TIFF-Export-01.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_2-OME TIFF-Export-02.ome.tiff",
-            "E:/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_3-OME TIFF-Export-03.ome.tiff"
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_1-OME TIFF-Export-01.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_2-OME TIFF-Export-02.ome.tiff",
+            "F:/2024-11-05_made flatfield references for 3 species range expansion/exported/BFP_flatfield_200ms_3-OME TIFF-Export-03.ome.tiff"
         ],
         "ref_sample": "Myb11-mClover x Jub19-mScarlet x Jub66-mTagBFP_rep3_T=24",
         "export_tiles": false,
@@ -540,8 +564,10 @@
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
         "extract_bg_intensities": false,
-        "extract_fg_intensities": false,
-        "convert_to_polar": false
+        "extract_px_stats": false,
+        "convert_to_polar": false,
+        "segment_fluo_chans": true,
+        "extract_species_spatial_features": false
     },
     "2025-09-26_3_species_range_expansion_reference_colonies": {
         "exclude": false,
@@ -593,14 +619,16 @@
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
         "extract_bg_intensities": false,
-        "extract_fg_intensities": false,
-        "convert_to_polar": false
+        "extract_px_stats": false,
+        "convert_to_polar": false,
+        "segment_fluo_chans": true,
+        "extract_species_spatial_features": false
     },
     "2025-11-16_range_expansion": {
-        "exclude": false,
+        "exclude": true,
         "image_acquisition_software": "micromanager",
         "tiling_method": "AMR",
-        "base_dir": "D:/VN/2025-11-16_range_expansion",
+        "base_dir": "F:/2025-11-16_range_expansion",
         "pixelsize_um" : 1.84,
         "unmix_coefficients_path": "C:/Users/LevineLab/OneDrive - Northeastern University/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/2025-12-09_unmixing_coefficients.json",
         "sample_map": {
@@ -678,11 +706,13 @@
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
         "extract_bg_intensities": false,
-        "extract_fg_intensities": false,
-        "convert_to_polar": false
+        "extract_px_stats": false,
+        "convert_to_polar": false,
+        "segment_fluo_chans": true,
+        "extract_species_spatial_features": false
     },
     "2026-01-14_range_expansion": {
-        "exclude": false,
+        "exclude": true,
         "image_acquisition_software": "micromanager",
         "tiling_method": "multidim_acq",
         "base_dir": "D:/VN/2026-01-14_range_expansion",
@@ -736,14 +766,16 @@
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
         "extract_bg_intensities": false,
-        "extract_fg_intensities": false,
-        "convert_to_polar": false
+        "extract_px_stats": false,
+        "convert_to_polar": false,
+        "segment_fluo_chans": true,
+        "extract_species_spatial_features": false
     },
     "2026-01-15_range_expansion": {
-        "exclude": false,
+        "exclude": true,
         "image_acquisition_software": "micromanager",
         "tiling_method": "multidim_acq",
-        "base_dir": "F:/2026-01-15_range_expansion",
+        "base_dir": "D:/VN/2026-01-15_range_expansion",
         "pixelsize_um" : 1.84,
         "unmix_coefficients_path": "",
         "sample_map": {
@@ -857,14 +889,16 @@
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
         "extract_bg_intensities": false,
-        "extract_fg_intensities": false,
-        "convert_to_polar": false
+        "extract_px_stats": false,
+        "convert_to_polar": false,
+        "segment_fluo_chans": true,
+        "extract_species_spatial_features": false
     },
     "2026-01-16_range_expansion": {
-        "exclude": false,
+        "exclude": true,
         "image_acquisition_software": "micromanager",
         "tiling_method": "multidim_acq",
-        "base_dir": "F:/2026-01-16_range_expansion",
+        "base_dir": "D:/VN/2026-01-16_range_expansion",
         "pixelsize_um" : 1.84,
         "unmix_coefficients_path": "",
         "sample_map": {
@@ -978,8 +1012,10 @@
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
         "extract_bg_intensities": false,
-        "extract_fg_intensities": false,
-        "convert_to_polar": false
+        "extract_px_stats": false,
+        "convert_to_polar": false,
+        "segment_fluo_chans": true,
+        "extract_species_spatial_features": false
     },
     "2026-02-04_range_expansion": {
         "exclude": false,
@@ -1098,11 +1134,11 @@
         "segment_colony": false,
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
-        "extract_bg_intensities": true,
-        "extract_fg_intensities": false,
+        "extract_bg_intensities": false,
+        "extract_px_stats": false,
         "convert_to_polar": false,
         "segment_fluo_chans": true,
-        "extract_species_spatial_features": true
+        "extract_species_spatial_features": false
     },
     "2026-02-05_range_expansion": {
         "exclude": false,
@@ -1221,11 +1257,11 @@
         "segment_colony": false,
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
-        "extract_bg_intensities": true,
-        "extract_fg_intensities": false,
+        "extract_bg_intensities": false,
+        "extract_px_stats": false,
         "convert_to_polar": false,
         "segment_fluo_chans": true,
-        "extract_species_spatial_features": true
+        "extract_species_spatial_features": false
     },
     "2026-02-06_range_expansion": {
         "exclude": false,
@@ -1344,10 +1380,10 @@
         "segment_colony": false,
         "extract_radial_features": false,
         "extract_total_fluorescence": false,
-        "extract_bg_intensities": true,
-        "extract_fg_intensities": false,
+        "extract_bg_intensities": false,
+        "extract_px_stats": false,
         "convert_to_polar": false,
         "segment_fluo_chans": true,
-        "extract_species_spatial_features": true
+        "extract_species_spatial_features": false
     }
 }

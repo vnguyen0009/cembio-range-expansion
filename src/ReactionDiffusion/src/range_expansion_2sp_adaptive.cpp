@@ -28,6 +28,7 @@ struct Parameters {
     double dt = 0.01;
     double initial_R = 2.0;
     double prob_c1 = 0.5;
+    double initial_fill = 1.0;
 
     int output_freq = 100;
     std::string output_base = "rd_sim_oop";
@@ -83,7 +84,8 @@ void print_help(const char* program_name) {
               << "  --dt_safety <value>       Safety factor for dt adjustment (default: 0.9)\n\n"
               << "Initial Conditions:\n"
               << "  --initial_R <value>       Radius of initial circle patch (default: 2.0)\n"
-              << "  --prob_c1 <value>         Probability that a cell will be c1 (default: 0.5)\n\n"
+              << "  --prob_c1 <value>         Probability that a cell will be c1 (default: 0.5)\n"
+              << "  --initial_fill <value>    Density (0-1) each seeded cell is filled to (default: 1.0)\n\n"
               << "Output Parameters:\n"
               << "  --output_freq <value>     Output frequency in steps (default: 100)\n"
               << "  --output_dir <name>       Output directory (default: data)\n"
@@ -119,6 +121,8 @@ bool validate_parameters(const Parameters& p) {
     if (p.D2 < 0.0) fail("--D2 must be non-negative (got " + std::to_string(p.D2) + ")");
     if (p.gamma < 0.0) fail("--gamma must be non-negative (got " + std::to_string(p.gamma) + ")");
     if (p.initial_R < 0.0) fail("--initial_R must be non-negative (got " + std::to_string(p.initial_R) + ")");
+    if (p.initial_fill < 0.0 || p.initial_fill > 1.0)
+        fail("--initial_fill must be in [0, 1] (got " + std::to_string(p.initial_fill) + ")");
 
     if (p.adaptive_dt) {
         if (p.dt_min <= 0.0) fail("--dt_min must be positive (got " + std::to_string(p.dt_min) + ")");
@@ -166,6 +170,7 @@ bool parse_cmd_line(int argc, char* argv[], Parameters& p) {
         else if (arg == "--T"          ) p.T           = std::stod(argv[++i]);
         else if (arg == "--dt"         ) p.dt          = std::stod(argv[++i]);
         else if (arg == "--initial_R"  ) p.initial_R   = std::stod(argv[++i]);
+        else if (arg == "--initial_fill") p.initial_fill = std::stod(argv[++i]);
         else if (arg == "--prob_c1"    ) {
             p.prob_c1 = std::stod(argv[++i]);
             if (p.prob_c1 < 0.0) p.prob_c1 = 0.0;
@@ -543,13 +548,14 @@ private:
                 double dx = i*p.hx - cx, dy = j*p.hy - cy;
                 if (dx*dx + dy*dy <= R_sq) {
                     if ((rand() / (double)RAND_MAX) < p.prob_c1)
-                        { c1[i][j] = 1.0; c2[i][j] = 0.0; }
+                        { c1[i][j] = p.initial_fill; c2[i][j] = 0.0; }
                     else
-                        { c1[i][j] = 0.0; c2[i][j] = 1.0; }
+                        { c1[i][j] = 0.0; c2[i][j] = p.initial_fill; }
                 }
             }
         std::cout << "Initialized grid: R=" << p.initial_R
-                  << ", prob_c1=" << p.prob_c1 << std::endl;
+                  << ", prob_c1=" << p.prob_c1
+                  << ", initial_fill=" << p.initial_fill << std::endl;
     }
 
     double calculate_Deff(double D_base, double c1_loc, double c2_loc, double gam) const {
@@ -673,7 +679,8 @@ private:
                   << "  Species1: D1=" << p.D1 << ", g1=" << p.g1 << ", k12=" << p.k12 << "\n"
                   << "  Species2: D2=" << p.D2 << ", g2=" << p.g2 << ", k21=" << p.k21 << "\n"
                   << "  gamma=" << p.gamma << "\n"
-                  << "  IC:      R=" << p.initial_R << ", prob_c1=" << p.prob_c1 << "\n"
+                  << "  IC:      R=" << p.initial_R << ", prob_c1=" << p.prob_c1
+                  << ", fill=" << p.initial_fill << "\n"
                   << "  Output:  dir=" << p.output_dir
                   << ", base=" << p.output_base
                   << ", freq=" << p.output_freq << "\n"

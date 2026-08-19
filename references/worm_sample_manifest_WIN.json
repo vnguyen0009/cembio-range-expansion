@@ -117,7 +117,7 @@
     "2024-10-24_image 2 species gut colonization": {
         "exclude": true,
         "image_acquisition_software": "zen",
-        "base_dir": "E:/2024-10-24_image 2 species gut colonization/",
+        "base_dir": "F:/2024-10-24_image 2 species gut colonization/",
         "pixelsize_um" : false,
         "sample_map": {
             "1_MC x MN.czi": "Myb11-mClover x Myb11-mNeptune",

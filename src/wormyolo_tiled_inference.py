@@ -11,6 +11,31 @@ import numpy as np
 import cv2
 
 
+def normalize_percentile(gray, low_pct=1, high_pct=99):
+    """Rescale a grayscale image to 8-bit using a percentile-clipped range, not the true min/max.
+
+    `cv2.normalize(..., cv2.NORM_MINMAX, ...)` anchors its 0-255 scale to the single darkest and
+    single brightest pixel in the image -- a single dead/hot sensor pixel, a saturated bright
+    speck, or (in this project's images) the shadowed rim of a microfluidic device's circular
+    wells is enough to set that anchor. That compresses all the real biological content (worms,
+    background) into a narrow slice of the 0-255 output, making the image look far lower-contrast
+    than it actually is. Clipping to the `low_pct`/`high_pct` percentiles first (default 1st/99th)
+    makes the rescale robust to that handful of extreme-outlier pixels, at the cost of clipping
+    genuinely rare bright/dark real signal that happens to fall in that tail.
+    """
+    lo, hi = np.percentile(gray, [low_pct, high_pct])
+    if hi <= lo:
+        return np.zeros(gray.shape, dtype=np.uint8)
+    # float32 (not float64) and in-place ops keep peak extra memory to ~1x the image size instead of
+    # ~4x -- this project's raw composite images are large enough (up to ~270M px) that a naive
+    # float64-with-intermediate-copies implementation can exhaust memory outright.
+    out = gray.astype(np.float32)
+    np.clip(out, lo, hi, out=out)
+    out -= lo
+    out *= (255.0 / (hi - lo))
+    return out.astype(np.uint8)
+
+
 def compute_tile_origins(dim, tile_size, overlap):
     """Top-left origins (along one axis) for overlapping tiles covering `dim`.
 
@@ -26,8 +51,14 @@ def compute_tile_origins(dim, tile_size, overlap):
     return sorted(set(origins))
 
 
-def detect_tiled(model, img, tile_size=928, overlap=300, conf=0.25, device='cuda', edge_tol=2):
+def detect_tiled(model, img, tile_size=928, overlap=300, conf=0.25, device='cuda', edge_tol=2, imgsz=None):
     """Run YOLO-seg instance segmentation over an image in overlapping tiles.
+
+    `model.predict()` does *not* infer at the resolution of the tile you hand it -- it always
+    resizes to the model's own `imgsz` (loaded from the checkpoint's saved train_args, which can be
+    completely different from `tile_size`; e.g. the BBC010 checkpoint defaults to 256 regardless of
+    what size tile it's given). Pass `imgsz` explicitly to make the network actually see the tile at
+    (approximately) its cropped resolution instead of silently shrinking it further.
 
     Returns a flat list of instances, each a dict with:
         tile_id          : which tile the instance came from (fragments of the
@@ -44,13 +75,17 @@ def detect_tiled(model, img, tile_size=928, overlap=300, conf=0.25, device='cuda
     y_origins = compute_tile_origins(h, tile_size, overlap)
     x_origins = compute_tile_origins(w, tile_size, overlap)
 
+    predict_kwargs = {'conf': conf, 'device': device, 'retina_masks': True, 'verbose': False}
+    if imgsz is not None:
+        predict_kwargs['imgsz'] = imgsz
+
     instances = []
     tile_id = 0
     for y0 in y_origins:
         for x0 in x_origins:
             tile = img[y0:y0 + tile_size, x0:x0 + tile_size]
             th, tw = tile.shape[:2]
-            results = model.predict(tile, conf=conf, device=device, retina_masks=True, verbose=False)[0]
+            results = model.predict(tile, **predict_kwargs)[0]
 
             if results.masks is not None:
                 masks = results.masks.data.cpu().numpy().astype(bool)
@@ -182,10 +217,10 @@ def merge_tiled_instances(instances, overlap_frac_thresh=0.3):
 
 
 def segment_large_image(model, img, tile_size=928, overlap=300, conf=0.25, device='cuda',
-                         overlap_frac_thresh=0.3):
+                         overlap_frac_thresh=0.3, imgsz=None):
     """Detect + merge worm instances across a full large image in one call."""
     raw_instances = detect_tiled(model, img, tile_size=tile_size, overlap=overlap,
-                                  conf=conf, device=device)
+                                  conf=conf, device=device, imgsz=imgsz)
     return merge_tiled_instances(raw_instances, overlap_frac_thresh=overlap_frac_thresh)
 
 

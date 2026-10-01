@@ -33,6 +33,7 @@ struct Parameters {
     int output_freq = 100;
     std::string output_base = "rd_sim_oop";
     std::string output_dir = "data";
+    long seed = -1;   // RNG seed for the initial seeding; < 0 uses time(0)
 
     // Adaptive timestepping
     bool   adaptive_dt = false;
@@ -85,7 +86,8 @@ void print_help(const char* program_name) {
               << "Initial Conditions:\n"
               << "  --initial_R <value>       Radius of initial circle patch (default: 2.0)\n"
               << "  --prob_c1 <value>         Probability that a cell will be c1 (default: 0.5)\n"
-              << "  --initial_fill <value>    Density (0-1) each seeded cell is filled to (default: 1.0)\n\n"
+              << "  --initial_fill <value>    Density (0-1) each seeded cell is filled to (default: 1.0)\n"
+              << "  --seed <value>            RNG seed for the initial seeding (default: time-based)\n\n"
               << "Output Parameters:\n"
               << "  --output_freq <value>     Output frequency in steps (default: 100)\n"
               << "  --output_dir <name>       Output directory (default: data)\n"
@@ -179,6 +181,7 @@ bool parse_cmd_line(int argc, char* argv[], Parameters& p) {
         else if (arg == "--output_freq") p.output_freq = std::stoi(argv[++i]);
         else if (arg == "--output_base") p.output_base = argv[++i];
         else if (arg == "--output_dir" ) p.output_dir  = argv[++i];
+        else if (arg == "--seed"       ) p.seed        = std::stol(argv[++i]);
         else if (arg == "--dt_min"     ) p.dt_min      = std::stod(argv[++i]);
         else if (arg == "--dt_max"     ) p.dt_max      = std::stod(argv[++i]);
         else if (arg == "--dt_tol"     ) p.dt_tol      = std::stod(argv[++i]);
@@ -699,7 +702,7 @@ int main(int argc, char* argv[]) {
     Parameters params;
     if (!parse_cmd_line(argc, argv, params)) return 0;
 
-    srand(static_cast<unsigned int>(time(0)));
+    srand(static_cast<unsigned int>(params.seed >= 0 ? params.seed : time(0)));
 
     try {
         ReactionDiffusion sim(params);

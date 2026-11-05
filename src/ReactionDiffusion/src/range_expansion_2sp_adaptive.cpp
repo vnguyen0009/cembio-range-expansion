@@ -9,6 +9,7 @@
 #include <iomanip>
 #include <cstdlib>
 #include <ctime>
+#include <random>
 
 using Grid = std::vector<std::vector<double>>;
 
@@ -20,6 +21,18 @@ struct Parameters {
     double g2 = 1.0;
     double k12 = 0.0;
     double k21 = 0.0;
+    // seeding grain: 0 = each seeded cell is all strain 1 (prob prob_c1) or all strain 2; > 0 = each cell holds both, its
+    // strain-1 share drawn from Beta(prob_c1 * seed_conc, (1 - prob_c1) * seed_conc) (large = evenly mixed)
+    double seed_conc = 0.0;
+    // partner effect on spreading: D_i -> D_i (1 + m_ij c_j); m12 = effect of c2 on c1, m21 = effect of c1 on c2
+    double m12 = 0.0;
+    double m21 = 0.0;
+    // where it enters: 0 = 'fickian', div[D_i (1-n)^gamma (1 + m c_j) grad c_i]; 1 = 'cross' (departure-site),
+    // div[D_i (1-n)^gamma grad((1 + m c_j) c_i)], which adds the flux D_i (1-n)^gamma m c_i grad c_j
+    int diff_form = 0;
+    // explicit ADI half: 0 = D at the node x Laplacian (as before); 1 = face-mean fluxes, as the implicit half (conserves mass
+    // when D varies between neighbouring nodes)
+    int flux_explicit = 0;
 
     int Nx_cells = 100;
     int Ny_cells = 100;
@@ -69,7 +82,12 @@ void print_help(const char* program_name) {
               << "  --g1 <value>              Growth rate for species 1 (default: 1.0)\n"
               << "  --g2 <value>              Growth rate for species 2 (default: 1.0)\n"
               << "  --k12 <value>             Interaction: effect of c2 on c1 (default: 0.0)\n"
-              << "  --k21 <value>             Interaction: effect of c1 on c2 (default: 0.0)\n\n"
+              << "  --k21 <value>             Interaction: effect of c1 on c2 (default: 0.0)\n"
+              << "  --seed_conc <value>       Seeded cells hold both strains, share ~ Beta(p * conc, (1 - p) * conc) (default: 0 = one strain per cell)\n"
+              << "  --m12 <value>             Spreading: effect of c2 on c1, D1 (1 + m12 c2) (default: 0.0)\n"
+              << "  --m21 <value>             Spreading: effect of c1 on c2, D2 (1 + m21 c1) (default: 0.0)\n"
+              << "  --diff_form <name>        fickian: div[D (1+m c_j) grad c_i]; cross: div[D grad((1+m c_j) c_i)] (default: fickian)\n"
+              << "  --flux_explicit <0|1>     Explicit ADI half: 0 = node D x Laplacian; 1 = face-mean fluxes, mass-conserving (default: 0)\n\n"
               << "Grid Parameters:\n"
               << "  --Nx <value>              Number of cells in x direction (default: 100)\n"
               << "  --Ny <value>              Number of cells in y direction (default: 100)\n"
@@ -121,6 +139,9 @@ bool validate_parameters(const Parameters& p) {
 
     if (p.D1 < 0.0) fail("--D1 must be non-negative (got " + std::to_string(p.D1) + ")");
     if (p.D2 < 0.0) fail("--D2 must be non-negative (got " + std::to_string(p.D2) + ")");
+    if (p.seed_conc < 0.0) fail("--seed_conc must be non-negative (got " + std::to_string(p.seed_conc) + ")");
+    if (p.m12 <= -1.0) fail("--m12 must be > -1 so D1 stays positive (got " + std::to_string(p.m12) + ")");
+    if (p.m21 <= -1.0) fail("--m21 must be > -1 so D2 stays positive (got " + std::to_string(p.m21) + ")");
     if (p.gamma < 0.0) fail("--gamma must be non-negative (got " + std::to_string(p.gamma) + ")");
     if (p.initial_R < 0.0) fail("--initial_R must be non-negative (got " + std::to_string(p.initial_R) + ")");
     if (p.initial_fill < 0.0 || p.initial_fill > 1.0)
@@ -166,6 +187,16 @@ bool parse_cmd_line(int argc, char* argv[], Parameters& p) {
         else if (arg == "--g2"         ) p.g2          = std::stod(argv[++i]);
         else if (arg == "--k12"        ) p.k12         = std::stod(argv[++i]);
         else if (arg == "--k21"        ) p.k21         = std::stod(argv[++i]);
+        else if (arg == "--seed_conc"  ) p.seed_conc   = std::stod(argv[++i]);
+        else if (arg == "--m12"        ) p.m12         = std::stod(argv[++i]);
+        else if (arg == "--m21"        ) p.m21         = std::stod(argv[++i]);
+        else if (arg == "--flux_explicit") p.flux_explicit = std::stoi(argv[++i]);
+        else if (arg == "--diff_form"  ) {
+            std::string v = argv[++i];
+            if      (v == "fickian") p.diff_form = 0;
+            else if (v == "cross"  ) p.diff_form = 1;
+            else { std::cerr << "Error: --diff_form must be fickian or cross (got '" << v << "')\n"; return false; }
+        }
         else if (arg == "--Nx"         ) p.Nx_cells    = std::stoi(argv[++i]);
         else if (arg == "--Ny"         ) p.Ny_cells    = std::stoi(argv[++i]);
         else if (arg == "--L"          ) p.L           = std::stod(argv[++i]);
@@ -467,22 +498,32 @@ private:
                        std::vector<double>& sub, std::vector<double>& main_d,
                        std::vector<double>& sup, std::vector<double>& rhs,
                        std::vector<double>& sol) {
+        const double m = (species==1 ? p.m12 : p.m21);
+        const Grid& c_par = (species==1 ? c2_new : c1_new);
+        const bool cross = (p.diff_form == 1 && m != 0.0);
         if (main_d.size() != (size_t)p.Nx) {
             sub.resize(p.Nx-1); main_d.resize(p.Nx);
             sup.resize(p.Nx-1); rhs.resize(p.Nx); sol.resize(p.Nx);
         }
         for (int i = 0; i < p.Nx; ++i) {
             double d_eff    = calculate_Deff(D, c_in[i][j],
-                              (species==1 ? c2_new[i][j]   : c1_new[i][j]),   p.gamma);
+                              (species==1 ? c2_new[i][j]   : c1_new[i][j]),   p.gamma, m);
             double d_eff_ip = (i < p.Nx-1)
                             ? calculate_Deff(D, c_in[i+1][j],
-                              (species==1 ? c2_new[i+1][j] : c1_new[i+1][j]), p.gamma) : d_eff;
+                              (species==1 ? c2_new[i+1][j] : c1_new[i+1][j]), p.gamma, m) : d_eff;
             double d_eff_im = (i > 0)
                             ? calculate_Deff(D, c_in[i-1][j],
-                              (species==1 ? c2_new[i-1][j] : c1_new[i-1][j]), p.gamma) : d_eff;
+                              (species==1 ? c2_new[i-1][j] : c1_new[i-1][j]), p.gamma, m) : d_eff;
 
             double lap_y = c_in[i][j+1] - 2.0*c_in[i][j] + c_in[i][j-1];
-            rhs[i] = c_in[i][j] + d_eff * ay * lap_y;
+            if (p.flux_explicit) {
+                double d_jp = calculate_Deff(D, c_in[i][j+1], c_par[i][j+1], p.gamma, m);
+                double d_jm = calculate_Deff(D, c_in[i][j-1], c_par[i][j-1], p.gamma, m);
+                rhs[i] = c_in[i][j] + ay * (0.5 * (d_jp + d_eff) * (c_in[i][j+1] - c_in[i][j])
+                                          - 0.5 * (d_jm + d_eff) * (c_in[i][j] - c_in[i][j-1]));
+            }
+            else rhs[i] = c_in[i][j] + d_eff * ay * lap_y;
+            if (cross) rhs[i] += m * cross_div(c_in, c_par, D, i, j);
 
             double D_ip12 = 0.5 * (d_eff_ip + d_eff);
             double D_im12 = 0.5 * (d_eff_im + d_eff);
@@ -492,9 +533,9 @@ private:
         }
         // Neumann BC
         double d0 = calculate_Deff(D, c_in[0][j],
-                    (species==1 ? c2_new[0][j] : c1_new[0][j]), p.gamma);
+                    (species==1 ? c2_new[0][j] : c1_new[0][j]), p.gamma, m);
         double dN = calculate_Deff(D, c_in[p.Nx-1][j],
-                    (species==1 ? c2_new[p.Nx-1][j] : c1_new[p.Nx-1][j]), p.gamma);
+                    (species==1 ? c2_new[p.Nx-1][j] : c1_new[p.Nx-1][j]), p.gamma, m);
         main_d[0]      = 1.0 + 2.0*ax*d0;  sup[0]      = -2.0*ax*d0;
         sub[p.Nx-2]    = -2.0*ax*dN;        main_d[p.Nx-1] = 1.0 + 2.0*ax*dN;
 
@@ -506,22 +547,32 @@ private:
                        std::vector<double>& sub, std::vector<double>& main_d,
                        std::vector<double>& sup, std::vector<double>& rhs,
                        std::vector<double>& sol) {
+        const double m = (species==1 ? p.m12 : p.m21);
+        const Grid& c_par = (species==1 ? c2_inter : c1_inter);
+        const bool cross = (p.diff_form == 1 && m != 0.0);
         if (main_d.size() != (size_t)p.Ny) {
             sub.resize(p.Ny-1); main_d.resize(p.Ny);
             sup.resize(p.Ny-1); rhs.resize(p.Ny); sol.resize(p.Ny);
         }
         for (int j = 0; j < p.Ny; ++j) {
             double d_eff    = calculate_Deff(D, c_in[i][j],
-                              (species==1 ? c2_inter[i][j]   : c1_inter[i][j]),   p.gamma);
+                              (species==1 ? c2_inter[i][j]   : c1_inter[i][j]),   p.gamma, m);
             double d_eff_jp = (j < p.Ny-1)
                             ? calculate_Deff(D, c_in[i][j+1],
-                              (species==1 ? c2_inter[i][j+1] : c1_inter[i][j+1]), p.gamma) : d_eff;
+                              (species==1 ? c2_inter[i][j+1] : c1_inter[i][j+1]), p.gamma, m) : d_eff;
             double d_eff_jm = (j > 0)
                             ? calculate_Deff(D, c_in[i][j-1],
-                              (species==1 ? c2_inter[i][j-1] : c1_inter[i][j-1]), p.gamma) : d_eff;
+                              (species==1 ? c2_inter[i][j-1] : c1_inter[i][j-1]), p.gamma, m) : d_eff;
 
             double lap_x = c_in[i+1][j] - 2.0*c_in[i][j] + c_in[i-1][j];
-            rhs[j] = c_in[i][j] + d_eff * ax * lap_x;
+            if (p.flux_explicit) {
+                double d_ip = calculate_Deff(D, c_in[i+1][j], c_par[i+1][j], p.gamma, m);
+                double d_im = calculate_Deff(D, c_in[i-1][j], c_par[i-1][j], p.gamma, m);
+                rhs[j] = c_in[i][j] + ax * (0.5 * (d_ip + d_eff) * (c_in[i+1][j] - c_in[i][j])
+                                          - 0.5 * (d_im + d_eff) * (c_in[i][j] - c_in[i-1][j]));
+            }
+            else rhs[j] = c_in[i][j] + d_eff * ax * lap_x;
+            if (cross) rhs[j] += m * cross_div(c_in, c_par, D, i, j);
 
             double D_jp12 = 0.5 * (d_eff_jp + d_eff);
             double D_jm12 = 0.5 * (d_eff_jm + d_eff);
@@ -531,9 +582,9 @@ private:
         }
         // Neumann BC
         double d0 = calculate_Deff(D, c_in[i][0],
-                    (species==1 ? c2_inter[i][0] : c1_inter[i][0]), p.gamma);
+                    (species==1 ? c2_inter[i][0] : c1_inter[i][0]), p.gamma, m);
         double dN = calculate_Deff(D, c_in[i][p.Ny-1],
-                    (species==1 ? c2_inter[i][p.Ny-1] : c1_inter[i][p.Ny-1]), p.gamma);
+                    (species==1 ? c2_inter[i][p.Ny-1] : c1_inter[i][p.Ny-1]), p.gamma, m);
         main_d[0]      = 1.0 + 2.0*ay*d0;  sup[0]      = -2.0*ay*d0;
         sub[p.Ny-2]    = -2.0*ay*dN;        main_d[p.Ny-1] = 1.0 + 2.0*ay*dN;
 
@@ -546,10 +597,19 @@ private:
     void initialize_grids() {
         double cx = p.L / 2.0, cy = p.L / 2.0;
         double R_sq = p.initial_R * p.initial_R;
+        // mixed seeding: Beta(a, b) share from two gamma draws (seeded like rand(), from --seed)
+        std::mt19937 gen(static_cast<unsigned int>(p.seed >= 0 ? p.seed : time(0)));
+        std::gamma_distribution<double> ga(std::max(p.prob_c1 * p.seed_conc, 1e-9), 1.0),
+                                        gb(std::max((1.0 - p.prob_c1) * p.seed_conc, 1e-9), 1.0);
         for (int i = 0; i < p.Nx; ++i)
             for (int j = 0; j < p.Ny; ++j) {
                 double dx = i*p.hx - cx, dy = j*p.hy - cy;
-                if (dx*dx + dy*dy <= R_sq) {
+                if (dx*dx + dy*dy <= R_sq && p.seed_conc > 0.0) {
+                    double x = ga(gen), y = gb(gen);
+                    double q = (x + y > 0.0) ? x / (x + y) : p.prob_c1;
+                    c1[i][j] = p.initial_fill * q; c2[i][j] = p.initial_fill * (1.0 - q);
+                }
+                else if (dx*dx + dy*dy <= R_sq) {
                     if ((rand() / (double)RAND_MAX) < p.prob_c1)
                         { c1[i][j] = p.initial_fill; c2[i][j] = 0.0; }
                     else
@@ -561,9 +621,22 @@ private:
                   << ", initial_fill=" << p.initial_fill << std::endl;
     }
 
-    double calculate_Deff(double D_base, double c1_loc, double c2_loc, double gam) const {
+    // c1_loc = own density, c2_loc = partner density; m scales D by (1 + m * partner)
+    double calculate_Deff(double D_base, double c1_loc, double c2_loc, double gam, double m = 0.0) const {
         double f = std::min(1.0, 1.0 - c1_loc - c2_loc);
-        return (f <= 0.0) ? 0.0 : D_base * std::pow(f, gam);
+        return (f <= 0.0) ? 0.0 : D_base * std::pow(f, gam) * std::max(0.0, 1.0 + m * c2_loc);
+    }
+
+    // 'cross' form, explicit part: dt_half * div[D (1-n)^gamma c_i grad c_j] at node (i, j), both directions, face
+    // means, mirrored at the no-flux edges (as the implicit Neumann rows)
+    double cross_div(const Grid& ci, const Grid& cj, double D, int i, int j) const {
+        auto Dt = [&](int a, int b) { return calculate_Deff(D, ci[a][b], cj[a][b], p.gamma); };
+        auto flux = [&](int a, int b, int a2, int b2) {
+            return 0.5 * (Dt(a, b) + Dt(a2, b2)) * 0.5 * (ci[a][b] + ci[a2][b2]) * (cj[a2][b2] - cj[a][b]);
+        };
+        int ip = i < p.Nx-1 ? i+1 : i-1, im = i > 0 ? i-1 : i+1;
+        int jp = j < p.Ny-1 ? j+1 : j-1, jm = j > 0 ? j-1 : j+1;
+        return ax * (flux(i, j, ip, j) - flux(im, j, i, j)) + ay * (flux(i, j, i, jp) - flux(i, jm, i, j));
     }
 
     // Floors each species at 0, then rescales c1,c2 proportionally
@@ -681,7 +754,9 @@ private:
                   << "  Time:    T=" << p.T << ", dt_init=" << p.dt << "\n"
                   << "  Species1: D1=" << p.D1 << ", g1=" << p.g1 << ", k12=" << p.k12 << "\n"
                   << "  Species2: D2=" << p.D2 << ", g2=" << p.g2 << ", k21=" << p.k21 << "\n"
-                  << "  gamma=" << p.gamma << "\n"
+                  << "  gamma=" << p.gamma << ", seed_conc=" << p.seed_conc << "\n"
+                  << "  Spreading: m12=" << p.m12 << ", m21=" << p.m21 << ", diff_form=" << (p.diff_form == 1 ? "cross" : "fickian")
+                  << ", flux_explicit=" << p.flux_explicit << "\n"
                   << "  IC:      R=" << p.initial_R << ", prob_c1=" << p.prob_c1
                   << ", fill=" << p.initial_fill << "\n"
                   << "  Output:  dir=" << p.output_dir

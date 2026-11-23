@@ -1,0 +1,23 @@
+# Publication figure style for the 2.xx notebooks: all text 8 pt, Arial, math text in matching Arial.
+# Single-letter variables go in math mode ($s$, $t_0$) so they are italic; multi-letter names stay upright.
+# Apply after sns.set_style(...), with plt.style.use('src/publication.mplstyle'). Figures are at most 7 x 8 in (w x h).
+
+font.family: sans-serif
+font.sans-serif: Arial, Liberation Sans, DejaVu Sans
+font.size: 8
+axes.titlesize: 8
+axes.labelsize: 8
+xtick.labelsize: 8
+ytick.labelsize: 8
+legend.fontsize: 8
+legend.title_fontsize: 8
+figure.titlesize: 8
+figure.labelsize: 8
+
+mathtext.fontset: custom
+mathtext.rm: Arial
+mathtext.it: Arial:italic
+mathtext.bf: Arial:bold
+mathtext.default: it
+
+svg.fonttype: none

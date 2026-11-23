@@ -290,7 +290,7 @@
     "2023-12-13_range expansion": {
         "exclude": false,
         "image_acquisition_software": "zen",
-        "base_dir": "E:/2023-12-13_range expansion/",
+        "base_dir": "F:/2023-12-13_range expansion/",
         "pixelsize_um" : 2.6,
         "unmix_coefficients_path": "C:/Users/LevineLab/OneDrive - Northeastern University/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/2025-10-06_unmixing_coefficients.json",
         "sample_map": {
@@ -306,13 +306,13 @@
             "TR12": "blank"
         },
         "darkfield_path": [
-            "E:/2023-12-13_range expansion/exported/20231024_range expansion_1-OME TIFF-Export-16.ome.tiff"
+            "F:/2023-12-13_range expansion/exported/20231024_range expansion_1-OME TIFF-Export-16.ome.tiff"
         ],
         "gfp_path": [
-            "E:/2023-12-13_range expansion/exported/GFP_flatfield_12.5ms-OME TIFF-Export-14.ome.tiff"
+            "F:/2023-12-13_range expansion/exported/GFP_flatfield_12.5ms-OME TIFF-Export-14.ome.tiff"
         ],
         "rfp_path": [
-            "E:/2023-12-13_range expansion/exported/RFP_flatfield_8ms-OME TIFF-Export-15.ome.tiff"
+            "F:/2023-12-13_range expansion/exported/RFP_flatfield_8ms-OME TIFF-Export-15.ome.tiff"
         ],
         "ref_sample": "low Myb11-mClover_T=48",
         "export_tiles": false,
@@ -331,7 +331,7 @@
     "2024-01-15_range expansion": {
         "exclude": false,
         "image_acquisition_software": "zen",
-        "base_dir": "E:/2024-01-15_range expansion/",
+        "base_dir": "F:/2024-01-15_range expansion/",
         "pixelsize_um" : 2.6,
         "unmix_coefficients_path": "C:/Users/LevineLab/OneDrive - Northeastern University/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/2025-10-06_unmixing_coefficients.json",
         "sample_map": {
@@ -348,13 +348,13 @@
             "TR12": "blank"
         },
         "darkfield_path": [
-            "E:/2024-01-15_range expansion/exported/20231024_range expansion_1-OME TIFF-Export-01.ome.tiff"
+            "F:/2024-01-15_range expansion/exported/20231024_range expansion_1-OME TIFF-Export-01.ome.tiff"
         ],
         "gfp_path": [
-            "E:/2024-01-15_range expansion/exported/GFP_flatfield_12.5ms-OME TIFF-Export-02.ome.tiff"
+            "F:/2024-01-15_range expansion/exported/GFP_flatfield_12.5ms-OME TIFF-Export-02.ome.tiff"
         ],
         "rfp_path": [
-            "E:/2024-01-15_range expansion/exported/RFP_flatfield_8ms-OME TIFF-Export-03.ome.tiff"
+            "F:/2024-01-15_range expansion/exported/RFP_flatfield_8ms-OME TIFF-Export-03.ome.tiff"
         ],
         "ref_sample": "Jub66-mClover x Jub66-mScarlet_T=48",
         "export_tiles": false,
@@ -373,7 +373,7 @@
     "2024-04-01_range expansion": {
         "exclude": false,
         "image_acquisition_software": "zen",
-        "base_dir": "E:/2024-04-01_range expansion/",
+        "base_dir": "F:/2024-04-01_range expansion/",
         "pixelsize_um" : 2.6,
         "unmix_coefficients_path": "C:/Users/LevineLab/OneDrive - Northeastern University/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/2025-10-06_unmixing_coefficients.json",
         "sample_map": {
@@ -382,13 +382,13 @@
             "TR3": "blank"
         },
         "darkfield_path": [
-            "E:/2024-04-01_range expansion/exported/20231024_range expansion_1-OME TIFF-Export-01.ome.tiff"
+            "F:/2024-04-01_range expansion/exported/20231024_range expansion_1-OME TIFF-Export-01.ome.tiff"
         ],
         "gfp_path": [
-            "E:/2024-04-01_range expansion/exported/GFP_flatfield_12.5ms-OME TIFF-Export-02.ome.tiff"
+            "F:/2024-04-01_range expansion/exported/GFP_flatfield_12.5ms-OME TIFF-Export-02.ome.tiff"
         ],
         "rfp_path": [
-            "E:/2024-04-01_range expansion/exported/RFP_flatfield_8ms-OME TIFF-Export-03.ome.tiff"
+            "F:/2024-04-01_range expansion/exported/RFP_flatfield_8ms-OME TIFF-Export-03.ome.tiff"
         ],
         "ref_sample": "Myb11-mClover x Jub66-mScarlet (high density)_T=48",
         "export_tiles": false,
@@ -572,7 +572,7 @@
     "2025-09-26_3_species_range_expansion_reference_colonies": {
         "exclude": false,
         "image_acquisition_software": "zen",
-        "base_dir": "F:/2025-09-26_3_species_range_expansion_reference_colonies/",
+        "base_dir": "D:/VN/2025-09-26_3_species_range_expansion_reference_colonies/",
         "pixelsize_um" : 2.6,
         "unmix_coefficients_path": "C:/Users/LevineLab/OneDrive - Northeastern University/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/2025-10-06_unmixing_coefficients.json",
         "sample_map": {
@@ -591,24 +591,24 @@
             "TR13": "Blank"
         },
         "darkfield_path": [
-            "F:/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_3_species_range_expansion_single_strains_1-OME TIFF-Export-01.ome.tiff",
-            "F:/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_3_species_range_expansion_single_strains_df_2_1-OME TIFF-Export-02.ome.tiff",
-            "F:/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_3_species_range_expansion_single_strains_df_3_1-OME TIFF-Export-03.ome.tiff"
+            "D:/VN/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_3_species_range_expansion_single_strains_1-OME TIFF-Export-01.ome.tiff",
+            "D:/VN/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_3_species_range_expansion_single_strains_df_2_1-OME TIFF-Export-02.ome.tiff",
+            "D:/VN/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_3_species_range_expansion_single_strains_df_3_1-OME TIFF-Export-03.ome.tiff"
         ],
         "gfp_path": [
-            "F:/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_gfp_15ms_1-OME TIFF-Export-07.ome.tiff",
-            "F:/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_gfp_15ms_2-OME TIFF-Export-08.ome.tiff",
-            "F:/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_gfp_15ms_3-OME TIFF-Export-09.ome.tiff"
+            "D:/VN/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_gfp_15ms_1-OME TIFF-Export-07.ome.tiff",
+            "D:/VN/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_gfp_15ms_2-OME TIFF-Export-08.ome.tiff",
+            "D:/VN/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_gfp_15ms_3-OME TIFF-Export-09.ome.tiff"
         ],
         "rfp_path": [
-            "F:/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_rfp_8ms_1-OME TIFF-Export-10.ome.tiff",
-            "F:/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_rfp_8ms_2-OME TIFF-Export-11.ome.tiff",
-            "F:/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_rfp_8ms_3-OME TIFF-Export-12.ome.tiff"
+            "D:/VN/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_rfp_8ms_1-OME TIFF-Export-10.ome.tiff",
+            "D:/VN/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_rfp_8ms_2-OME TIFF-Export-11.ome.tiff",
+            "D:/VN/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_rfp_8ms_3-OME TIFF-Export-12.ome.tiff"
         ],
         "bfp_path": [
-            "F:/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_bfp_90ms_1-OME TIFF-Export-04.ome.tiff",
-            "F:/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_bfp_90ms_2-OME TIFF-Export-05.ome.tiff",
-            "F:/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_bfp_90ms_3-OME TIFF-Export-06.ome.tiff"
+            "D:/VN/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_bfp_90ms_1-OME TIFF-Export-04.ome.tiff",
+            "D:/VN/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_bfp_90ms_2-OME TIFF-Export-05.ome.tiff",
+            "D:/VN/2025-09-26_3_species_range_expansion_reference_colonies/exported/2025-09-26_bfp_90ms_3-OME TIFF-Export-06.ome.tiff"
         ],
         "ref_sample": "Myb11-mClover_rep1_T=24",
         "export_tiles": false,
@@ -628,7 +628,7 @@
         "exclude": true,
         "image_acquisition_software": "micromanager",
         "tiling_method": "AMR",
-        "base_dir": "F:/2025-11-16_range_expansion",
+        "base_dir": "D:/VN/2025-11-16_range_expansion",
         "pixelsize_um" : 1.84,
         "unmix_coefficients_path": "C:/Users/LevineLab/OneDrive - Northeastern University/levine_lab/projects/cembio-range-expansion/data/interim/range_expansions/2025-12-09_unmixing_coefficients.json",
         "sample_map": {

@@ -13,12 +13,13 @@ app = typer.Typer()
 SPECIES_TEXT_COLORS = {'mClover': '#00ff00', 'mScarlet': '#ff0000', 'mTagBFP': '#5c8cff'}
 
 
-def species_label(ax, sample, loc='upper left', fontsize=8):
+def species_label(ax, sample, loc='upper left', fontsize=8, fontweight='normal'):
     """Composite label: each strain of 'A-mClover x B-mScarlet[ x C-mTagBFP]' in its channel colour, separated by a space."""
     parts = []
     for tag in sample.replace(' (high density)', '').split(' x '):
         strain, fluor = tag.rsplit('-', 1)
-        parts.append(TextArea(strain, textprops=dict(color=SPECIES_TEXT_COLORS[fluor], fontsize=fontsize)))
+        parts.append(TextArea(strain, textprops=dict(color=SPECIES_TEXT_COLORS[fluor], fontsize=fontsize,
+                                                     fontweight=fontweight)))
     box = AnchoredOffsetbox(loc=loc, child=HPacker(children=parts, align='baseline', pad=0, sep=0.4 * fontsize),
                             frameon=False, pad=0, borderpad=0.4)
     ax.add_artist(box)

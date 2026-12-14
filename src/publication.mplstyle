@@ -21,3 +21,4 @@ mathtext.bf: Arial:bold
 mathtext.default: it
 
 svg.fonttype: none
+savefig.dpi: 600   # minimum for any raster part of a saved figure (colour bars, images)

@@ -3,7 +3,7 @@
 #################################################################################
 
 PROJECT_NAME = cembio-range-expansion
-PYTHON_VERSION = 3.9
+PYTHON_VERSION = 3.11
 PYTHON_INTERPRETER = python
 
 #################################################################################
@@ -44,12 +44,19 @@ format:
 ## Set up python interpreter environment
 .PHONY: create_environment
 create_environment:
-	
-	conda create --name $(PROJECT_NAME) python=$(PYTHON_VERSION) -y
-	
-	@echo ">>> conda env created. Activate with:\nconda activate $(PROJECT_NAME)"
-	
+	conda env create -f environment.yml
+	conda env create -f environment-wormyolo.yml
+	@echo ">>> conda envs created. Activate with: conda activate $(PROJECT_NAME)  (or: conda activate wormyolo)"
 
+
+## Build the reaction-diffusion solvers used by the 3.xx notebooks (g++ -O3, C++17)
+RD = src/ReactionDiffusion
+SOLVERS = range_expansion_2sp_strang_k_only_no_density_cap range_expansion_3sp_strang_no_density_cap \
+	range_expansion_2sp_strang range_expansion_2sp_strang_k_only
+.PHONY: solver
+solver:
+	$(foreach s,$(SOLVERS),g++ -O3 -std=c++17 $(RD)/src/$(s).cpp -o $(RD)/$(s).exe &&) true
+	g++ -O3 -std=c++17 $(RD)/src/range_expansion_2sp_adaptive.cpp -o $(RD)/range_expansion_2sp.exe
 
 
 #################################################################################
